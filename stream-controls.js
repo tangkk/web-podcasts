@@ -122,7 +122,7 @@
     });
 
     const streamStart = document.querySelector('#streamStart');
-    const streamMode = audio.dataset.playlistMode === 'ios-hls' || audio.dataset.playlistMode === 'desktop-sequential';
+    const streamMode = audio.dataset.playlistMode === 'ios-hls' || audio.dataset.playlistMode === 'desktop-sequential' || audio.dataset.playlistMode === 'v1-progressive';
     const streamPlaying = streamMode && !audio.paused;
     setIcon(streamStart, streamPlaying ? '❚❚' : '▶', streamPlaying ? '暂停流' : (streamMode ? '继续流' : '播放流'), streamPlaying ? '暂停流' : (streamMode ? '继续流' : '播放流'));
     setIcon(document.querySelector('#streamClear'), '×', '清空播放列表', '清空播放列表');

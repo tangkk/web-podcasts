@@ -33,7 +33,7 @@
 
   const streamMode = () =>
     audio.dataset.playlistMode === 'ios-hls' ||
-    audio.dataset.playlistMode === 'desktop-sequential';
+    audio.dataset.playlistMode === 'desktop-sequential' || audio.dataset.playlistMode === 'v1-progressive';
 
   const singleMode = () => audio.dataset.playlistMode === 'stream-single';
   const singlePlaying = () => singleMode() && !audio.paused && !audio.ended;

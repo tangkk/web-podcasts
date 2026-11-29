@@ -84,6 +84,7 @@
   <link rel="stylesheet" href="./playback-extras.css">
   <link rel="stylesheet" href="./detail-mobile-fix.css">
   <link rel="stylesheet" href="./sync.css?v=7">
+  <link rel="stylesheet" href="./stream-v1.css?v=1">
 </head>
 <body>
   <main class="page">
@@ -150,6 +151,7 @@
           <span id="duration">0:00</span>
         </div>
       </div>
+      <span id="v1-player-status" role="status" hidden></span>
       <button id="sleepTimer" class="sleep-timer" type="button" aria-label="設定定時關閉">定時</button>
       <button id="speedToggle" class="speed-toggle" type="button" aria-label="播放速度">1×</button>
       <label class="volume">
@@ -166,6 +168,7 @@
   <script src="./artwork-url-fix.js?v=6" defer></script>
   <script src="./artwork-retry.js?v=2" defer></script>
   <script src="./app.js?v=7" defer></script>
+  <script src="./stream-v1.js?v=1" defer></script>
   <script src="./stream-hls.js?v=7" defer></script>
   <script src="./language-filter.js" defer></script>
   <script src="./month-filter.js" defer></script>

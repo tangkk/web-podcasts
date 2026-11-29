@@ -144,11 +144,20 @@
             <button id="streamClear" type="button">清空</button>
           </div>
         </div>
+        <div class="v1-stream-tools" hidden>
+          <label for="v1-stream-source">播放來源</label>
+          <select id="v1-stream-source"><option value="direct">直連</option><option value="v1">V1 邊下邊播</option></select>
+          <span data-v1-info role="status"></span>
+          <button type="button" data-v1-action="apply" hidden>套用新隊列</button>
+          <button type="button" data-v1-action="download" hidden>暫停下載</button>
+          <button type="button" data-v1-action="retry" hidden>重試</button>
+        </div>
         <div class="stream-rows">
           ${queue.map((item, index) => `
             <article class="stream-row" data-queue-key="${esc(item.key)}" data-show-id="${esc(item.showId)}" data-episode-id="${esc(item.episodeId)}">
               <div class="stream-index">${index + 1}</div>
               <div class="stream-copy">
+                <span class="v1-stream-badge" hidden></span>
                 <div class="show-name">${esc(item.showName)}</div>
                 <div class="episode-title" data-stream-episode-link role="button" tabindex="0" title="打开这个单集">${esc(item.title)}</div>
               </div>

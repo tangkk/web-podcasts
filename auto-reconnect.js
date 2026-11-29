@@ -15,7 +15,7 @@
   let lastSource = '';
   let lastPosition = 0;
 
-  const isStreamHls = () => audio.dataset.streamHls === '1';
+  const isStreamHls = () => audio.dataset.streamHls === '1' || audio.dataset.playlistMode === 'v1-progressive';
   const isDesktopStream = () => audio.dataset.playlistMode === 'desktop-sequential';
 
   function clearRetry() {

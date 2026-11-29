@@ -90,6 +90,13 @@
     await audio.play();
   }
 
+  window.addEventListener('web-podcasts:v1-to-direct', ({detail}) => {
+    const index = detail.items.findIndex(item => item.key === detail.key);
+    if (index < 0) return;
+    sequential = {items:detail.items, index, version:detail.version};
+    playSequentialIndex(index, detail.offsetSeconds).catch(error => console.warn('Direct handoff failed', error));
+  });
+
   window.addEventListener('web-podcasts:desktop-stream-seek', event => {
     const key = event.detail?.key;
     if (!key) return;

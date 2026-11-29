@@ -29,7 +29,7 @@
 
   const isStreamPlayback = () => {
     const mode = audio.dataset.playlistMode || '';
-    return mode === 'ios-hls' || mode === 'desktop-sequential' || mode === 'stream-single';
+    return mode === 'ios-hls' || mode === 'desktop-sequential' || mode === 'stream-single' || mode === 'v1-progressive';
   };
 
   async function currentCopyUrl() {

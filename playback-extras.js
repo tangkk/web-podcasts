@@ -193,7 +193,15 @@
     if (document.visibilityState === 'visible' && timerDeadline) stopForTimer();
   });
 
+  window.addEventListener('web-podcasts:v1-chapter-change', () => {
+    if (!stopAfterEpisode) return;
+    stopAfterEpisode = false;
+    audio.pause();
+    updateTimerButton();
+  });
+
   audio.addEventListener('ended', () => {
+    if (audio.dataset.playlistMode === 'v1-progressive') return;
     if (stopAfterEpisode) {
       stopAfterEpisode = false;
       updateTimerButton();

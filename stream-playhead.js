@@ -94,4 +94,5 @@
     if (document.hidden) saveNow();
   });
   window.addEventListener('pagehide', saveNow);
+  window.addEventListener('web-podcasts:save-direct-playhead', saveNow);
 })();

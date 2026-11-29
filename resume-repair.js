@@ -11,7 +11,7 @@
   let lastRepairAt = 0;
   let checkTimer = null;
 
-  const isStreamHls = () => audio.dataset.streamHls === '1';
+  const isStreamHls = () => audio.dataset.streamHls === '1' || audio.dataset.playlistMode === 'v1-progressive';
 
   function clearCheck() {
     if (checkTimer) clearTimeout(checkTimer);

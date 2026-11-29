@@ -171,6 +171,15 @@
     preparePlaylist(items).catch(() => {});
   };
 
+  window.addEventListener('web-podcasts:v1-to-direct', ({detail}) => {
+    if (!isIOSFamily()) return;
+    const start = globalTimeForKey(detail.items, detail.key);
+    if (start === null) return;
+    preparePlaylist(detail.items).then(url => {
+      if (!audio.dataset.playlistMode) startNativeHls(url, detail.items, start + detail.offsetSeconds);
+    }).catch(error => console.warn('Direct HLS handoff failed', error));
+  });
+
   window.addEventListener('storage', event => {
     if (event.key === STORAGE_KEY || event.key === FILTER_KEY) schedulePrepare();
   });

@@ -1,0 +1,8 @@
+.v1-stream-tools[hidden],.v1-stream-tools [hidden],.v1-stream-badge[hidden],#v1-player-status[hidden]{display:none!important}
+.v1-stream-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 0;font-size:.83rem;border-bottom:1px solid var(--line)}
+.v1-stream-tools select,.v1-stream-tools button{border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);padding:5px 10px;font:inherit}
+.v1-stream-tools select{min-height:34px}
+.v1-stream-tools [data-v1-info]{color:var(--muted)}
+.v1-stream-badge{float:right;margin-left:8px;border:1px solid var(--line);border-radius:5px;padding:2px 5px;font-size:.72rem;color:var(--muted)}
+#v1-player-status{grid-column:1/-1;color:var(--muted);font-size:.72rem}
+.v1-stream-player #seekControl{background:linear-gradient(90deg,#bbb 0 var(--v1-ready,0%),#e8e8e8 var(--v1-ready,0%) 100%);border-radius:10px}
