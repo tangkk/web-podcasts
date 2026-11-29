@@ -13,7 +13,7 @@
   const deviceKey = storagePrefix + 'v1-stream-device';
   const deviceId = localStorage.getItem(deviceKey) || crypto.randomUUID();
   localStorage.setItem(deviceKey, deviceId);
-  let preference = localStorage.getItem(storagePrefix + 'stream-source') || 'direct';
+  let preference = localStorage.getItem(storagePrefix + 'stream-source') || 'v1';
   let active = null;
   let starting = false;
   let pollTimer;

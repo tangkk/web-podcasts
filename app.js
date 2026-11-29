@@ -209,16 +209,48 @@ function toggleFavorite(id) {
   render();
 }
 
+const v1Podcasts = location.origin === 'https://media.tangkk-x2o.com' && location.pathname.startsWith('/web-podcasts/');
+const episodeRoute = document.querySelector('#episode-route');
+const episodeRouteKey = 'web-podcasts:episode-route';
+function podcastPlaybackUrl(showId, episode) {
+  if (!v1Podcasts || episodeRoute.value === 'direct') return episode.audio;
+  return location.origin + '/listening-api/podcast/' + encodeURIComponent(showId) + '?episode=' + encodeURIComponent(episode.id);
+}
+if (v1Podcasts) {
+  document.querySelector('#episode-route-label').hidden = false;
+  document.querySelector('#podcastIntro').textContent = '精選華語與英語免費播客。可透過 V1 收聽單集，或在「流」中邊下邊播。';
+  episodeRoute.value = localStorage.getItem(episodeRouteKey) === 'direct' ? 'direct' : 'v1';
+  episodeRoute.addEventListener('change', () => {
+    localStorage.setItem(episodeRouteKey, episodeRoute.value);
+    if (!state.current?.audio || els.audio.dataset.playlistMode) return;
+    const {showId, episodeId, audio} = state.current;
+    const next = podcastPlaybackUrl(showId, {id:episodeId, audio});
+    const shouldPlay = !els.audio.paused;
+    const position = els.audio.currentTime;
+    els.audio.addEventListener('loadedmetadata', () => {
+      if (els.audio.src !== new URL(next, location.href).href) return;
+      if (position > 0) els.audio.currentTime = Math.min(position, Math.max(0, els.audio.duration - 0.25));
+    }, {once:true});
+    els.audio.src = next;
+    els.audio.load();
+    if (shouldPlay) els.audio.play().catch(() => {});
+  });
+}
+
 async function toggleEpisode(show, episode) {
-  const same = state.current?.showId === show.id && state.current?.episodeId === episode.id;
+  const source = podcastPlaybackUrl(show.id, episode);
+  const same = state.current?.showId === show.id && state.current?.episodeId === episode.id &&
+    els.audio.src === new URL(source, location.href).href;
   if (same && !els.audio.paused) { els.audio.pause(); return; }
   if (!same) {
-    state.current = {showId: show.id, episodeId: episode.id};
+    state.current = {showId: show.id, episodeId: episode.id, audio:episode.audio};
     els.player.hidden = false;
     els.artwork.src = show.artwork;
     els.nowShow.textContent = show.name;
     els.nowTitle.textContent = episode.title;
-    els.audio.src = episode.audio;
+    delete els.audio.dataset.streamHls;
+    delete els.audio.dataset.playlistMode;
+    els.audio.src = source;
     els.audio.load();
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({title: episode.title, artist: show.name, album: show.publisher, artwork: show.artwork ? [{src: show.artwork}] : []});

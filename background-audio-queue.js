@@ -65,7 +65,7 @@
 
   function prepareQueue() {
     const next = upcomingEpisodes();
-    const key = `${reverseAutoplay() ? 'reverse' : 'default'}|${next.map(({ show, episode }) => `${show.id}:${episode.id}`).join('|')}`;
+    const key = `${reverseAutoplay() ? 'reverse' : 'default'}|${next.map(({ show, episode }) => podcastPlaybackUrl(show.id, episode)).join('|')}`;
     if (key === preparedKey) return;
     preparedKey = key;
 
@@ -75,9 +75,10 @@
         clearSlot(slot);
         return;
       }
-      if (slot.src === item.episode.audio) return;
+      const source = podcastPlaybackUrl(item.show.id, item.episode);
+      if (slot.src === source) return;
       slot.preload = 'metadata';
-      slot.src = item.episode.audio;
+      slot.src = source;
       slot.dataset.showId = item.show.id;
       slot.dataset.episodeId = item.episode.id;
       slot.load();
