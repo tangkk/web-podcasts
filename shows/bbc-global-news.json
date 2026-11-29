@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pq7pk0",
+      "title": "The Global Story: How to prove a genocide",
+      "description": "On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority. The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were killed and more 700,000 were forced to flee to neighbouring Bangladesh. The ICJ ruling marks the first time a state has ever been found guilty of genocide by an international court. As",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "duration": "1722",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pq7pk0"
+    },
+    {
       "id": "urn:bbc:podcast:p0pqgb4r",
       "title": "Dozens killed in government airstrikes in Myanmar",
       "description": "A series of air attacks carried out by government forces in Myanmar kill dozens of people in the latest deaths in the country's civil war. Strikes hit a wedding venue, a school and a market. Also: in Israel, the opposition leader, Gadi Eisenkot, and the caretaker prime minister, Benjamin Netanyahu, are set to discuss power sharing. Argentina's bid to block an oil exploration project near the Falkland Islands has been",
@@ -4151,5 +4160,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-11-29T07:38:06.289Z"
+  "checkedAt": "2026-11-29T20:38:44.722Z"
 }
