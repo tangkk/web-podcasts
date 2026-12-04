@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0prjdxx",
+      "title": "Five killed in explosion at Russian nuclear facility",
+      "description": "Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had \"spontaneously detonated at a site manufacturing conventional ammunition\". Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vic",
+      "publishedAt": "2026-12-04T16:08:00.000Z",
+      "duration": "1781",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0prjdxx"
+    },
+    {
       "id": "urn:bbc:podcast:p0prdwhz",
       "title": "Jensen Huang gets fierce public grilling in Congress",
       "description": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four ",
@@ -4241,5 +4250,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-04T07:59:53.259Z"
+  "checkedAt": "2026-12-04T20:57:04.508Z"
 }
