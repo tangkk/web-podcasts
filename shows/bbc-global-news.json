@@ -10,6 +10,24 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0prdwhz",
+      "title": "Jensen Huang gets fierce public grilling in Congress",
+      "description": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four ",
+      "publishedAt": "2026-12-04T05:15:00.000Z",
+      "duration": "1631",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0prdwhz"
+    },
+    {
+      "id": "urn:bbc:podcast:p0pr95bg",
+      "title": "This year's El Niño weather pattern strongest ever",
+      "description": "The World Meteorological Organisation has warned that the strongest El Niño weather phenomenon ever recorded is expected to intensify even further in the coming weeks. The UN body says El Niño is already being linked to floods and droughts around the world and an unprecedented surge in global temperatures. Also: eight tech giants join forces to call for better encryption amid fears over the power of AI. Nearly 4,000 ",
+      "publishedAt": "2026-12-03T16:32:00.000Z",
+      "duration": "1740",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr9461.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pr95bg"
+    },
+    {
       "id": "urn:bbc:podcast:p0pr5k7w",
       "title": "Execution of US Army mass shooter set to proceed",
       "description": "A US appeals court has allowed the Fort Hood shooter's firing squad execution to go ahead, reversing a previous decision. Nidal Hasan's lawyers say they will appeal to the Supreme Court to intervene. Also: Nvidia's top lawyer contradicts Jensen Huang in closed-door testimony; heavy rain floods temporary shelters in Gaza; Britain's Prince Harry is refused extra security; astronomers unveil an extraordinary map of our ",
@@ -4223,5 +4241,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-03T07:40:45.610Z"
+  "checkedAt": "2026-12-04T07:59:53.259Z"
 }

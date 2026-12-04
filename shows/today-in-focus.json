@@ -10,12 +10,39 @@
   "description": "Today in Focus brings you closer to the Guardian's journalism. Our award-winning morning edition hosted by Nosheen Iqbal, Annie Kelly and Helen Pidd combines on-the-ground reporting, insightful analysis and personal testimony from the people at the heart of the stories that matter, to give you a deeper understanding of the world we live in. And to make sense of a rapidly-changing news cycle, our new evening edition 'The Latest' hosted by Lucy Hough, brings you up to speed on the big news story of the day in just 10 minutes. Available on YouTube and all podcast platforms.",
   "episodes": [
     {
+      "id": "6b1149868f08be217e68e47b",
+      "title": "The ex-president on trial for his deadly ‘war on drugs’",
+      "description": "Rodrigo Duterte, the 81-year-old former president of the Philippines, is facing charges of crimes against humanity at the international criminal court for his brutal ‘war on drugs’. Aurora Almendral reports on his legacy and the victims seeking justice.. Help support our independent journalism at theguardian.com/infocus",
+      "publishedAt": "2026-12-04T03:00:32.000Z",
+      "duration": "00:27:42",
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/03-76962-2026_12_3_Tif_Duterte_Trial_Final.mp3",
+      "link": ""
+    },
+    {
+      "id": "6b118a048f08df9b8a65f305",
+      "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
+      "description": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency iss",
+      "publishedAt": "2026-12-03T17:48:00.000Z",
+      "duration": "00:10:46",
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/03-64002-031226AIENCRYPTIONAISHADOWNTheLatest.mp3",
+      "link": ""
+    },
+    {
       "id": "6b107c008f08730c4c5f79a6",
       "title": "Inside ‘the world’s most humane prison’",
       "description": "Helen Pidd heads to Storstrøm – a maximum security jail near Copenhagen – to ask whether there is anything to learn from the Danish approach to prisons. Help support our independent journalism at theguardian.com/infocus",
       "publishedAt": "2026-12-03T03:00:38.000Z",
       "duration": "00:33:05",
       "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/02-73864-20261203tifstorstrom.mp3",
+      "link": ""
+    },
+    {
+      "id": "6b107c008f08730c4c5f79a6",
+      "title": "Inside ‘the world’s most humane prison’",
+      "description": "Helen Pidd heads to Storstrøm – a maximum security jail near Copenhagen – to ask whether there is anything to learn from the Danish approach to prisons. Help support our independent journalism at theguardian.com/infocus",
+      "publishedAt": "2026-12-03T03:00:38.000Z",
+      "duration": "00:33:05",
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/03-59968-20261203tifstorstrom2.mp3",
       "link": ""
     },
     {
@@ -4025,5 +4052,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-03T07:40:45.620Z"
+  "checkedAt": "2026-12-04T07:59:53.169Z"
 }
