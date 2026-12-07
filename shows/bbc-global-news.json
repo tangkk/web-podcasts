@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0prvtxp",
+      "title": "Eisenkot announces new government to oust Netanyahu",
+      "description": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be ap",
+      "publishedAt": "2026-12-07T05:21:00.000Z",
+      "duration": "1869",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0prvtxp"
+    },
+    {
       "id": "urn:bbc:podcast:p0prgyxf",
       "title": "The Global Story: The journalist who took on Rodrigo Duterte",
       "description": "Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and ",
@@ -4286,5 +4295,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-06T20:39:29.564Z"
+  "checkedAt": "2026-12-07T08:27:17.247Z"
 }
