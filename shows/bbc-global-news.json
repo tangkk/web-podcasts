@@ -10,6 +10,24 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0ps52pp",
+      "title": "Germany gets first far-right state premier since WW2",
+      "description": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "duration": "1550",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ps52pp"
+    },
+    {
+      "id": "urn:bbc:podcast:p0ps164l",
+      "title": "NASA publishes 'magical' first images from new telescope",
+      "description": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces ",
+      "publishedAt": "2026-12-08T05:53:00.000Z",
+      "duration": "1720",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ps164l"
+    },
+    {
       "id": "urn:bbc:podcast:p0pryx8k",
       "title": "Global battery giant suffers cyber attack",
       "description": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading i",
@@ -4304,5 +4322,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-08T02:13:44.327Z"
+  "checkedAt": "2026-12-08T18:40:52.530Z"
 }
