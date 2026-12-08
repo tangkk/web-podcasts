@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pryx8k",
+      "title": "Global battery giant suffers cyber attack",
+      "description": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading i",
+      "publishedAt": "2026-12-07T16:05:00.000Z",
+      "duration": "1471",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pryx8k"
+    },
+    {
       "id": "urn:bbc:podcast:p0prvtxp",
       "title": "Eisenkot announces new government to oust Netanyahu",
       "description": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be ap",
@@ -4295,5 +4304,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-07T08:27:17.247Z"
+  "checkedAt": "2026-12-08T02:13:44.327Z"
 }
