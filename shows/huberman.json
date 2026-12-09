@@ -6,7 +6,7 @@
   "region": "美國",
   "category": "科學健康",
   "feed": "https://feeds.megaphone.fm/hubermanlab",
-  "artwork": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "artwork": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
   "description": "The Huberman Lab podcast is hosted by Andrew Huberman, Ph.D., a neuroscientist and tenured professor in the department of neurobiology, and by courtesy, psychiatry and behavioral sciences at Stanford School of Medicine. The podcast discusses neuroscience and science-based tools, including how our brain and its connections with the organs of our body control our perceptions, our behaviors, and our health, as well as existing and emerging tools for measuring and changing how our nervous system works. Huberman has made numerous significant contributions to the fields of brain development, brain function, and neural plasticity, which is the ability of our nervous system to rewire and learn new behaviors, skills, and cognitive functioning. He is a McKnight Foundation and Pew Foundation Fellow and was awarded the Cogan Award, given to the scientist making the most significant discoveries in the study of vision, in 2017.&nbsp; Work from the Huberman Laboratory at Stanford School of Medicine has been published in top journals, including Nature, Science, and Cell, and has been featured in TIME, BBC, Scientific American, Discover, and other top media outlets. In 2021, Dr. Huberman launched the Huberman Lab podcast. The podcast is frequently ranked in the top 10 of all podcasts globally and is often ranked #1 in the categories of Science, Education, and Health & Fitness.",
   "episodes": [
     {
@@ -14,7 +14,7 @@
       "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
       "description": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning, creativity and mood",
       "publishedAt": "2026-12-07T09:00:00.000Z",
-      "duration": "8056",
+      "duration": "8071",
       "audio": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
       "link": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon"
     },
@@ -277,7 +277,7 @@
       "publishedAt": "2026-08-27T08:00:00.000Z",
       "duration": "2313",
       "audio": "https://traffic.megaphone.fm/SCIM2465421786.mp3",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/essentials-diet-and-nutrition-for-mental-health-chris-palmer"
     },
     {
       "id": "00d955ca-9f69-11f1-b5db-4f7c8998f802",
@@ -304,7 +304,7 @@
       "publishedAt": "2026-08-17T08:00:00.000Z",
       "duration": "7785",
       "audio": "https://traffic.megaphone.fm/SCIM1222961716.mp3",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/neuroscience-of-emotions-and-tools-for-improving-emotion-regulation-ralph-adolphs"
     },
     {
       "id": "d5bc4646-96ca-11f1-aaf8-2bcc5308b57c",
@@ -466,7 +466,7 @@
       "publishedAt": "2026-06-15T08:00:00.000Z",
       "duration": "10525",
       "audio": "https://traffic.megaphone.fm/SCIM2498586099.mp3",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/the-mental-frame-and-specific-daily-actions-to-succeed-andy-stumpf"
     },
     {
       "id": "f70fb0f4-64b5-11f1-a007-8f725da7d012",
@@ -574,7 +574,7 @@
       "publishedAt": "2026-05-04T08:00:00.000Z",
       "duration": "7817",
       "audio": "https://traffic.megaphone.fm/SCIM9301011958.mp3?updated=1777872876",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/tools-to-bolster-your-mental-health-and-confidence-paul-conti"
     },
     {
       "id": "996cb320-444e-11f1-9918-8b74615a3b82",
@@ -592,7 +592,7 @@
       "publishedAt": "2026-04-27T08:00:00.000Z",
       "duration": "9366",
       "audio": "https://traffic.megaphone.fm/SCIM7501986841.mp3?updated=1777260985",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/male-roles-obligations-and-options-for-building-a-fulfilling-life-scott-galloway"
     },
     {
       "id": "c43eecb2-3ec7-11f1-ba1c-678e21968de5",
@@ -759,7 +759,7 @@
     {
       "id": "2544007c-0d5b-11f1-8ed1-d36fdc75f1ae",
       "title": "Essentials: Optimize Your Exercise Program with Science-Based Tools | Jeff Cavaliere",
-      "description": "In this Huberman Lab Essentials episode, my guest is Jeff Cavaliere, MSPT, CSCS, a physical therapist, strength coach and the founder of ATHLEAN-X, an online training platform. We explain the foundations of an effective training program, including how to structure your weekly workouts and recovery to match your goals and schedule. We also discuss effective warm-ups and stretching, strategies to reduce injury risk and",
+      "description": "In this&nbsp;Huberman Lab Essentials&nbsp;episode, my guest is Jeff Cavaliere, MSPT, CSCS, a physical therapist, strength coach and the founder of ATHLEAN-X, an online training platform. We explain the foundations of an effective training program, including how to structure your weekly workouts and recovery to match your goals and schedule. We also discuss effective warm-ups and stretching, strategies to reduce injur",
       "publishedAt": "2026-02-19T09:00:00.000Z",
       "duration": "2400",
       "audio": "https://traffic.megaphone.fm/SCIM7631643288.mp3?updated=1771484503",
@@ -777,7 +777,7 @@
     {
       "id": "27764768-0777-11f1-ae6a-2349a01fcc14",
       "title": "Essentials: The Science of Love, Desire & Attachment",
-      "description": "In this Huberman Lab Essentials episode, I explore the psychology and biology of desire, love and attachment. I explain how childhood attachment styles can shape adult romantic relationships and how the brain and body systems influence emotional bonds. I also discuss supplements that may support a healthy libido and practical, science-based tools for understanding your relationship patterns and building stronger rela",
+      "description": "In this&nbsp;Huberman Lab Essentials&nbsp;episode, I explore the psychology and biology of desire, love and attachment. I explain how childhood attachment styles can shape adult romantic relationships and how the brain and body systems influence emotional bonds. I also discuss supplements that may support a healthy libido and practical, science-based tools for understanding your relationship patterns and building str",
       "publishedAt": "2026-02-12T09:00:00.000Z",
       "duration": "2391",
       "audio": "https://traffic.megaphone.fm/SCIM2867774522.mp3?updated=1770910372",
@@ -799,7 +799,7 @@
       "publishedAt": "2026-02-05T09:00:00.000Z",
       "duration": "2330",
       "audio": "https://traffic.megaphone.fm/SCIM7334257872.mp3?updated=1770860133",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/essentials-the-science-and-practice-of-movement-ido-portal"
     },
     {
       "id": "d70ab042-fffc-11f0-b6c8-d32329ebb78c",
@@ -907,7 +907,7 @@
       "publishedAt": "2025-12-25T09:00:00.000Z",
       "duration": "2530",
       "audio": "https://traffic.megaphone.fm/SCIM8309533836.mp3?updated=1766645399",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/essentials-how-to-optimize-your-hormones-for-health-and-vitality-kyle-gillett"
     },
     {
       "id": "dc5610d4-def8-11f0-b8ae-ff1fbe9636b9",
@@ -979,7 +979,7 @@
       "publishedAt": "2025-11-27T09:00:00.000Z",
       "duration": "2392",
       "audio": "https://traffic.megaphone.fm/SCIM2804799179.mp3?updated=1764825768",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/essentials-hypnosis-enhance-mental-physical-health-performance-david-spiegel"
     },
     {
       "id": "02a20236-c8ea-11f0-bff6-736453fa059c",
@@ -1006,7 +1006,7 @@
       "publishedAt": "2025-11-17T09:00:00.000Z",
       "duration": "8795",
       "audio": "https://traffic.megaphone.fm/SCIM9739579695.mp3?updated=1764727385",
-      "link": ""
+      "link": "https://www.hubermanlab.com/episode/speak-clearly-with-confidence-matt-abrahams"
     },
     {
       "id": "e4778e98-c04c-11f0-a39d-83ed08e38562",
@@ -1767,7 +1767,7 @@
     {
       "id": "f0376218-dece-11ef-b032-ab552788584b",
       "title": "Essentials: How to Increase Motivation & Drive",
-      "description": "In this Huberman Lab Essentials episode, I explain the biological mechanism behind motivation and drive, as well as discuss practical tools for overcoming procrastination. I discuss the key role dopamine plays in driving cravings and motivating action. I explain how dopamine regulates the balance between pleasure and pain, and what happens when this system becomes dysregulated, leading to addiction. I discuss the rol",
+      "description": "In this Huberman Lab Essentials episode, I explain the biological mechanism behind motivation and drive, as well as discuss practical tools for overcoming procrastination.&nbsp; I discuss the key role dopamine plays in driving cravings and motivating action. I explain how dopamine regulates the balance between pleasure and pain, and what happens when this system becomes dysregulated, leading to addiction. I discuss t",
       "publishedAt": "2025-01-30T09:00:00.000Z",
       "duration": "2369",
       "audio": "https://traffic.megaphone.fm/SCIM9927628276.mp3?updated=1753150425",
@@ -1785,7 +1785,7 @@
     {
       "id": "1a1cb9c4-d91c-11ef-8ff0-cf14529548ad",
       "title": "Essentials: How Foods & Nutrients Control Our Moods",
-      "description": "In this Huberman Lab Essentials episode, I explain how the different nutrients and foods we eat impact our emotions and overall mood. I discuss how the mind-body connection shapes our food choices and cravings, highlighting the roles of key neurotransmitters like dopamine and serotonin in driving eating behaviors. I explain the biological mechanisms behind cravings for specific foods, such as sugar, and how psycholog",
+      "description": "In this Huberman Lab Essentials episode,&nbsp;I explain how the different nutrients and foods we eat impact our emotions and overall mood. I discuss how the mind-body connection shapes our food choices and cravings, highlighting the roles of key neurotransmitters like dopamine and serotonin in driving eating behaviors. I explain the biological mechanisms behind cravings for specific foods, such as sugar, and how psyc",
       "publishedAt": "2025-01-23T09:00:00.000Z",
       "duration": "2224",
       "audio": "https://traffic.megaphone.fm/SCIM4673722562.mp3?updated=1753150096",
@@ -1857,7 +1857,7 @@
     {
       "id": "15e972cc-c31c-11ef-a2fd-47823326b4fd",
       "title": "Essentials: How to Learn Faster by Using Failures, Movement & Balance",
-      "description": "In this Huberman Lab Essentials episode, I explain how making mistakes and perceived frustration drive learning and how movement enhances the brain’s adaptability. I explain how making errors triggers the release of neurotransmitters, such as dopamine, which are essential for learning. I also discuss the differences between how neuroplasticity occurs in children and adults, focusing on the varying requirements and ef",
+      "description": "In this Huberman Lab Essentials episode, I explain how making mistakes and perceived frustration drive learning and how movement enhances the brain’s adaptability.&nbsp; I explain how making errors triggers the release of neurotransmitters, such as dopamine, which are essential for learning. I also discuss the differences between how neuroplasticity occurs in children and adults, focusing on the varying requirements ",
       "publishedAt": "2024-12-26T09:00:00.000Z",
       "duration": "2242",
       "audio": "https://traffic.megaphone.fm/SCIM3979389196.mp3?updated=1735196884",
@@ -1911,7 +1911,7 @@
     {
       "id": "50db51da-b2a4-11ef-9678-f77b39e44e38",
       "title": "Essentials: How to Defeat Jet Lag, Shift Work & Sleeplessness",
-      "description": "In this Huberman Lab Essentials episode, I explore science-backed protocols to combat jet lag, manage shift work, and optimize sleep across different stages of life. I discuss “temperature minimum” — a simple and reliable measurement that helps you quickly adjust to new time zones and counteract the negative effects of nocturnal shift work. I also provide actionable tools for regulating sleep and wake cycles in babie",
+      "description": "In this Huberman Lab Essentials episode, I explore science-backed protocols to combat jet lag, manage shift work, and optimize sleep across different stages of life.&nbsp;&nbsp; I discuss “temperature minimum” — a simple and reliable measurement that helps you quickly adjust to new time zones and counteract the negative effects of nocturnal shift work. I also provide actionable tools for regulating sleep and wake cyc",
       "publishedAt": "2024-12-05T09:00:00.000Z",
       "duration": "1827",
       "audio": "https://traffic.megaphone.fm/SCIM4876029369.mp3?updated=1733366207",
@@ -2073,7 +2073,7 @@
     {
       "id": "a99e69d0-635b-11ef-bf68-a39df0c12fa4",
       "title": "Optimal Protocols for Studying & Learning",
-      "description": "In this episode, I discuss science-supported protocols to optimize your depth and rate of learning of material and skills. I explain the neurobiology of learning and neuroplasticity and how correctly timed, self-directed test-taking can be leveraged to improve learning and prevent forgetting. I discuss the study habits of the most successful learners, ways to limit distractions, how to set study goals, and how tests ",
+      "description": "In this episode, I discuss science-supported protocols to optimize your depth and rate of learning of material and skills. I explain the neurobiology of learning and neuroplasticity and how correctly timed, self-directed test-taking can be leveraged to improve learning and prevent forgetting.&nbsp; I discuss the study habits of the most successful learners, ways to limit distractions, how to set study goals, and how ",
       "publishedAt": "2024-08-26T08:00:00.000Z",
       "duration": "6098",
       "audio": "https://traffic.megaphone.fm/SCIM3722040660.mp3?updated=1742614506",
@@ -2118,7 +2118,7 @@
     {
       "id": "d564309a-4d62-11ef-a043-7fcce4a96067",
       "title": "Supplements for Longevity & Their Efficacy | Dr. Peter Attia",
-      "description": "In this episode, my guest is Dr. Peter Attia, M.D., a Stanford and Johns Hopkins School of Medicine-trained physician expert in improving human healthspan and lifespan. Dr. Attia is also the host of The Drive podcast and author of the best-selling book Outlive. We discuss the NAD pathway in human cells and its possible links to aging and health. We evaluate how supplementation can augment molecules in the NAD pathway",
+      "description": "In this episode, my guest is Dr. Peter Attia, M.D., a Stanford and Johns Hopkins School of Medicine-trained physician expert in improving human healthspan and lifespan. Dr. Attia is also the host of The Drive podcast and author of the best-selling book Outlive.&nbsp; We discuss the NAD pathway in human cells and its possible links to aging and health. We evaluate how supplementation can augment molecules in the NAD p",
       "publishedAt": "2024-07-29T08:00:00.000Z",
       "duration": "9041",
       "audio": "https://traffic.megaphone.fm/SCIM7110594668.mp3?updated=1722231082",
@@ -2244,7 +2244,7 @@
     {
       "id": "265eaece-0cd8-11ef-a632-e38ba0e7f06f",
       "title": "GUEST SERIES | Dr. Matt Walker: The Science of Dreams, Nightmares & Lucid Dreaming",
-      "description": "This is episode 6 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley and a leading public educator on sleep for mental and physical health, learning and human performance. In this episode, we discuss dreaming, including the biological mechanism of dreams, what dreams mean and their role in daytime life. We explore ho",
+      "description": "This is episode 6 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley and a leading public educator on sleep for mental and physical health, learning and human performance. In this episode, we discuss dreaming, including the biological mechanism of dreams, what dreams mean and their role in daytime life.&nbsp; We expl",
       "publishedAt": "2024-05-08T08:00:00.000Z",
       "duration": "9185",
       "audio": "https://traffic.megaphone.fm/SCIM1698271951.mp3?updated=1715139686",
@@ -2253,7 +2253,7 @@
     {
       "id": "bca20ce6-0b39-11ef-baef-33780c8466e6",
       "title": "Transform Your Health by Improving Metabolism, Hormone & Blood Sugar Regulation | Dr. Casey Means",
-      "description": "In this episode, my guest is Dr. Casey Means, M.D., a physician trained at Stanford University School of Medicine, an expert on metabolic health and the author of the book, \"Good Energy.\" We discuss how to leverage nutrition, exercise and environmental factors to enhance your metabolic health by improving mitochondrial function, hormone and blood sugar regulation. We also explore how fasting, deliberate cold exposure",
+      "description": "In this episode, my guest is Dr. Casey Means, M.D., a physician trained at Stanford University School of Medicine, an expert on metabolic health and the author of the book, \"Good Energy.\"&nbsp;We discuss how to leverage nutrition, exercise&nbsp;and environmental factors to enhance your metabolic health by improving mitochondrial function, hormone and blood sugar regulation.&nbsp; We also explore how fasting, delibera",
       "publishedAt": "2024-05-06T08:00:00.000Z",
       "duration": "10315",
       "audio": "https://traffic.megaphone.fm/SCIM3664199211.mp3?updated=1747805783",
@@ -2262,7 +2262,7 @@
     {
       "id": "d79cc180-076f-11ef-8968-27a6f71b702d",
       "title": "GUEST SERIES | Dr. Matt Walker: Improve Sleep to Boost Mood & Emotional Regulation",
-      "description": "This is episode 5 of our 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley and the host of The Matt Walker Podcast. In this episode, we explain the connection between sleep and mood, emotional regulation and mental well-being. We explain the role of rapid eye movement (REM) sleep in processing emotions and emotional memo",
+      "description": "This is episode 5 of our 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley and the host of The Matt Walker Podcast. In this episode, we explain the connection between sleep and mood, emotional regulation and mental well-being.&nbsp; We explain the role of rapid eye movement (REM) sleep in processing emotions and emotiona",
       "publishedAt": "2024-05-01T08:00:00.000Z",
       "duration": "8113",
       "audio": "https://traffic.megaphone.fm/SCIM1989437288.mp3?updated=1714568404",
@@ -2280,7 +2280,7 @@
     {
       "id": "807abac2-0587-11ef-8d0a-9f0d25ac29b5",
       "title": "Protocols to Strengthen & Pain Proof Your Back",
-      "description": "In this episode, I explain how to strengthen and build a stable, pain-free back and how to reduce or eliminate existing back pain. I explain the anatomy and physiology of the spinal cord and vertebrae, intervertebral disks and nerve pathways, and the abdominal and back muscles that together can be leveraged to stabilize the back. Then, I describe protocols: “McGill’s Big 3” exercises, a highly effective psoas stretch",
+      "description": "In this episode, I explain how to strengthen and build a stable, pain-free back and how to reduce or eliminate existing back pain. I explain the anatomy and physiology of the spinal cord and vertebrae, intervertebral disks and nerve pathways, and the abdominal and back muscles that together can be leveraged to stabilize the back.&nbsp; Then, I describe protocols: “McGill’s Big 3” exercises, a highly effective psoas s",
       "publishedAt": "2024-04-29T08:00:00.000Z",
       "duration": "7369",
       "audio": "https://traffic.megaphone.fm/SCIM8264963647.mp3?updated=1747805866",
@@ -2289,7 +2289,7 @@
     {
       "id": "75aea2a0-01ce-11ef-bc39-f32612f1fc6a",
       "title": "GUEST SERIES | Dr. Matt Walker: Using Sleep to Improve Learning, Creativity & Memory",
-      "description": "This is episode 4 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley, and author of the best-selling book \"Why We Sleep.\" In this episode, we discuss the relationship between sleep, learning and creativity. We explain why and how sleep before and after a learning bout can improve memory and performance for both cogni",
+      "description": "This is episode 4 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley, and author of the best-selling book \"Why We Sleep.\" In this episode, we discuss the relationship between sleep, learning and creativity.&nbsp; We explain why and how sleep before and after a learning bout can improve memory and performance for both",
       "publishedAt": "2024-04-24T08:00:00.000Z",
       "duration": "8907",
       "audio": "https://traffic.megaphone.fm/SCIM9549338704.mp3?updated=1713935625",
@@ -2316,7 +2316,7 @@
     {
       "id": "9de992c2-fc68-11ee-929d-9f786d40b03a",
       "title": "GUEST SERIES | Dr. Matt Walker: How to Structure Your Sleep, Use Naps & Time Caffeine",
-      "description": "This is episode 3 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley, and leading public educator about the role of sleep in health, disease and performance. We explain how our sleep architecture changes as we age. We also cover how childhood development and aging affect sleep biology and needs. We also discuss wheth",
+      "description": "This is episode 3 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., a professor of neuroscience and psychology at the University of California, Berkeley, and leading public educator about the role of sleep in health, disease and performance.&nbsp; We explain how our sleep architecture changes as we age. We also cover how childhood development and aging affect sleep biology and needs. We also discuss",
       "publishedAt": "2024-04-17T08:00:00.000Z",
       "duration": "8338",
       "audio": "https://traffic.megaphone.fm/SCIM8589399999.mp3?updated=1713326204",
@@ -2352,7 +2352,7 @@
     {
       "id": "fec6688e-f152-11ee-a2d3-e7db541bc468",
       "title": "GUEST SERIES | Dr. Matt Walker: The Biology of Sleep & Your Unique Sleep Needs",
-      "description": "In this episode 1 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D., professor of neuroscience and psychology and founder of the Center for Human Sleep Science at the University of California, Berkeley, and the author of the book “Why We Sleep” discusses the essential role that sleep plays in our health. We cover how sleep affects our hormones, immune system, learning and memory, mood, appetite, and ",
+      "description": "In this episode 1 of a 6-part special series on sleep with Dr. Matthew Walker, Ph.D.,&nbsp;professor of neuroscience and psychology and founder of the Center for Human Sleep Science at the University of California, Berkeley, and the author of the book “Why We Sleep” discusses the essential role that sleep plays in our health. We cover how sleep affects our hormones, immune system, learning and memory, mood, appetite,",
       "publishedAt": "2024-04-03T08:00:00.000Z",
       "duration": "10773",
       "audio": "https://traffic.megaphone.fm/SCIM9752150487.mp3?updated=1713326221",
@@ -2370,7 +2370,7 @@
     {
       "id": "e5ad26be-ea5c-11ee-9a5f-abf27e5a83d0",
       "title": "What Magic & Mind Reading Reveal About the Brain | Asi Wind",
-      "description": "In this episode, my guest is Asi Wind. He's one of the world’s top magicians and mentalists. We discuss what magic and mentalism reveal about the human mind, including how memories are made, how to erase them, and how and why we perceive things the way we do, all in the context of how he performs his astonishing tricks. Asi explains that magic works because it involves storytelling, which is key to how we organize me",
+      "description": "In this episode, my guest is Asi Wind. He's one of the world’s top magicians and mentalists.&nbsp; We discuss what magic and mentalism reveal about the human mind, including how memories are made, how to erase them, and how and why we perceive things the way we do, all in the context of how he performs his astonishing tricks.&nbsp; Asi explains that magic works because it involves storytelling, which is key to how we",
       "publishedAt": "2024-03-25T08:00:00.000Z",
       "duration": "10001",
       "audio": "https://traffic.megaphone.fm/SCIM6818902310.mp3?updated=1747806134",
@@ -2388,7 +2388,7 @@
     {
       "id": "e188f5cc-e4d5-11ee-a2c6-7f2b8cb15586",
       "title": "How the Brain Works, Curing Blindness & How to Navigate a Career Path | Dr. E.J. Chichilnisky",
-      "description": "In this episode, my guest is Dr. E.J. Chichilnisky, Ph.D., a professor of neurosurgery and ophthalmology at Stanford University. He studies how we see and uses that information to build artificial eyes that restore vision to the blind. We discuss how understanding the retina (the light-sensing brain tissue that lines the back of our eyes) is critical to knowing how our brain works more generally. We discuss brain aug",
+      "description": "In this episode, my guest is Dr. E.J. Chichilnisky, Ph.D., a professor of neurosurgery and ophthalmology at Stanford University. He studies how we see and uses that information to build artificial eyes that restore vision to the blind.&nbsp; We discuss how understanding the retina (the light-sensing brain tissue that lines the back of our eyes) is critical to knowing how our brain works more generally.&nbsp; We discu",
       "publishedAt": "2024-03-18T08:00:00.000Z",
       "duration": "6954",
       "audio": "https://traffic.megaphone.fm/SCIM7934230780.mp3?updated=1747806381",
@@ -3018,7 +3018,7 @@
     {
       "id": "ce6b79fa-c6c3-11ed-8e60-3775c3d3dffc",
       "title": "Improve Vitality, Emotional & Physical Health & Lifespan | Dr. Peter Attia",
-      "description": "In this episode, my guest is Peter Attia, M.D. He completed his medical and advanced training at Stanford University School of Medicine, Johns Hopkins School of Medicine and the National Institutes of Health (NIH). Dr. Attia is host of the health and medicine podcast, The Drive, and the author of a new book, “Outlive: The Science & Art of Longevity,” which examines disease prevention and healthy aging, including emot",
+      "description": "In this episode, my guest is Peter Attia, M.D. He completed his medical and advanced training at Stanford University School of Medicine, Johns Hopkins School of Medicine and the National Institutes of Health (NIH). Dr. Attia is host of the health and medicine podcast,&nbsp;The Drive,&nbsp;and the author of a new book, “Outlive: The Science & Art of Longevity,” which examines disease prevention and healthy aging, incl",
       "publishedAt": "2023-03-20T08:00:00.000Z",
       "duration": "12272",
       "audio": "https://traffic.megaphone.fm/SCIM5907126956.mp3?updated=1747806885",
@@ -3126,7 +3126,7 @@
     {
       "id": "d956e3b0-a05b-11ed-9a95-b399ec9150e4",
       "title": "How to Optimize Female Hormone Health for Vitality & Longevity | Dr. Sara Gottfried",
-      "description": "My guest is Sara Gottfried, M.D., a Harvard-trained, board-certified gynecologist and clinical assistant professor of integrative medicine & nutritional sciences at Thomas Jefferson University. Dr. Gottfried specializes in hormone health, vitality and longevity using precision/personalized approaches. We discuss female hormone health, puberty, perimenopause, and menopause, hormone testing, the microbiome, stress rela",
+      "description": "My guest is Sara Gottfried, M.D., a Harvard-trained, board-certified&nbsp;gynecologist&nbsp;and clinical assistant professor of integrative medicine & nutritional sciences at Thomas Jefferson University. Dr. Gottfried specializes in hormone health, vitality and longevity using precision/personalized approaches. We discuss female hormone health, puberty, perimenopause, and menopause, hormone testing, the microbiome, s",
       "publishedAt": "2023-01-30T09:00:00.000Z",
       "duration": "9006",
       "audio": "https://traffic.megaphone.fm/SCIM5123681521.mp3?updated=1747807049",
@@ -3198,7 +3198,7 @@
     {
       "id": "4b887544-84a4-11ed-82a5-fbfc2c57671c",
       "title": "How to Become Resilient, Forge Your Identity & Lead Others | Jocko Willink",
-      "description": "My guest is Jocko Willink, a retired Navy SEAL officer and author of multiple books on effective leadership and teamwork, self-discipline and mindset, and host of the Jocko Podcast. We discuss how people can build and sculpt their identity and psychology through specific mindsets and actions and how to adapt the self to novel and challenging situations, using specific daily routines. We consider how “energy” actually",
+      "description": "My guest is Jocko Willink, a retired Navy SEAL officer and author of multiple books on effective leadership and teamwork, self-discipline and mindset, and host of the Jocko Podcast. We discuss how people can build and sculpt their identity and psychology through specific mindsets and actions and how to&nbsp;adapt the self to novel and challenging situations, using specific daily routines.&nbsp;We consider how “energy",
       "publishedAt": "2022-12-26T09:00:00.000Z",
       "duration": "14315",
       "audio": "https://traffic.megaphone.fm/SCIM5755591173.mp3?updated=1747807187",
@@ -3225,7 +3225,7 @@
     {
       "id": "7a2d1084-79d8-11ed-aa86-9bcd35056045",
       "title": "Tools for Hormone Optimization in Males | Dr. Kyle Gillett",
-      "description": "My guest is Kyle Gillett, MD, a dual board-certified physician in family medicine and obesity medicine and an expert in optimizing hormone levels to improve overall health. We discuss how to optimize male hormones using a range of nutritional and behavioral tools, exercise, and supplementation (including discussions on tongkat ali, fadogia agrestis, creatine, peptides and more). We explain how puberty and aging affec",
+      "description": "My guest is Kyle Gillett, MD, a dual board-certified physician in family medicine and obesity medicine and an expert in optimizing hormone levels to improve overall health. We discuss how to optimize male hormones using a range of nutritional and behavioral tools, exercise, and supplementation (including discussions on tongkat ali,&nbsp;fadogia agrestis, creatine, peptides and more). We explain how puberty and aging ",
       "publishedAt": "2022-12-12T09:00:00.000Z",
       "duration": "8353",
       "audio": "https://traffic.megaphone.fm/SCIM8881525886.mp3?updated=1747806860",
@@ -3459,7 +3459,7 @@
     {
       "id": "2082113c-05e4-11ed-901c-93a646d687a7",
       "title": "The Biology of Taste Perception & Sugar Craving | Dr. Charles Zuker",
-      "description": "My guest this episode is Charles Zuker, Ph.D., Professor of Biochemistry, Molecular Biophysics and Neuroscience at Columbia University and an Investigator with the Howard Hughes Medical Institute. Dr. Zuker is the world’s leading expert in the biology of taste, thirst and craving. His laboratory explores the mechanisms of taste perception, focusing on how our conscious and unconscious processing of specific foods and",
+      "description": "My guest this episode is Charles Zuker, Ph.D.,&nbsp;Professor of Biochemistry, Molecular Biophysics and Neuroscience at Columbia University and an Investigator with the Howard Hughes Medical Institute. Dr. Zuker is the world’s leading expert in the biology of taste, thirst and craving. His laboratory explores the mechanisms of taste perception, focusing on how our conscious and unconscious processing of specific food",
       "publishedAt": "2022-07-18T08:00:00.000Z",
       "duration": "7947",
       "audio": "https://traffic.megaphone.fm/SCIM7979038386.mp3?updated=1747836579",
@@ -3549,7 +3549,7 @@
     {
       "id": "ba2bd788-cf29-11ec-ac41-f368b851d545",
       "title": "Understanding & Controlling Aggression",
-      "description": "This episode I describe the neural mechanisms that activate and control aggressive states and behaviors and the role of hormones—estrogen and testosterone—in mediating violent and and/or competive aggression. I also describe tools that can be used to modulate the factors that have been shown to ‘prime’ an individual for aggression, including sunlight, estrogen sensitivity, competition within social settings, and over",
+      "description": "This episode I describe the neural mechanisms that activate and control aggressive states and behaviors and the role of hormones—estrogen and testosterone—in mediating violent and/or competitive aggression. I also describe tools that can be used to modulate the factors that have been shown to ‘prime’ an individual for aggression, including sunlight, estrogen sensitivity, competition within social settings, and overal",
       "publishedAt": "2022-05-09T08:00:00.000Z",
       "duration": "5187",
       "audio": "https://traffic.megaphone.fm/SCIM4257261370.mp3?updated=1747836404",
@@ -3720,7 +3720,7 @@
     {
       "id": "8fd04ec7-dda7-4497-a731-be008c9f2521",
       "title": "The Biology of Slowing & Reversing Aging | Dr. David Sinclair",
-      "description": "In this episode, I am joined by Dr. David Sinclair, tenured Professor of Genetics at Harvard Medical School and an expert researcher in the field of longevity. Dr. Sinclair is also the author of the book Lifespan: Why We Age & Why We Don't Have To, and the host of the Lifespan Podcast, which launches January 5, 2022. In this interview, we discuss the cellular and molecular mechanisms of aging and what we all can do t",
+      "description": "In this episode, I am joined by Dr. David Sinclair, tenured Professor of Genetics at Harvard Medical School and an expert researcher in the field of longevity. Dr. Sinclair is also the author of the book Lifespan: Why We Age & Why We Don't Have To, and the host of the Lifespan Podcast, which launches January 5, 2022.&nbsp; In this interview, we discuss the cellular and molecular mechanisms of aging and what we all ca",
       "publishedAt": "2021-12-27T09:00:00.000Z",
       "duration": "7556",
       "audio": "https://traffic.megaphone.fm/SCIM1831113627.mp3?updated=1747836975",
@@ -3846,7 +3846,7 @@
     {
       "id": "6d716961-b68f-4706-a981-ac43311c8254",
       "title": "Psychedelics for Treating Mental Disorders | Dr. Matthew Johnson",
-      "description": "This episode I discuss medical research on psychedelic compounds with Dr. Matthew Johnson, Ph.D., Professor of Psychiatry and Behavioral Sciences at Johns Hopkins School of Medicine. We discuss the biology and medical clinical-trial uses of psilocybin, MDMA, ayahuasca, DMT, and LSD. Dr. Johnson teaches us what the clinical trials in his lab are revealing about the potential these compounds hold for the treatment of d",
+      "description": "This episode I discuss medical research on psychedelic compounds with Dr. Matthew Johnson, Ph.D., Professor of Psychiatry and Behavioral Sciences at Johns Hopkins School of Medicine. We discuss the biology and medical clinical-trial uses of psilocybin, MDMA, ayahuasca, DMT, and LSD.&nbsp;Dr. Johnson teaches us what the clinical trials in his lab are revealing about the potential these compounds hold for the treatment",
       "publishedAt": "2021-09-20T08:00:00.000Z",
       "duration": "10039",
       "audio": "https://traffic.megaphone.fm/SCIM6100326247.mp3?updated=1747837620",
@@ -4196,5 +4196,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-08T18:40:54.209Z"
+  "checkedAt": "2026-12-09T11:36:26.874Z"
 }

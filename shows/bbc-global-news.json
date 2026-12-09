@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0ps76x2",
+      "title": "Chinese executive accused of smuggling Nvidia chips to China",
+      "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scand",
+      "publishedAt": "2026-12-09T05:34:00.000Z",
+      "duration": "1710",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ps76x2"
+    },
+    {
       "id": "urn:bbc:podcast:p0ps52pp",
       "title": "Germany gets first far-right state premier since WW2",
       "description": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although",
@@ -4322,5 +4331,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-08T18:40:52.530Z"
+  "checkedAt": "2026-12-09T11:36:25.621Z"
 }
