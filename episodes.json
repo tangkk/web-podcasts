@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T03:15:38.045Z",
+  "generatedAt": "2026-12-10T22:59:09.461Z",
   "showCount": 104,
-  "episodeCount": 75662,
+  "episodeCount": 75720,
   "shows": [
     {
       "id": "left-right",
@@ -43,7 +43,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:14:47.300Z",
+      "checkedAt": "2026-12-10T22:58:30.525Z",
       "error": "No playable episodes"
     },
     {
@@ -86,7 +86,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:46.930Z"
+      "checkedAt": "2026-12-10T22:58:29.977Z"
     },
     {
       "id": "story-fm",
@@ -99,6 +99,15 @@
       "feed": "https://feeds.storyfm.cn/storyfm.xml",
       "description": "欢迎收听故事FM 。在这里，我们用你的声音，讲述你的故事。合作邮箱：bd@storyfm.cn",
       "episodes": [
+        {
+          "id": "56b140c6-0497-4c61-b9f3-8ce2cac83ea4",
+          "title": "E920.为了给儿子找工作，我跑遍了整个县城的工厂",
+          "description": "故事FM ❜ 第 920 期 爱哲按： 前阵子，故事 FM 发起了一个故事征集，主题是 我被喜悦暴击的时刻 。 老听众都知道，我们之前做过几期这个主题，非常受大家的喜欢，所以我们打算重启。结果在这一次的来稿当中，有一个故事立刻抓住了我的注意力。 投稿人是一位妈妈，她给我们投稿的标题是。残疾的儿子终于找到了热爱的工作。 其实被喜悦暴击的时刻这个节目一般是一组故事，很多位讲述者，每一位讲述的朋友只要讲一个瞬间就可以了。但看到这个投稿之后，我们决定先联系这位妈妈，单独为她和她的儿子制作一期节目。以下就是她的讲述。 时间轴： 03:05 生完孩子没多久，报名参加了非典抗疫 04:42 医院确诊，孩子脑部发育不足 07:41 独自开车，闯雾送儿子上学 10:03 初中儿子被霸凌，妈妈陪孩子上学 13:33 毕业典礼，成了妈妈永远的痛 17:19 从儿子24岁，妈妈开始帮他找工作 19:56 保安真不是谁都能干的 25:44 妈妈在手术室认",
+          "publishedAt": "2026-12-10T12:51:13.000Z",
+          "duration": "3138",
+          "audio": "https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a",
+          "link": ""
+        },
         {
           "id": "06ef7bf8-b7bf-40cd-be93-8f6c26f5cb68",
           "title": "E919.原来，那时候你喜欢我",
@@ -116,19 +125,10 @@
           "duration": "4519",
           "audio": "https://tk.wavpub.com/WPTK_DJUjN6rKrMDTdgz3.m4a",
           "link": ""
-        },
-        {
-          "id": "3e1b839b-692f-4f5f-bb81-24565111dc8f",
-          "title": "河北乡村往事：一个贫困生的十年求学路",
-          "description": "故事FM ❜ 第 917 期 爱哲按： 今天的讲述者小杨，来自河北的一个小村庄，这里承载着她最深的童年记忆，也藏着许多难以向外人讲述的往事。 小杨今年 36 岁，出生在河北一个贫困的农村家庭，父母都不识字。小时候，她和姐姐、弟弟一起生活，家里靠种地和养牲口维持生计。然而，一场突如其来的意外，让这个原本就不富裕的家庭发生了巨变。 此后的很多年里，小杨辗转生活在不同亲人的屋檐下。读书、吃饭、交学费，这些对其他孩子来说再平常不过的事情，对她而言却常常需要想尽办法。 从河北乡村到外面的世界，小杨走过了一条并不容易的路。回头看，她的人生里既有不断的失去，也有来自亲人、老师那些细微却珍贵的善意。 这期节目，我们来听小杨讲述她的成长经历，以及在一次次失去与告别之后，她如何理解亲情、故乡和家的意义。 00:49-母亲烧秸秆被抓 03:14-妈妈过世了 04:45-母亲被拐的经历 08:21-父亲的撑不起这个家 10:42-爸爸想把姐姐嫁给傻子换",
-          "publishedAt": "2026-11-19T11:46:49.000Z",
-          "duration": "3048",
-          "audio": "https://tk.wavpub.com/WPTK_wQ0OKoyBatDESEqN.m4a",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:49.181Z"
+      "checkedAt": "2026-12-10T22:58:32.560Z"
     },
     {
       "id": "stovol",
@@ -170,7 +170,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:47.064Z"
+      "checkedAt": "2026-12-10T22:58:30.252Z"
     },
     {
       "id": "the-weirdo",
@@ -212,7 +212,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:14:47.300Z",
+      "checkedAt": "2026-12-10T22:58:30.526Z",
       "error": "No playable episodes"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:47.185Z"
+      "checkedAt": "2026-12-10T22:58:30.214Z"
     },
     {
       "id": "sv101",
@@ -297,7 +297,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:49.275Z"
+      "checkedAt": "2026-12-10T22:58:32.693Z"
     },
     {
       "id": "business-as-usual",
@@ -339,7 +339,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:50.321Z"
+      "checkedAt": "2026-12-10T22:58:33.710Z"
     },
     {
       "id": "invest-talk",
@@ -381,7 +381,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:14:49.238Z",
+      "checkedAt": "2026-12-10T22:58:32.607Z",
       "error": "No playable episodes"
     },
     {
@@ -424,7 +424,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:51.124Z"
+      "checkedAt": "2026-12-10T22:58:35.127Z"
     },
     {
       "id": "ritan-park",
@@ -438,9 +438,18 @@
       "description": "我们的所思所想所好奇，我们眼中的世界。",
       "episodes": [
         {
+          "id": "xmly_track_1039952029",
+          "title": "日日好物｜冬日限定好吃好喝好用推荐",
+          "description": "主播｜乐乐 嘉宾｜刘所 &nbsp;阔别几年， 「日日好物」 https://xima.tv/1_FppTiQ?_sonic=0温暖重启！回归首期，乐乐请来重磅嘉宾刘所，揭秘他从早到晚、从穿到吃的冬日好物清单。 &nbsp;带着“魔法”的牙膏，早上挤出来就先消了起床气。出门套上一件双面冲锋衣，暖和不臃肿。毛茸茸的包包不仅能背，还能靠。晚上睡不踏实，在鹅梨香的温热中放松入眠。餐桌上是松松软软的意大利圣诞传统面包，混合着果香、麦香与酒香，一口就幸福。北方冬天的限定美味是冻梨和冻柿子，刘所教你怎么吃才最过瘾！还有能随身泡的老白茶，暖暖地过完这个冬天。 &nbsp;窗外雪花漫天飘，屋内围炉煮热茶。祝大家这个冬天不冷、快乐，也欢迎在留言区与我们分享你的冬日好物。 / Timeline / 00:30 日日好物重启，刘所先来做客 01:25 魔法牙膏：冬季早晨的小确幸 05:17 双面冲锋衣：没模特身材，但有模特的胆量 09:31 毛绒包包",
+          "publishedAt": "2026-12-10T20:00:00.000Z",
+          "duration": "43:29",
+          "audio": "https://jt.ximalaya.com//GKwRIMAO8BBVAUJYZgUKsalA.m4a?channel=rss&album_id=5574153&track_id=1039952029&uid=59126029&jt=https://podcast.xmcdn.com/storages/2234-audiofreehighqps/92/51/GKwRIMAO8BBVAUJYZgUKsalA.m4a",
+          "link": "https://www.ximalaya.com/sound/1039952029"
+        },
+        {
           "id": "xmly_track_1039662599",
           "title": "东亚人的“卷”，这事竟然怪地理？！",
-          "description": "主播 | 李叔 嘉宾 | 川不过气 临川问雪 我们总以为，地理是课本里的等高线、气候带和洋流，是考试前必须记住的知识点。但真正迷人的，往往是下一句话——这是为什么？ 为什么南方的雨落在你身上，会变得黏稠？为什么乌斯怀亚的云低得仿佛触手可及？为什么东亚人总有一种停不下来的危机感？又为什么看见苍山洱海，疲惫的人就像重新充满了电？ 本期「917 访客」，李叔邀请到两位地理领域创作者：川不过气与临川问雪。川不过气拥有十年高中地理教学经验，是浙江省优质课一等奖得主。每年暑假，他骑上摩托车奔赴山河，把冰川、峡谷、风蚀壁龛和沿途的云，一一带回课堂。临川问雪是中科院博士、高校教师。她铺开一张张板书地图，让地理与诗词、历史、经济彼此照见，也让论文里的专业知识，抵达每一个具体的人。 两位老师走着不同的路，却愿意在同一件事上停留，他们让地理离开标准答案，重新进入生活。于是，地理有了触感。墨脱的冰川让人看见空间的辽阔，沙坑里流动的河水让地貌有了形状，南",
+          "description": "主播 | 李叔 嘉宾 | 川不过气 临川问雪 我们总以为，地理是课本里的等高线、气候带和洋流，是考试前必须记住的知识点。但真正迷人的，往往是下一句话——这是为什么？ 为什么南方的雨落在你身上，会变得黏稠？为什么乌斯怀亚的云低得仿佛触手可及？为什么东亚人总有一种停不下来的危机感？又为什么看见苍山洱海，疲惫的人就像重新充满了电？ 本期「917 访客」，李叔邀请到抖音精选上的两位地理领域创作者：川不过气与临川问雪。川不过气拥有十年高中地理教学经验，是浙江省优质课一等奖得主。每年暑假，他骑上摩托车奔赴山河，把冰川、峡谷、风蚀壁龛和沿途的云，一一带回课堂。临川问雪是中科院博士、高校教师。她铺开一张张板书地图，让地理与诗词、历史、经济彼此照见，也让论文里的专业知识，抵达每一个具体的人。 两位老师走着不同的路，却愿意在同一件事上停留，他们让地理离开标准答案，重新进入生活。于是，地理有了触感。墨脱的冰川让人看见空间的辽阔，沙坑里流动的河水让地貌",
           "publishedAt": "2026-12-09T20:00:00.000Z",
           "duration": "1:30:01",
           "audio": "https://jt.ximalaya.com//GKwRIJIO7r4KApsoaAUJ-JbG.m4a?channel=rss&album_id=5574153&track_id=1039662599&uid=59126029&jt=https://podcast.xmcdn.com/storages/aa36-audiofreehighqps/5D/48/GKwRIJIO7r4KApsoaAUJ-JbG.m4a",
@@ -454,19 +463,10 @@
           "duration": "1:13:06",
           "audio": "https://jt.ximalaya.com//GKwRIRwO6sKfAh3KSgUH6lAE.m4a?channel=rss&album_id=5574153&track_id=1038777245&uid=59126029&jt=https://podcast.xmcdn.com/storages/1f81-audiofreehighqps/89/1A/GKwRIRwO6sKfAh3KSgUH6lAE.m4a",
           "link": "https://www.ximalaya.com/sound/1038777245"
-        },
-        {
-          "id": "xmly_track_1037961490",
-          "title": "那年北京欢迎你，西出阳关的年轻人",
-          "description": "主播 | 李叔 嘉宾 | 梁优 此前李叔和跳海酒馆创始人梁优（二狗）录过好几次节目，但因为每次都喝多，只播出来一期。这一次，两人相聚新加坡，滴酒未沾，躺在酒店的床上录了一场别开生面的卧谈会。借着二狗的新书《西出阳关》，两人好好聊了聊北京，以及他们共同经历过的那个时代。 在二狗看来，北京是一段时间。对于土生土长的北京人李叔和2011年来京上大学的二狗来说，各自记忆中的北京有着截然不同的面貌。2000年代的北京，文艺青年们忙着看演出、看话剧、喝酒；2010年代的北京，豆瓣同城上有参加不完的活动，中关村的创业咖啡馆里坐满了怀揣商业计划书的年轻人。当年在天通苑买房的民谣歌手、骑着自行车四处路演的创业者、穿上“长衫”努力扮演CEO的李叔，共同构成了那个年代的北京图景。 来自苏北小镇的二狗，当年为何放弃了按部就班的人生，选择休学，带着几百块钱和一辆自行车远走张掖？从国营油厂的下岗潮到大众创业、万众创新，为什么经历过同一场家庭变故的两代人，对",
-          "publishedAt": "2026-12-03T20:00:00.000Z",
-          "duration": "1:24:08",
-          "audio": "https://jt.ximalaya.com//GKwRIaIO5ycSAm-RxQUGbL2v.m4a?channel=rss&album_id=5574153&track_id=1037961490&uid=59126029&jt=https://podcast.xmcdn.com/storages/4fb0-audiofreehighqps/C2/D3/GKwRIaIO5ycSAm-RxQUGbL2v.m4a",
-          "link": "https://www.ximalaya.com/sound/1037961490"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:50.457Z"
+      "checkedAt": "2026-12-10T22:58:34.310Z"
     },
     {
       "id": "tiaodao",
@@ -508,7 +508,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:14:49.641Z",
+      "checkedAt": "2026-12-10T22:58:32.979Z",
       "error": "HTTP 402"
     },
     {
@@ -551,7 +551,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:52.823Z"
+      "checkedAt": "2026-12-10T22:58:36.667Z"
     },
     {
       "id": "cw-podcast",
@@ -565,6 +565,24 @@
       "description": "【聽天下】天下雜誌精闢觀點、深度解析，不只用看的也可以用聽的！ 提供聚焦財經、國際、趨勢的優質新聞、訪談與評論，天天更新。最新節目表看這邊：https://bit.ly/3Esp2Fl 【天下零時差】早上8點聽天下，掌握國際、財經趨勢零時差。 【決策者・聽天下】天下總編輯對話產官學界關鍵領袖人物，導讀天下封面故事。 【經濟學人＠天下】每週導讀最新一期《經濟學人》，掌握世界政經趨勢。 【阿榕伯胡說科技】科技輕鬆聊，天下總主筆陳良榕暢談半導體產業趨勢與科技時事。 【永續會】投資新準則，企業好公民，永續會不會，收聽掌握ESG大機會。 【未來城市】科技、經濟和永續的總和，城市的未來，充滿無限想像。 【管理同學會】天下雜誌出版總編輯為你解析管理實務與應用。 【Off學】星期天用聽的美好時尚生活提案。 【微笑台灣】以深度旅遊和人情故事，體驗台灣鄉鎮魅力。（完整節目表：https://bit.ly/3HSN7T2 ） 【聰明慢老】陪你從日常養成保持活力不顯老的習慣。 【獨立評論】擁抱多元觀點，獨立評論帶你聽見看不見的台灣 【服務一點訣】掌握一點訣，與廣大服務業好朋友一起打拚！ 【換日線關鍵字】從台灣出發，串連全球新世代作者分享觀點與故事。（完整節目表：https://bit.ly/3RUaots ） 【天下經濟論壇】CWEF天下經濟論壇，搭建產官學菁英對話平台。 ＊姊妹頻道「天下學習」，歡迎搜尋收聽：https://pse.is/7c7lp8 ＊訂閱天下全閱讀：https://reurl.cc/g7g0EN ＊意見信箱：bill@cw.com.tw ＊「聽天下」清楚分類更好聽，下載天下雜誌App：https://topic.cw.com.tw/cwapp/applink/cwapp.html -- Hosting provided by SoundOn",
       "episodes": [
         {
+          "id": "38da49fc-7bf4-4260-b6b4-2200009ee9a4",
+          "title": "【天下零時差12.11.26】王品女婿韓帥是誰？逆轉中國市場，一年營收成長20%",
+          "description": "王品集團在中國，相比去年同期大幅成長20%，以王品、西堤兩個主力品牌為首，總店數再次突破百店規模，締造佳績的重要人物是董事長陳正輝培養的接班人女婿韓帥，他有何來頭？做了什麼？ 文：張方毓 製作團隊：錢玉紘、鄭子鴻 ＊閱讀零時差，點這看全文👀： https://pse.is/9ytj2r ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-10T21:00:00.000Z",
+          "duration": "425",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/38da49fc-7bf4-4260-b6b4-2200009ee9a4/rssFileVip.mp3?timestamp=1796937164158",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/38da49fc-7bf4-4260-b6b4-2200009ee9a4"
+        },
+        {
+          "id": "988d03e2-7125-4fd3-9634-8b2c33d95456",
+          "title": "【創新突圍】每天500筆告警、七成是誤報？AI成SOC超級實習生，資安人從救火隊升級成指揮官",
+          "description": "SOC 分析師每天要處理超過 500 筆告警，其中七成是誤報，真正的威脅反而被淹沒、團隊疲於奔命。本集邀請資誠智能風險管理諮詢公司執行董事唐雍為，拆解 AI 如何成為 SOC 超級實習生，從告警分類到威脅獵捕全面減壓，並以「Trust but Verify」原則管好 AI，讓資安團隊從救火隊升級為指揮官。 【聽完這集你會知道】 500 筆告警七成誤報：SOC 慢性失血 AI 超級實習生：強項與弱點一次看 能力三級跳：從自動分類到威脅獵捕 用 SOC-CMM 量出資安成熟度 金融業導入 AI：人工告警量減 77% 釣魚郵件處理從數小時縮到 20 分鐘 信任但驗證：AI 依風險分級授權 資安人被升級，不是被取代；明天就能做的三件事 【本集金句】 「AI可能是最好的SOC實習生，但最好的SOC，永遠需要成功如你的領導者來指揮。」 【本集關鍵字】 #SOC安全營運中心 #SOC-CMM #SOAR #UEBA #唐雍為 對談來賓：資誠智",
+          "publishedAt": "2026-12-10T05:00:00.000Z",
+          "duration": "2006",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/988d03e2-7125-4fd3-9634-8b2c33d95456/rssFileVip.mp3?timestamp=1796895691716",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/988d03e2-7125-4fd3-9634-8b2c33d95456"
+        },
+        {
           "id": "5f558447-63cc-4bd5-8abe-b51e3034afae",
           "title": "【決策者・聽天下Ep.170】人均GDP即將破5萬，但高房價、低薪資難解！中產階級消失中？",
           "description": "台灣經濟成長率站上 13.28% 的 48 年新高，人均 GDP 也即將突破 5 萬美元，但亮眼數據背後卻藏著嚴重的「K型失衡」。半導體與電子業獨自狂飆，多數內需產業卻陷入低薪、高房價與人才外流的泥淖。 這場由長期重商主義與「雙率政策」交織而成的「台灣病」，正考驗著企業的留才能力與金融體系的穩定度；若不及早時啟動漸進式改革，繁榮的果實恐會反噬成長動能。 【聽完這集你會知道】 05:01｜拆解「台灣病」與荷蘭病差異 不同於出口暴增推升幣值的荷蘭病，台灣在強勁順差下，刻意壓低台幣匯率與利率。重商主義思維雖扶植了製造業規模經濟，卻變相拿全民存款補貼出口商，引發低薪與高房價的結構性代價。 19:02｜檢視順差與房價所得比的失衡警訊 台灣出口順差佔 GDP 比重高居工業國之冠，台北房租投報率卻僅有新加坡的三分之一，民眾被迫追逐高風險的資本利得。 28:51｜解套金融風險 台幣匯率面臨「升至 28 即引爆金融危機」的緊箍咒，解方在於金管會先",
@@ -572,28 +590,10 @@
           "duration": "2032",
           "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/5f558447-63cc-4bd5-8abe-b51e3034afae/rssFileVip.mp3?timestamp=1796855458966",
           "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/5f558447-63cc-4bd5-8abe-b51e3034afae"
-        },
-        {
-          "id": "f914b9c9-a972-4f10-9f0f-32d8be08de94",
-          "title": "【天下零時差12.10.26】「全世界只有我們能提供！」英特爾先進封裝新招，憑什麼搶台積電ASIC生意？",
-          "description": "輝達GPU正面臨ASIC的挑戰，英特爾先進封裝也選擇從ASIC切入。打入微軟、AWS和思科的平台，能否幫英特爾扭轉落後局面？ 文：林宏達 製作團隊：莊志偉、張雅媛、鄭子鴻 ＊閱讀零時差，點這看全文👀： https://pse.is/9ykv98 ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-09T21:00:00.000Z",
-          "duration": "406",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/f914b9c9-a972-4f10-9f0f-32d8be08de94/rssFileVip.mp3?timestamp=1796854913677",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/f914b9c9-a972-4f10-9f0f-32d8be08de94"
-        },
-        {
-          "id": "7c7b521a-3a8e-4ab6-96b2-850ecd19f026",
-          "title": "【永續會Ep.125】打造台灣公共自行車文化！微笑單車 YouBike 如何靠電輔車與「減碳存摺」串聯城市永續？",
-          "description": "台灣人平日通勤、假日休閒，少不了共享單車！本集邀請微笑單車 YouBike 企劃室 Duncan，揭秘台灣如何靠公私協力，打造出獨特的公共自行車文化，以及高周轉率與電輔車維運幕後，並分享「減碳存摺」如何從個人、企業到校園，把低碳行動變成看得見的數字與獎勵。 【聽完這集你會知道】 00:01｜永續城市的起點：面對汽機車數量攀升造成的擁塞與空氣污染，公共自行車不只是代步工具，更串連起通勤通學的「最後一哩路」。 04:59｜台灣公共自行車為何能成功：微笑單車透過政府與企業的密切合作，精準配置密集站點，創造高周轉率與高便利性的城市交通模式。 08:28｜加入電輔車，長途更便利：電輔車會在踩踏時依力道提供輔助動力，適合長距離或有坡度的路線；透過系統即時回傳電量至監控中心，不僅方便民眾在 App 上選車，維運人員也能即時更換電池 14:24｜什麼是「減碳存摺」：減碳存摺透過串聯悠遊卡與每次租借紀錄，將日常低碳交通轉化為具體減碳數字，並推出互",
-          "publishedAt": "2026-12-09T07:00:00.000Z",
-          "duration": "1722",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/7c7b521a-3a8e-4ab6-96b2-850ecd19f026/rssFileVip.mp3?timestamp=1796808037608",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/7c7b521a-3a8e-4ab6-96b2-850ecd19f026"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:51.537Z"
+      "checkedAt": "2026-12-10T22:58:35.665Z"
     },
     {
       "id": "mindi",
@@ -635,7 +635,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:51.308Z"
+      "checkedAt": "2026-12-10T22:58:35.244Z"
     },
     {
       "id": "udn-global",
@@ -658,13 +658,13 @@
           "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/ab443622-755e-4138-b99d-3438627a218d"
         },
         {
-          "id": "4df9c745-8338-4e9b-91f9-67e895412387",
-          "title": "2026.12.09 Megaspeed 美超微公司非法轉運輝達晶片進中國／五角大廈證實：伊朗戰爭期間海軍14人自殺身亡／德國AfD獲選邦長，戰後首次極右派掌權",
-          "description": "主持／編輯七號 【活動報名】 轉角國際 X 衛城出版：《雲端亡魂》 日期｜2026/12/12（六） 時間｜14：00 ~ 15：30 主講｜ 洪仕翰（衛城出版社總編輯）、黃哲翰（中研院歐美所博士後、轉角遊樂器主持人） 主持｜林齊晧（轉角國際主編「編輯七號」） -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-09T05:08:00.000Z",
-          "duration": "817",
-          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/4df9c745-8338-4e9b-91f9-67e895412387/rssFileVip.mp3?timestamp=1796793134675",
-          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/4df9c745-8338-4e9b-91f9-67e895412387"
+          "id": "ab443622-755e-4138-b99d-3438627a218d",
+          "title": "2026.12.10 伊朗能源短缺危機，宣告全國放假／俄羅斯「普丁年度直播連線」將登場／NASA與義大利合作建造月球「多用途居住艙」／無國界記者年度統計：全球記者遇害情形",
+          "description": "主持／編輯七號 感謝《轉角國際》讀者與聽友們的支持，《轉角國際》駐烏克蘭記者 曹雨昕 的「烏克蘭的天空守護者：無人機產線與戰火下的人們」系列報導，以及編輯 張郁婕 的「台灣－沖繩－福島的傷心陣線」雙雙入圍第40屆吳舜文新聞獎 的「國際新聞報導獎－文字類」 入圍報導請看： https://global.udn.com/global_vision/story/8662/9877145 -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-09T22:00:00.000Z",
+          "duration": "936",
+          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/ab443622-755e-4138-b99d-3438627a218d/rssFileVip.mp3?timestamp=1796877362960",
+          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/ab443622-755e-4138-b99d-3438627a218d"
         },
         {
           "id": "4df9c745-8338-4e9b-91f9-67e895412387",
@@ -672,12 +672,12 @@
           "description": "主持／編輯七號 【活動報名】 轉角國際 X 衛城出版：《雲端亡魂》 日期｜2026/12/12（六） 時間｜14：00 ~ 15：30 主講｜ 洪仕翰（衛城出版社總編輯）、黃哲翰（中研院歐美所博士後、轉角遊樂器主持人） 主持｜林齊晧（轉角國際主編「編輯七號」） -- Hosting provided by SoundOn",
           "publishedAt": "2026-12-09T05:08:00.000Z",
           "duration": "817",
-          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/4df9c745-8338-4e9b-91f9-67e895412387/rssFileVip.mp3?timestamp=1796820250985",
+          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/4df9c745-8338-4e9b-91f9-67e895412387/rssFileVip.mp3?timestamp=1796793134675",
           "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/4df9c745-8338-4e9b-91f9-67e895412387"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:51.345Z"
+      "checkedAt": "2026-12-10T22:58:35.352Z"
     },
     {
       "id": "reporter-real-story",
@@ -719,7 +719,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:51.263Z"
+      "checkedAt": "2026-12-10T22:58:35.290Z"
     },
     {
       "id": "bailingguo",
@@ -761,7 +761,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:53.149Z"
+      "checkedAt": "2026-12-10T22:58:37.561Z"
     },
     {
       "id": "gooaye",
@@ -803,7 +803,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:53.237Z"
+      "checkedAt": "2026-12-10T22:58:37.623Z"
     },
     {
       "id": "commute-brand",
@@ -816,6 +816,15 @@
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/5042908/5042908-1587973414327-b05dc3900bb48.jpg",
       "description": "各類合作請丟commuteforme@gmail.com，目前臉書收件匣被各式聊天仔灌爆中。短期目標更動為錄音清晰音量宜人既往追究。本節目各大平台均有上架，感謝支持。",
       "episodes": [
+        {
+          "id": "4c2da628-d026-4ed9-93ea-d838faea2759",
+          "title": "EP606 剛喜歡跑步",
+          "description": "本集節目由【怡心牌熱水器】贊助播出 冬天一到，就想回家洗個熱呼呼的澡 想讓家人回到家就有熱水洗澡，又忍不住想：「熱水器整天開著保溫，電費會不會悄悄增加？」 熱水要夠用，電費和安全也要顧，這些 #怡心電熱水器 都替你想到了 2 級能效，保溫省電 沐浴型全系列通過 2 級節能認證，搭配 4 cm 保溫層，減少熱能散失，讓日常保溫更省電 熱水更充足 Thermal Amplification Tech™ 專利加熱技術提升熱水供應效率，搭配美國 Therm-O-Disc 溫控器，滿足家人接連洗澡的熱水需求 安全多一層 內建 13 道安全防護，符合台灣及歐盟安全標準，全家天天使用更安心 用料更講究 採用 304L 超低碳不鏽鋼內桶與鎳鉻合金鋼電熱管，兼顧耐用與安心 安裝更彈性 可依空間與機型規劃壁掛、落地、隱藏式或吸頂安裝，也能依沐浴需求搭配浴缸或頂噴花灑 冷冷的冬天，讓全家都能安心洗個熱水澡，舒服地結束一天 LINE 洽詢怡心線上客服，",
+          "publishedAt": "2026-12-10T15:54:47.000Z",
+          "duration": "00:50:09",
+          "audio": "https://anchor.fm/s/1ea77470/podcast/play/131094412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F7f779c4d-b68f-5764-8793-5b8b164efa04.mp3",
+          "link": "https://podcasters.spotify.com/pod/show/taiwanfirstcommuter/episodes/EP606-e3tv6ec"
+        },
         {
           "id": "ede2e61f-1170-4274-85ac-e5ed75f3f9fe",
           "title": "EP605 留 ft. 侯甫嶽",
@@ -833,19 +842,10 @@
           "duration": "00:56:18",
           "audio": "https://anchor.fm/s/1ea77470/podcast/play/130685944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F24c4c91d-d969-a65d-2424-2e096a6c9f08.mp3",
           "link": "https://podcasters.spotify.com/pod/show/taiwanfirstcommuter/episodes/EP604-e3tinho"
-        },
-        {
-          "id": "6ff3cc00-3aca-47da-9bce-42aaf9d00083",
-          "title": "EP604 帶豆干來的人",
-          "description": "本集節目由【VANA北歐香氛】贊助播出 VANA北歐香氛 聖誕送禮精選 $590 起 無論是溫馨的聖誕交換禮物，或是精心挑選的香氛禮盒， 讓一份暖心心意，為日常生活增添更多美好與溫度。 結帳輸入專屬折扣碼 commute 整筆再享88折 新舊會員都有100元的折價券！折上加折！ 專屬購買連結： https://lihi1.me/TvWu1 使用時間：即日起～12/30（三）23:59 *加購商品不適用",
-          "publishedAt": "2026-12-04T16:11:51.000Z",
-          "duration": "00:56:15",
-          "audio": "https://anchor.fm/s/1ea77470/podcast/play/130685944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F9ca46daf-f4a4-5043-6c33-be6367110672.mp3",
-          "link": "https://podcasters.spotify.com/pod/show/taiwanfirstcommuter/episodes/EP604-e3tinho"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:53.348Z"
+      "checkedAt": "2026-12-10T22:58:37.776Z"
     },
     {
       "id": "plain-law",
@@ -868,6 +868,15 @@
           "link": "https://open.firstory.fm/story/cmxgcb3tu06p601ys5vu1a99u"
         },
         {
+          "id": "cmxgcb3tu06p601ys5vu1a99u",
+          "title": "政治歸政治 #236｜行政院長不副署違憲嗎？珞亦貴智正面交鋒",
+          "description": "忙了一整天，腦袋還停不下來？跟著楊謹華把今天的壓力留到明天。 MR. LIVING 減壓記憶床墊，穩穩接住身體，讓每個夜晚真正放鬆。 立即了解更多 → https://fstry.pse.is/9xtuyp —— 以上為 Firstory Podcast 廣告 —— 🎫 法客面對面 2026 Live Podcast 最終場，這次我們飛到金門！ 一樣，想聽什麼？我們講給你聽！記得在報名表單許願哦～⭐️ 我們金門見！ ◇2026/12/12 (六) 15:30開放入場，16:00開始。活動時間預計 90~120分鐘 (含Q&A) ◇地點：歐厝聚落｜歐陽鐘遠洋樓（金門縣金城鎮歐厝50號） ◇👉購票請點 https://plainlaw.tw/9vx2ef ======================================= 🔍「法白放大鏡」2026 年全面上架！ 即日起，前往各大 Podcast 平台訂閱「法白放大鏡",
+          "publishedAt": "2026-12-10T01:56:19.000Z",
+          "duration": "6145",
+          "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmxgcb3tu06p601ys5vu1a99u/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmxgcb3tu06p701ys5imx3xrh.mp3?v=1796897591506",
+          "link": "https://open.firstory.fm/story/cmxgcb3tu06p601ys5vu1a99u"
+        },
+        {
           "id": "cmxfcuvuj037l01z37cyudn07",
           "title": "法客話題 #220｜「為什麼現在才講？」性暴力倖存者的沉默、記憶與承認 feat. 暖暖 Sunshine 協會 湯淨、姿雯",
           "description": "【本集節目廣告由 國際特赦組織 合作播出】 2026 寫信馬拉松｜TO YOU, FROM ME 直到你自由 ▍台北場｜12/12–12/13 華山1914文化創意產業園區 中4A ▍高雄場｜12/26–12/27 衛武營國家藝術文化中心 榕樹廣場 現場集結人權故事展覽、跨界講座、音樂演出及寫信聲援行動，更有限量行動好禮等你來領取！ 寫一封信，為人權發聲！ 寫一封信，一起對抗不公義！ 寫一封信，直到你自由！ 完整活動資訊 → https://www.amnesty.tw/node/25355 不能去現場，也沒關係！加入線上連署，就能聲援。 透過法白限定連結，完成連署還有行動感謝禮 → https://neti.cc/JmYmYnJ -- 🔍「法白放大鏡」2026 年全面上架！ 即日起，前往各大 Podcast 平台訂閱「法白放大鏡」，收聽 2024～2026 年的「法白放大鏡」系列節目。 另外，為了感謝法白會員長久以來的支持，",
@@ -875,19 +884,10 @@
           "duration": "3877",
           "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmxfcuvuj037l01z37cyudn07/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmxfcuvuj037m01z39qt3g0fb.mp3?v=1796774247113",
           "link": "https://open.firstory.fm/story/cmxfcuvuj037l01z37cyudn07"
-        },
-        {
-          "id": "cmx6t283n006p01z3bn19501a",
-          "title": "政治歸政治 #235｜洋流賽後分析（下）之民進黨天花板到了嗎",
-          "description": "每天早上都捨不得離開床？楊謹華的賴床秘密，從一張好床墊開始！ MR. LIVING 減壓記憶床墊，穩穩承托腰與脊椎，讓身體好好放鬆。 立即了解更多 → https://fstry.pse.is/9xtsw6 —— 以上為 Firstory Podcast 廣告 —— 🎫 法客面對面 2026 Live Podcast 最終場，這次我們飛到金門！ 一樣，想聽什麼？我們講給你聽！記得在報名表單許願哦～⭐️ ◇2026/12/12 (六) 15:30開放入場，16:00開始。活動時間預計 90~120分鐘 (含Q&A) ◇地點：歐厝聚落｜歐陽鐘遠洋樓（金門縣金城鎮歐厝50號） ◇👉購票請點 https://plainlaw.tw/9vx2ef ，我們金門見！ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 🔍「法白放大鏡」2026 年全面上架！ 即日起，前往各大 Podcast 平台訂閱「法白放大鏡」，收聽 2024～2026 年的「法白放",
-          "publishedAt": "2026-12-03T00:22:51.000Z",
-          "duration": "3993",
-          "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmx6t283n006p01z3bn19501a/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmx6t283n006q01z369ta1v4w.mp3?v=1796278849774",
-          "link": "https://open.firstory.fm/story/cmx6t283n006p01z3bn19501a"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:54.873Z"
+      "checkedAt": "2026-12-10T22:58:39.640Z"
     },
     {
       "id": "daodu-tech",
@@ -929,7 +929,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:53.618Z"
+      "checkedAt": "2026-12-10T22:58:38.215Z"
     },
     {
       "id": "adult-small-talk",
@@ -952,13 +952,13 @@
           "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/4444b8a9-9501-4486-8fe3-8671c51a3e4d"
         },
         {
-          "id": "b1052a07-db6b-47ef-a2f2-fbfbb5e70a96",
-          "title": "EP730 曾經無話不談的好朋友，漸漸地失去了聯絡，我該努力挽回，還是好好放手？",
-          "description": "以前下課就一起吃飯，現在想約一頓飯，翻了半天行事曆還是湊不出時間。看著安靜了兩年的 LINE 群組，你也會想，明明以前那麼好，怎麼就慢慢沒聯絡了？這集 Bryan 聊聊出社會後，為什麼老朋友容易走散，以及好不容易再見面時，除了聊以前，還能聊些什麼。 大人學課程 【V035邏輯思考情商課】 https://reurl.cc/mzWLZM 如果你喜歡這集節目，請到 Apple Podcast 給我們五星評價，並留言給我們鼓勵！ 有問題想問 Joe 跟 Bryan 嗎？提問＆合作信箱 podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** 歡迎贊助我們： https://core.newebpay.com/EPG/darencademy/8Nf6Of 本集節目影音後製由【聲歷其境】製作。 https://www.facebook.com/darencademy/ https://www.instagram.com/d",
-          "publishedAt": "2026-12-06T20:30:00.000Z",
-          "duration": "1710",
-          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96/rssFileVip.mp3?timestamp=1796589052012",
-          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96"
+          "id": "4444b8a9-9501-4486-8fe3-8671c51a3e4d",
+          "title": "EP731 我如何讓 AI 代理人翻遍上千封舊信，挖出多筆新生意？｜M 觀點創辦人 Miula 專訪",
+          "description": "AI 新工具一直出，回到辦公室，信箱裡那幾千封舊信，還是得自己翻嗎？這集 Bryan 邀請 M 觀點的 Miula，聊聊一般上班族該怎麼用 AI & AI Agent。你也可以想想，手上哪件每週都得做的事，其實可以交給 AI 試一次？ 大人學課程 【【限定場】用 AI 提升工作效率的實戰工作坊】 https://reurl.cc/R8nLLx 如果你喜歡這集節目，請到 Apple Podcast 給我們五星評價，並留言給我們鼓勵！ 有問題想問 Joe 跟 Bryan 嗎？提問＆合作信箱 podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** 歡迎贊助我們： https://core.newebpay.com/EPG/darencademy/8Nf6Of 本集節目影音後製由【聲歷其境】製作。 https://www.facebook.com/darencademy/ https://www.instagram.c",
+          "publishedAt": "2026-12-09T20:30:00.000Z",
+          "duration": "3991",
+          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/4444b8a9-9501-4486-8fe3-8671c51a3e4d/rssFileVip.mp3?timestamp=1796879901280",
+          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/4444b8a9-9501-4486-8fe3-8671c51a3e4d"
         },
         {
           "id": "b1052a07-db6b-47ef-a2f2-fbfbb5e70a96",
@@ -966,12 +966,12 @@
           "description": "以前下課就一起吃飯，現在想約一頓飯，翻了半天行事曆還是湊不出時間。看著安靜了兩年的 LINE 群組，你也會想，明明以前那麼好，怎麼就慢慢沒聯絡了？這集 Bryan 聊聊出社會後，為什麼老朋友容易走散，以及好不容易再見面時，除了聊以前，還能聊些什麼。 大人學課程 【V035邏輯思考情商課】 https://reurl.cc/mzWLZM 如果你喜歡這集節目，請到 Apple Podcast 給我們五星評價，並留言給我們鼓勵！ 有問題想問 Joe 跟 Bryan 嗎？提問＆合作信箱 podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** 歡迎贊助我們： https://core.newebpay.com/EPG/darencademy/8Nf6Of 本集節目影音後製由【聲歷其境】製作。 https://www.facebook.com/darencademy/ https://www.instagram.com/d",
           "publishedAt": "2026-12-06T20:30:00.000Z",
           "duration": "1710",
-          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96/rssFileVip.mp3?timestamp=1796621006308",
+          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96/rssFileVip.mp3?timestamp=1796589052012",
           "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:53.210Z"
+      "checkedAt": "2026-12-10T22:58:37.683Z"
     },
     {
       "id": "onyourpsy",
@@ -994,6 +994,15 @@
           "link": "https://open.firstory.fm/story/cmxefchbr01pb01yzbgu26d5g"
         },
         {
+          "id": "cmxefchbr01pb01yzbgu26d5g",
+          "title": "時間管理卻沒效率？你該管的是節奏ft.郝哥｜哇賽心觀點ep224",
+          "description": "挺你所想！與你一起生活的銀行 中國信託銀行境內 ETF，最低 NT$3,000 就可申購 還享申購手續費 0.1% 優惠 也能透過嵐山豬豬記帳機制扣款投資， 最低累積滿100元即可自動扣款買基金 享0元申購手續費，小額投資趁現在！ 了解更多 https://fstry.pse.is/9xzdsc —— 以上為 Firstory Podcast 廣告 —— 本集金句 「機器沒有留15%休息會掛點，人也一樣。」 「行程接得太滿，大腦切換時會留下注意力殘留。」 「留白給自己，留空給他人，留心給彼此。」 本集重點 。時間貧窮讓人注意力變窄 。忙到沒空檔會降低同理心 。大腦切換任務會有殘留 。像指揮家一樣管理節奏 。連機器都要留15%保養 。看重「重要但不緊急」 。破例一次就會一瀉千里 。每天留白三分鐘找回自己 . 贊助支持哇賽心理學： https://portaly.cc/onyourpsy/support 留言告訴我你對這一集的想法：",
+          "publishedAt": "2026-12-09T21:02:09.000Z",
+          "duration": "2600",
+          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmxefchbr01pb01yzbgu26d5g/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmxefchbr01pc01yz2end6qvj.mp3?v=1796897226819",
+          "link": "https://open.firstory.fm/story/cmxefchbr01pb01yzbgu26d5g"
+        },
+        {
           "id": "cmx4ib7sk00ka010m7haqdn6f",
           "title": "沒試過怎知不行？椅人用行動拿回人生主控權｜哇賽療心室ep168",
           "description": "本集金句 「人不一定要一直很正面，有高低起伏的情緒，才能迎來更好的感受。」 「所有事情在嘗試之前，成功的機率永遠都是零，做就對了。」 「我們無法抹滅生命留下的疤痕，但可以決定賦予它新的意義。」 「低潮時別想太多，去找一件想做的微小小事，就能拿回人生主控權。」 . 本集重點 ．一場車禍改變二十歲人生 ．從失能絕望到體會家人愛 ．用刺青賦予傷疤全新意義 ．沒試過怎麼知道你不行 ．輪椅手推完成日本全馬 ．日常處處是無障礙關卡 ．從政體驗與環境教育盲點 ．微小行動拿回人生主控權 . 點亮心燈，贊助支持哇賽心理學： https://portaly.cc/onyourpsy/support 留言告訴我你對這一集的想法： https://open.firstory.fm/user/ck7t2fz77qu7g0873ln5hz5cl/comments . 若你覺得我們節目不錯，請記得要訂閱哦。也歡迎來跟我們聊聊 https://portaly.",
@@ -1001,19 +1010,10 @@
           "duration": "1894",
           "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmx4ib7sk00ka010m7haqdn6f/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmx4ib7sk00kb010mhy4f7cux.mp3?v=1796118081238",
           "link": "https://open.firstory.fm/story/cmx4ib7sk00ka010m7haqdn6f"
-        },
-        {
-          "id": "cmx4ib7sk00ka010m7haqdn6f",
-          "title": "沒試過怎知不行？椅人用行動拿回人生主控權｜哇賽療心室ep168",
-          "description": "挺你所想！與你一起生活的銀行 中國信託銀行境內 ETF，最低 NT$3,000 就可申購 還享申購手續費 0.1% 優惠 也能透過嵐山豬豬記帳機制扣款投資， 最低累積滿100元即可自動扣款買基金 享0元申購手續費，小額投資趁現在！ 了解更多 https://fstry.pse.is/9xzdsc —— 以上為 Firstory Podcast 廣告 —— 本集金句 「人不一定要一直很正面，有高低起伏的情緒，才能迎來更好的感受。」 「所有事情在嘗試之前，成功的機率永遠都是零，做就對了。」 「我們無法抹滅生命留下的疤痕，但可以決定賦予它新的意義。」 「低潮時別想太多，去找一件想做的微小小事，就能拿回人生主控權。」 . 本集重點 ．一場車禍改變二十歲人生 ．從失能絕望到體會家人愛 ．用刺青賦予傷疤全新意義 ．沒試過怎麼知道你不行 ．輪椅手推完成日本全馬 ．日常處處是無障礙關卡 ．從政體驗與環境教育盲點 ．微小行動拿回人生主控權 . 點",
-          "publishedAt": "2026-12-04T21:02:16.000Z",
-          "duration": "1924",
-          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmx4ib7sk00ka010m7haqdn6f/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmx4ib7sk00kb010mhy4f7cux.mp3?v=1796465099875",
-          "link": "https://open.firstory.fm/story/cmx4ib7sk00ka010m7haqdn6f"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:54.260Z"
+      "checkedAt": "2026-12-10T22:58:38.874Z"
     },
     {
       "id": "initium-audio",
@@ -1055,7 +1055,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.281Z"
+      "checkedAt": "2026-12-10T22:58:39.770Z"
     },
     {
       "id": "corrupt-youth",
@@ -1097,7 +1097,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:54.898Z"
+      "checkedAt": "2026-12-10T22:58:39.653Z"
     },
     {
       "id": "hoi-show-la",
@@ -1139,7 +1139,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:54.982Z"
+      "checkedAt": "2026-12-10T22:58:39.728Z"
     },
     {
       "id": "mak-mak-radio",
@@ -1152,6 +1152,15 @@
       "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/6662478/6662478-1593091426655-913709b202751.jpg",
       "description": "Hello大家好，歡迎嚟到麥田圈🌾～ 呢個podcast嘅主持會以近乎失控嘅狀態， 去探討生命中唔同嘅課題💭希望用聲音陪住大家。 🎧每週更新時間： 星期一 【麥子攻略】 6am 星期三 【超暴力溝通】 6am 星期五 【麥麥開咪】 6am 如果你鍾意聽，記得訂閱同follow我哋IG：hkcrop.radio 請我哋飲杯咖啡☕ https://www.buymeacoffee.com/hkcrop.radio 同埋俾個五⭐評分我哋呀！ 如果想聽更多節目，可以加入Patreon：https://www.patreon.com/HKCROP 收聽更多節目：【麥麥講電影】、【亂世情侶】、【藍色大門】 Patreon麥友可以按以下連結直接以Spotify收聽付費節目 ： https://open.spotify.com/show/0cLITFZLQRGJwJVkhNfFeR 麥田圈 Podcast｜合作邀約｜hk.cropcircle@gmail.com",
       "episodes": [
+        {
+          "id": "a28b56c9-5995-44c2-8267-ef74fec461d1",
+          "title": "沉默與懦弱並不等於高EQ｜🎙S7EP37",
+          "description": "一班主持： Jack https://www.instagram.com/imjack0301/ CaCa https://www.instagram.com/caca.nausicaa/ Siu Ling https://www.instagram.com/wwingg0v0/ Terri https://www.instagram.com/ter.rihaha/ 每月$40 HKD，就可以支持我們繼續製作節目，仲可以收聽會員收費節目https://www.patreon.com/hkcrop⁠ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ 或者可以請主持飲杯咖啡 https://buymeacoffee.com/hkcrop.radio 亦可用以下方式課金支持，多謝！ ▍Payme➤https://qr.payme.hsbc.com.hk/2/UozQjvvec4RJ9YpQUtihHq ▍轉數快FPS ID ➤ 101348476",
+          "publishedAt": "2026-12-10T22:00:00.000Z",
+          "duration": "00:38:53",
+          "audio": "https://anchor.fm/s/284eb8f8/podcast/play/130929752/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F4a6eda33-eee5-3f05-4a7f-a5429c646054.mp3",
+          "link": "https://podcasters.spotify.com/pod/show/hkcropcircle/episodes/EQS7EP37-e3tq5ko"
+        },
         {
           "id": "fbc06966-3a2f-42e2-b460-2c777b88a40e",
           "title": "EP49:覺得而家啲新聞媒體真係越嚟越低質【超暴力溝通!!!】",
@@ -1169,19 +1178,10 @@
           "duration": "01:21:11",
           "audio": "https://anchor.fm/s/284eb8f8/podcast/play/130776455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fa9277cac-fc0f-ccc0-e49b-5f1063472e95.mp3",
           "link": "https://podcasters.spotify.com/pod/show/hkcropcircle/episodes/EP36-e3tlfu7"
-        },
-        {
-          "id": "d251eb71-85ba-4086-8013-887bbd3fad23",
-          "title": "你最常用咩方法面對他人的惡意？｜🎙S7EP36",
-          "description": "一班主持： Jack https://www.instagram.com/imjack0301/ CaCa https://www.instagram.com/caca.nausicaa/ Siu Ling https://www.instagram.com/wwingg0v0/ Terri https://www.instagram.com/ter.rihaha/ 每月$40 HKD，就可以支持我們繼續製作節目，仲可以收聽會員收費節目https://www.patreon.com/hkcrop⁠ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ 或者可以請主持飲杯咖啡 https://buymeacoffee.com/hkcrop.radio 亦可用以下方式課金支持，多謝！ ▍Payme➤https://qr.payme.hsbc.com.hk/2/UozQjvvec4RJ9YpQUtihHq ▍轉數快FPS ID ➤ 101348476",
-          "publishedAt": "2026-12-03T22:00:00.000Z",
-          "duration": "00:52:10",
-          "audio": "https://anchor.fm/s/284eb8f8/podcast/play/130582675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Fcbcb2890-3294-8295-937f-ac956e7dd85f.mp3",
-          "link": "https://podcasters.spotify.com/pod/show/hkcropcircle/episodes/S7EP36-e3tfimj"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.024Z"
+      "checkedAt": "2026-12-10T22:58:39.825Z"
     },
     {
       "id": "just-talk",
@@ -1223,7 +1223,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.047Z"
+      "checkedAt": "2026-12-10T22:58:39.870Z"
     },
     {
       "id": "mystery-talk",
@@ -1265,7 +1265,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.038Z"
+      "checkedAt": "2026-12-10T22:58:39.793Z"
     },
     {
       "id": "the-daily",
@@ -1278,6 +1278,15 @@
       "artwork": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
       "description": "This is what the news should sound like. The biggest stories of our time, told by the best journalists in the world. Hosted by Michael Barbaro, Rachel Abrams and Natalie Kitroeff. Twenty minutes a day, six days a week, ready by 6 a.m. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher.",
       "episodes": [
+        {
+          "id": "6ec3095c-2a90-4928-ad70-b5496ef6fada",
+          "title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
+          "description": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid. The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of the week and how it will reshape the 2028 election. Guest: Shane Goldmac",
+          "publishedAt": "2026-12-10T10:50:31.000Z",
+          "duration": "00:32:38",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=Sl5CSM3S",
+          "link": "https://www.nytimes.com/the-daily"
+        },
         {
           "id": "173a0234-291f-4a40-8f59-9ce936a0843d",
           "title": "Inside the Freakout Over Encryption",
@@ -1295,19 +1304,10 @@
           "duration": "00:25:02",
           "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=Sl5CSM3S",
           "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "53eb7479-8897-488d-a7ce-399fe73291f7",
-          "title": "El Niño Is Here, and It’s Brutal",
-          "description": "The El Niño that was expected to be the most severe on record has arrived and is turning the world’s weather upside down, from Indonesia to California to Peru. David Gelles, a climate reporter for The New York Times, takes us on a tour of its impacts and explains why it could be a harbinger of things to come. Guest: David Gelles , a reporter on the New York Times climate team. Background reading:&nbsp; El Niño has dr",
-          "publishedAt": "2026-12-07T10:45:59.000Z",
-          "duration": "00:29:23",
-          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=Sl5CSM3S",
-          "link": "https://www.nytimes.com/the-daily"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.447Z"
+      "checkedAt": "2026-12-10T22:58:39.905Z"
     },
     {
       "id": "up-first",
@@ -1321,6 +1321,24 @@
       "description": "NPR's Up First is the news you need to start your day. The three biggest stories of the day, with reporting and analysis from NPR News — in 10 minutes. Available weekdays at 6:30 a.m. ET, with hosts Leila Fadel, Steve Inskeep, Michel Martin and A Martinez. Also available on Saturdays at 9 a.m. ET, with Ayesha Rascoe and Scott Simon. On Sundays, hear a longer exploration behind the headlines with Ayesha Rascoe on \"The Sunday Story,\" available by 8 a.m. ET. Subscribe and listen, then support your local NPR station at donate.npr.org. Support public media by joining NPR+ at plus.npr.org . You’ll get perks for over 25 NPR podcasts, including sponsor-free listening for Up First, NPR News Now, and more.",
       "episodes": [
         {
+          "id": "21f05ba6-ede4-45b1-b4aa-0623b91ab4cc",
+          "title": "Stephen A. Smith on politics, sports and his relationship with Trump | Newsmakers",
+          "description": "Stephen A. Smith is one of the most well-known — and at times most-hated — voices in sports broadcasting. His audience is in at least the tens of millions, including his show First Take on ESPN, two shows on SiriusXM and YouTube, and his social media platforms. “I do 22 live hours of content a week,” he tells NPR’s Michel Martin in this episode NPR’s Newsmakers . “I talk about a lot of things.” Smith sat down with NP",
+          "publishedAt": "2026-12-10T18:00:00.000Z",
+          "duration": "3270",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/34f95c53-10ae-4a1d-a1d2-32584c9552db/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=34f95c53-10ae-4a1d-a1d2-32584c9552db&feed=HMwRVgVt&t=podcast&e=nx-s1-6071877&p=510318&d=3270&size=52336057",
+          "link": ""
+        },
+        {
+          "id": "5d917f81-64c3-4f0e-8998-a7d7569e735b",
+          "title": "Government Funding Showdown, Interest Rates and Inflation, New Israeli Government",
+          "description": "Senate Republicans are turning to a narrower House funding bill after their broader legislative package failed to advance, offering a potential way to avoid a government shutdown Friday night. The Federal Reserve raised interest rates despite President Trump’s calls for a rate cut and signaled that more hikes could be coming next year as inflation remains stubbornly high. Israel’s parliament is expected to approve a ",
+          "publishedAt": "2026-12-10T10:52:25.000Z",
+          "duration": "763",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/09723375-fcc6-4f8b-ad01-f9cf93404bd3/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=09723375-fcc6-4f8b-ad01-f9cf93404bd3&feed=HMwRVgVt&t=podcast&e=nx-s1-6071484&p=510318&d=763&size=12222424",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071484/government-funding-showdown-interest-rates-and-inflation-new-israeli-government"
+        },
+        {
           "id": "09957e70-eb15-4f6c-8ce6-2814c5c4f42a",
           "title": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates",
           "description": "A new federal indictment alleges that a Chinese businessman worked with Megaspeed, the company at the center of the Nvidia scandal, to smuggle advanced AI chips into China. The Supreme Court hears arguments over the Trump administration’s policy of deporting migrants to third countries and what legal protections those migrants have against persecution and torture. The Federal Reserve is expected to raise interest rat",
@@ -1328,28 +1346,10 @@
           "duration": "746",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/734bb436-3bf7-43ee-8e97-1bcac55fcc59/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=734bb436-3bf7-43ee-8e97-1bcac55fcc59&feed=HMwRVgVt&t=podcast&e=nx-s1-6070438&p=510318&d=746&size=11950333",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6070438/nvidia-chip-smuggling-scotus-third-country-deportations-fed-interest-rates"
-        },
-        {
-          "id": "dd45e198-1161-436c-b229-e68d51cddd5f",
-          "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
-          "description": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children’s privacy, prompting legal questions and promises of congressional investigations when Democrats take over Congress in January. The Supreme Court considers whether states can require proof of citizenship on state voter registration forms and remove suspected noncitizens from voter rolls shortly befo",
-          "publishedAt": "2026-12-08T10:49:29.000Z",
-          "duration": "802",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors"
-        },
-        {
-          "id": "cabfdad4-0775-4cc1-945c-c3e7b8c8cf3a",
-          "title": "Eisenkot's Emergency Government, Schumer's Last Term, Nvidia And Trump Administration",
-          "description": "Israeli opposition leader Gadi Eisenkot has assembled a minority coalition that could end Prime Minister Benjamin Netanyahu’s time in power and reshape Israel’s relationship with its neighbors. Senate Democratic leader Chuck Schumer announced he will retire at the end of his term, as Congress faces a Friday deadline to reach a government funding deal and avoid another shutdown. The congressional investigation into Nv",
-          "publishedAt": "2026-12-07T11:07:47.000Z",
-          "duration": "804",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac&feed=HMwRVgVt&t=podcast&e=nx-s1-6067813&p=510318&d=804&size=12865663",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6067813/eisenkots-emergency-government-schumers-last-term-nvidia-and-trump-administration"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.511Z"
+      "checkedAt": "2026-12-10T22:58:40.030Z"
     },
     {
       "id": "bbc-global-news",
@@ -1363,6 +1363,24 @@
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "episodes": [
         {
+          "id": "urn:bbc:podcast:p0psjx8c",
+          "title": "2027 is predicted to be hottest year on record",
+          "description": "Britain's national weather service says that next year is almost certain to be the hottest ever recorded globally. The Met Office is predicting that average temperatures will reach one point seven (1.7) degrees Celsius above pre- industrial levels. The main driver is the build- up of greenhouse gases in the atmosphere, but temperatures are being pushed up further by the most powerful El Niño weather phenomenon on rec",
+          "publishedAt": "2026-12-10T15:36:00.000Z",
+          "duration": "1603",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0psjx8c"
+        },
+        {
+          "id": "urn:bbc:podcast:p0psfdyc",
+          "title": "Nvidia cuts Jensen Huang's salary to $1",
+          "description": "Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarital affairs became public, including one with a suspected Chinese spy. Also: The man trying to become Israel's next prime minister, Gadi Eisenkot, has signalled some big political sh",
+          "publishedAt": "2026-12-10T05:39:00.000Z",
+          "duration": "1706",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0psfdyc"
+        },
+        {
           "id": "urn:bbc:podcast:p0psbqfn",
           "title": "An impromptu public holiday takes place in Iran",
           "description": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities. Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition d",
@@ -1370,28 +1388,10 @@
           "duration": "1627",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0psbqfn"
-        },
-        {
-          "id": "urn:bbc:podcast:p0ps76x2",
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scand",
-          "publishedAt": "2026-12-09T05:34:00.000Z",
-          "duration": "1710",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0ps76x2"
-        },
-        {
-          "id": "urn:bbc:podcast:p0ps52pp",
-          "title": "Germany gets first far-right state premier since WW2",
-          "description": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although",
-          "publishedAt": "2026-12-08T16:30:00.000Z",
-          "duration": "1550",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0ps52pp"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.755Z"
+      "checkedAt": "2026-12-10T22:58:40.255Z"
     },
     {
       "id": "today-in-focus",
@@ -1404,6 +1404,15 @@
       "artwork": "https://uploads.guim.co.uk/2022/02/10/TiF_FINAL_3000x3000.jpg",
       "description": "Today in Focus brings you closer to the Guardian's journalism. Our award-winning morning edition hosted by Nosheen Iqbal, Annie Kelly and Helen Pidd combines on-the-ground reporting, insightful analysis and personal testimony from the people at the heart of the stories that matter, to give you a deeper understanding of the world we live in. And to make sense of a rapidly-changing news cycle, our new evening edition 'The Latest' hosted by Lucy Hough, brings you up to speed on the big news story of the day in just 10 minutes. Available on YouTube and all podcast platforms.",
       "episodes": [
+        {
+          "id": "6b1ade218f0828c6aa771fde",
+          "title": "Iran’s shadow soldiers: gig economy terrorism? – The Latest",
+          "description": "Revelations from arrests and court proceedings have raised concerns about the role of clandestine Iranian networks in a wave of terror plots across Europe. Planned attacks in the Netherlands, Sweden and UK suggest Tehran’s campaign of sabotage and violence may extend further than once thought. Michael Safi speaks to international security correspondent Jason Burke – watch on YouTube . Help support our independent jou",
+          "publishedAt": "2026-12-10T18:39:24.000Z",
+          "duration": "00:11:25",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/10-67060-101226SHADOWSOLDIERS.mp3",
+          "link": ""
+        },
         {
           "id": "6b1993188f08330801053237",
           "title": "A daughter’s search for her disappeared father",
@@ -1421,19 +1430,10 @@
           "duration": "00:10:16",
           "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/09-62843-091226HOUTHISTifLatest.mp3",
           "link": ""
-        },
-        {
-          "id": "6b183b288f08ffcbc68073ff",
-          "title": "Will a UAE diplomat who denied war crimes become the next UN chief?",
-          "description": "Emirati diplomat Lana Nusseibeh is the front runner to become secretary general – but a group of British MPs are firmly opposed to her. Nesrine Malik reports. Help support our independent journalism at theguardian.com/infocus",
-          "publishedAt": "2026-12-09T03:00:01.000Z",
-          "duration": "00:28:06",
-          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/08-72426-FULLMIXNusseibeh.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.573Z"
+      "checkedAt": "2026-12-10T22:58:39.945Z"
     },
     {
       "id": "economist-intelligence",
@@ -1446,6 +1446,15 @@
       "artwork": "https://assets.pippa.io/shows/62e286a934d4d93d6587424a/1793974075343-0b2e0741-cc5a-4836-a356-e1015948b9ef.jpeg",
       "description": "Join Jason Palmer and Rosie Blau for noise-cancelling news and analysis from The Economist 's global network of correspondents. Every weekday the winner of \"Best Daily Show\" at the 2026 British Podcast Awards , picks three stories shaping your world—the big shifts in politics, business and culture, plus things you never knew you needed to know. On Saturdays, download The Weekend Intelligence to dive deep into a single story, vividly told. If you’re already a subscriber to The Economist, you’ll have full access to all our shows as part of your subscription. For more information about Economist Podcasts+, including how to get access, please visit our FAQs page at https://myaccount.economist.com/s/article/What-is-Economist-Podcasts Hosted on Acast. See acast.com/privacy for more information.",
       "episodes": [
+        {
+          "id": "6b1a7b1a47dc059175576dc7",
+          "title": "Solve a problem, like Maria? Change in Venezuela",
+          "description": "Our correspondent sits down with Maria Corina Machado, a wildly popular opposition leader. Now she’s back from exile, how to steer a long-awaited democratic transition? We tug at the threads of persistent cryptocurrency corruption in Ukraine. And Princess Diana’s “ revenge dress ”, which set a cultural trend, sets an auction record, too. Guests and host: Kinley Salmon, Latin America correspondent Oliver Carroll, Ukra",
+          "publishedAt": "2026-12-10T10:53:30.000Z",
+          "duration": "22:20",
+          "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b1a7b1a47dc059175576dc7/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=ZblyfHqKP10U_SDXOWh_enuI4T1RTvH7miNzoDfPShU",
+          "link": "https://shows.acast.com/theintelligencepodcast/episodes/solve-a-problem-like-maria-change-in-venezuela"
+        },
         {
           "id": "6b1937b694cc81165faf6eb0",
           "title": "Alternative vote: the AfD’s win in Saxony-Anhalt",
@@ -1463,19 +1472,10 @@
           "duration": "18:09",
           "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b17dcb56ff97a60419af8f7/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=dS5qZaVmQoDC8Ghj0JJbI-WCnqvZOPYoduzRkrEHwjw",
           "link": "https://shows.acast.com/theintelligencepodcast/episodes/how-to-tame-your-dragon-out-making-china"
-        },
-        {
-          "id": "6b1691bd26baed146f603852",
-          "title": "Cryptonite: has AI cracked bitcoin?",
-          "description": "Artificial Intelligence has cracked the maths behind encryption. Our correspondent explains what this means for cryptocurrencies . How the world’s youngest prime minister is doing in Nepal . And is there such a thing as too much exercise ? Guests and host: Alex Hern, AI writer Kira Huju, Asia correspondent Tim Cross, senior science writer Rosie Blau, co-host of “The Intelligence” Jason Palmer, co-host of “The Intelli",
-          "publishedAt": "2026-12-07T11:02:34.000Z",
-          "duration": "22:37",
-          "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b1691bd26baed146f603852/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=lMsWOSRWFjBxRbBWjkj5Eoz9vWUh_5dZzDuUB3kcnLI",
-          "link": "https://shows.acast.com/theintelligencepodcast/episodes/cryptonite-has-ai-cracked-bitcoin"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.741Z"
+      "checkedAt": "2026-12-10T22:58:40.234Z"
     },
     {
       "id": "planet-money",
@@ -1517,7 +1517,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.553Z"
+      "checkedAt": "2026-12-10T22:58:40.493Z"
     },
     {
       "id": "indicator",
@@ -1530,6 +1530,15 @@
       "artwork": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "A bite-sized show about big ideas. From the people who make Planet Money , The Indicator helps you make sense of what's happening in today's economy. It's a quick hit of insight into money, work, and business. Monday through Friday, in 10 minutes or less. Sign up for our newsletter . Support public media by joining NPR+ at plus.npr.org. You’ll get perks for over 25 NPR podcasts, including bonus episodes for Planet Money and sponsor-free listening for The Indicator.",
       "episodes": [
+        {
+          "id": "0c614e80-ecc7-46e0-a824-aadcb3d4b5e9",
+          "title": "How GTA VI could fix the gender gap",
+          "description": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime simulator actually inspire men to do more household chores? One economist hopes so. Fact checking by Sierra Juarez . Read more about Corinne Low’s research and her book, Having It All, on her website . Your Next Listen – We",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "duration": "569",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/0406f248-5cf2-4b57-a22b-1bc40e43322f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=0406f248-5cf2-4b57-a22b-1bc40e43322f&feed=IFy3imsg&t=podcast&e=nx-s1-6070960&p=510325&d=569&size=9106143",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap"
+        },
         {
           "id": "b482bdbd-9448-4f34-97a4-a88453c5a848",
           "title": "Would you let an AI agent read your emails to save $54?",
@@ -1547,19 +1556,10 @@
           "duration": "543",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/aa555475-0c8e-45a9-862c-078f3bbb0102/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=aa555475-0c8e-45a9-862c-078f3bbb0102&feed=IFy3imsg&t=podcast&e=nx-s1-6068274&p=510325&d=543&size=8703669",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat"
-        },
-        {
-          "id": "2b685873-d4e8-4a2c-b219-637113f72147",
-          "title": "What the CVS breakup tells us about the state of healthcare",
-          "description": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics, everything. It should make their whole enterprise more profitable, no? Apparently not. Today on the show, will CVS breaking up make healthcare any cheaper? And why didn’t its business model pan out? Fact checking by Leyla Doss. Your Next Listen – Are pharmacy benefit",
-          "publishedAt": "2026-12-07T08:00:00.000Z",
-          "duration": "536",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d571532d-cf9e-44d1-a254-4aecf46a8aea/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d571532d-cf9e-44d1-a254-4aecf46a8aea&feed=IFy3imsg&t=podcast&e=nx-s1-6063632&p=510325&d=536&size=8586202",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6063632/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.814Z"
+      "checkedAt": "2026-12-10T22:58:40.581Z"
     },
     {
       "id": "freakonomics",
@@ -1601,7 +1601,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.846Z"
+      "checkedAt": "2026-12-10T22:58:40.556Z"
     },
     {
       "id": "acquired",
@@ -1643,7 +1643,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.914Z"
+      "checkedAt": "2026-12-10T22:58:40.666Z"
     },
     {
       "id": "hard-fork",
@@ -1685,7 +1685,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.882Z"
+      "checkedAt": "2026-12-10T22:58:40.613Z"
     },
     {
       "id": "this-american-life",
@@ -1727,7 +1727,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.283Z"
+      "checkedAt": "2026-12-10T22:58:40.983Z"
     },
     {
       "id": "99pi",
@@ -1769,7 +1769,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:55.981Z"
+      "checkedAt": "2026-12-10T22:58:40.717Z"
     },
     {
       "id": "decoder",
@@ -1779,9 +1779,18 @@
       "region": "美國",
       "category": "商業科技",
       "feed": "https://feeds.megaphone.fm/recodedecode",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5c6a4f4a-e69c-11e8-8066-17a10182e4c8/image/893066b59c33b28520ea09510cc6a37e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "Decoder is a show from The Verge about big ideas — and other problems. Verge editor-in-chief Nilay Patel talks to a diverse cast of innovators and policymakers at the frontiers of business and technology to reveal how they’re navigating an ever-changing landscape, what keeps them up at night, and what it all means for our shared future.",
       "episodes": [
+        {
+          "id": "f300b7bc-cfc6-11f0-83c5-03fb92c55a7c",
+          "title": "Meet the man who designed Anthropic’s wild corporate structure",
+          "description": "My guest today is Noah Feldman, a Harvard constitutional law professor who designed two of the most unusual corporate governance experiments in tech: Facebook's Oversight Board and Anthropic's Long-Term Benefit Trust. Now that Anthropic is public, and in the wake of the Jensen Huang saga, I wanted to stress-test that structure with the person who built it. We got into why OpenAI's board failed, what the founders' spe",
+          "publishedAt": "2026-12-10T14:43:00.000Z",
+          "duration": "3925",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3",
+          "link": ""
+        },
         {
           "id": "f2580176-cfc6-11f0-83c5-9302c0028ec4",
           "title": "Are tech CEOs dictators?",
@@ -1799,19 +1808,10 @@
           "duration": "3456",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2540408302.mp3",
           "link": ""
-        },
-        {
-          "id": "f2dc2186-cfc6-11f0-83c5-bb04cfe30ae2",
-          "title": "The head of Zocdoc is preparing for a world without websites",
-          "description": "My guest today is Oliver Kharraz, the CEO of Zocdoc. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude towards AI-powered competitors was basically “go ahead and try.” Oliver is actually so confident in ",
-          "publishedAt": "2026-12-03T10:00:00.000Z",
-          "duration": "3635",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5244985983.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.650Z"
+      "checkedAt": "2026-12-10T22:58:41.243Z"
     },
     {
       "id": "search-engine",
@@ -1853,7 +1853,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.657Z"
+      "checkedAt": "2026-12-10T22:58:41.483Z"
     },
     {
       "id": "the-moth",
@@ -1895,7 +1895,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.889Z"
+      "checkedAt": "2026-12-10T22:58:41.505Z"
     },
     {
       "id": "radiolab",
@@ -1937,7 +1937,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.351Z"
+      "checkedAt": "2026-12-10T22:58:41.111Z"
     },
     {
       "id": "science-vs",
@@ -1950,6 +1950,15 @@
       "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "There are a lot of fads, blogs and strong opinions, but then there’s SCIENCE. Science Vs is the show from Spotify Studios that finds out what’s fact, what’s not, and what’s somewhere in between. We do the hard work of sifting through all the science so you don't have to and cover everything from 5G and ADHD, to Fluoride and Fasting Diets.",
       "episodes": [
+        {
+          "id": "8526d89e-f43b-11f1-8593-070d49f54efb",
+          "title": "Why Aliens (Probably) Exist, with Dr. Hakeem Oluseyi",
+          "description": "Life on Earth is one of a kind! It took evolution billions of years to cook up all the creatures that we take for granted. But we humans aren’t just satisfied with knowing about life on our planet — we’re obsessed with finding out if there are any other critters crawling around the cosmos. Are we really alone in the universe? We ponder these big questions with astrophysicist Dr. Hakeem Oluseyi. We get into how Earth ",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "duration": "2555",
+          "audio": "https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT5742582517.mp3",
+          "link": ""
+        },
         {
           "id": "685ad59e-ee6e-11f1-b7d7-630d40df6ebf",
           "title": "El Niño: Is It Really the Biggest, Baddest Ever??",
@@ -1967,19 +1976,10 @@
           "duration": "2855",
           "audio": "https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT3195881969.mp3",
           "link": ""
-        },
-        {
-          "id": "701dd600-deba-11f1-901c-635537be0c63",
-          "title": "Is the ‘War on Science’ Over?",
-          "description": "A whole bunch of scientists and doctors won in the U.S. midterm elections, which has got some nerds really excited. They’re wondering: Could this turn things around for U.S. science, which has been hit by cuts and restrictions from the Trump administration?? We talk to journalist Max Kozlov from Nature to find out whether it’s time for a nerd party in the U.S.A. —&nbsp;or if it might be too soon to pop the champagne.",
-          "publishedAt": "2026-11-12T17:07:00.000Z",
-          "duration": "2126",
-          "audio": "https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT4521877056.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.551Z"
+      "checkedAt": "2026-12-10T22:58:41.277Z"
     },
     {
       "id": "ologies",
@@ -1992,6 +1992,15 @@
       "artwork": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
       "description": "Volcanoes. Trees. Drunk butterflies. Mars missions. Slug sex. Death. Beauty standards. Anxiety busters. Beer science. Bee drama. Take away a pocket full of science knowledge and charming, bizarre stories about what fuels these professional -ologists' obsessions. Humorist and science correspondent Alie Ward asks smart people stupid questions and the answers might change your life.",
       "episodes": [
+        {
+          "id": "451356f1-1511-41a9-b8e5-dfe01be7d3bd",
+          "title": "Audiobook Mixtape 4: Gift Ideas from the Ologists’ Brains",
+          "description": "We love Ologies guests. We also love books. And during the holiday season, why give a gift card and a defeated shrug when you can give the gift of shocking, beautiful, quirky knowledge written by your favorite guests? As we do every few years, here is a curated appetizer platter of books written by Ologists to go on your nightstand or under the tree. Turn some and start noticing the wilderness, eating off trees, tast",
+          "publishedAt": "2026-12-10T19:28:03.000Z",
+          "duration": "01:22:37",
+          "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/432af695-55af-4f21-9f55-9a8c561350fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=432af695-55af-4f21-9f55-9a8c561350fe&feed=FO6kxYGj",
+          "link": "https://www.siriusxm.com"
+        },
         {
           "id": "98aa5b11-c859-472d-8452-2836a119fede",
           "title": "Astacology (CRAYFISH) with Zack Graham and Zac Loughman",
@@ -2009,19 +2018,10 @@
           "duration": "01:32:34",
           "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/5d8bbd76-c4a5-44a6-baa6-c4f4d4ffb1f8/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=5d8bbd76-c4a5-44a6-baa6-c4f4d4ffb1f8&feed=FO6kxYGj",
           "link": "https://www.siriusxm.com"
-        },
-        {
-          "id": "3720dbf0-dab2-4127-8709-2c7ccc89c1dd",
-          "title": "Lichenology (LICHENS) with Manuela Dal Forno",
-          "description": "Algae. Fungus. Bacteria. Lichen? What kind of math is this?! Come with us to the land of lichen, which covers 7% of the Earth’s landmass. Lichenologist Dr. Manuela Dal Forno enthusiastically explains what lichen is, what it is NOT, how it can survive space, who eats lichen, medicinal uses, conference drama, how it’s a signifier of environmental pollution, and some of the sweetest botanical history you’ve ever heard. ",
-          "publishedAt": "2026-11-25T08:20:00.000Z",
-          "duration": "01:22:01",
-          "audio": "https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/fb4d1bde-3249-4a91-b497-93b0702ea866/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=fb4d1bde-3249-4a91-b497-93b0702ea866&feed=FO6kxYGj",
-          "link": "https://www.siriusxm.com"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.438Z"
+      "checkedAt": "2026-12-10T22:58:41.061Z"
     },
     {
       "id": "startalk",
@@ -2063,7 +2063,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.965Z"
+      "checkedAt": "2026-12-10T22:58:41.596Z"
     },
     {
       "id": "huberman",
@@ -2076,6 +2076,15 @@
       "artwork": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "The Huberman Lab podcast is hosted by Andrew Huberman, Ph.D., a neuroscientist and tenured professor in the department of neurobiology, and by courtesy, psychiatry and behavioral sciences at Stanford School of Medicine. The podcast discusses neuroscience and science-based tools, including how our brain and its connections with the organs of our body control our perceptions, our behaviors, and our health, as well as existing and emerging tools for measuring and changing how our nervous system works. Huberman has made numerous significant contributions to the fields of brain development, brain function, and neural plasticity, which is the ability of our nervous system to rewire and learn new behaviors, skills, and cognitive functioning. He is a McKnight Foundation and Pew Foundation Fellow and was awarded the Cogan Award, given to the scientist making the most significant discoveries in the study of vision, in 2017.&nbsp; Work from the Huberman Laboratory at Stanford School of Medicine has been published in top journals, including Nature, Science, and Cell, and has been featured in TIME, BBC, Scientific American, Discover, and other top media outlets. In 2021, Dr. Huberman launched the Huberman Lab podcast. The podcast is frequently ranked in the top 10 of all podcasts globally and is often ranked #1 in the categories of Science, Education, and Health & Fitness.",
       "episodes": [
+        {
+          "id": "330becfa-f447-11f1-a877-df5acbbdb1f1",
+          "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+          "description": "In this episode of Huberman Lab Essentials, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to increase alertness or promote relaxation. I also share practical tools for developing a short, consistent meditation practice ",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "duration": "2117",
+          "audio": "https://traffic.megaphone.fm/SCIM3207440159.mp3",
+          "link": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices"
+        },
         {
           "id": "62259dfe-f124-11f1-827a-1750d56db074",
           "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
@@ -2093,19 +2102,10 @@
           "duration": "2251",
           "audio": "https://traffic.megaphone.fm/SCIM4573943508.mp3",
           "link": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin"
-        },
-        {
-          "id": "a02bcadc-ec20-11f1-b8b2-cb26526008ef",
-          "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
-          "description": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in those differences. We discuss how men and women remember the same events differently, and how estrogen, testosterone and other hormones shift what gets remembered and why. We also dis",
-          "publishedAt": "2026-11-30T09:00:00.000Z",
-          "duration": "7629",
-          "audio": "https://traffic.megaphone.fm/SCIM9138229130.mp3",
-          "link": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.037Z"
+      "checkedAt": "2026-12-10T22:58:41.785Z"
     },
     {
       "id": "rest-is-history",
@@ -2132,7 +2132,7 @@
           "title": "The Vietnam War: How America Walked Into Disaster (Part 1)",
           "description": "How did Richard Nixon’s background as supply officer in the Pacific theatre influence the start of his political career and his term as Vice President under Dwight D. Eisenhower? What was his secret plan to end the Vietnam War and did it ever even exist? And, how did the Battle of Dien Bien Phu set a precedent for the war's outcome? In today’s special episode, Dominic is joined by professor, author, and friend of the",
           "publishedAt": "2026-12-09T00:05:00.000Z",
-          "duration": "3681",
+          "duration": "3741",
           "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT9750090905.mp3",
           "link": ""
         },
@@ -2147,7 +2147,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:56.992Z"
+      "checkedAt": "2026-12-10T22:58:41.657Z"
     },
     {
       "id": "in-our-time",
@@ -2160,6 +2160,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg",
       "description": "A world-class seminar, every week. In Our Time explores the ideas, people and discoveries that have shaped our world, spanning history, philosophy, religion, science, literature, art and culture. On Thursdays, hear brand-new episodes hosted by Misha Glenny and leading academics. On Mondays, discover Misha's Archive Picks: classic conversations from the In Our Time archive, originally presented by Melvyn Bragg. Recent episodes have featured topics as wide-ranging as the Roman Arena, Handel's Messiah, John Keats, On Liberty and the Mariana Trench, bringing expert insight to pivotal events, influential thinkers and remarkable discoveries. Throughout the archive, you can hear discussions on historical figures such as Marie Antoinette, Nefertiti, Mary Wollstonecraft, Karl Marx and Albert Einstein; explore great works of literature such as Shakespeare’s Hamlet, Nineteen Eighty-Four, Alice's Adventures in Wonderland and the poetry of John Donne; uncover the stories behind cultural masterpieces including Van Gogh's Sunflowers and Michelangelo's Sistine Chapel; or journey from Jupiter and the death of stars, to the theories of Plato and Aristotle. In Our Time celebrates the pursuit of knowledge and the enduring power of ideas.",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:m003417m",
+          "title": "Margaret Cavendish",
+          "description": "Margaret Cavendish was a prominent seventeenth century thinker and author, as well as the first woman to attend a meeting of the Royal Society. Cavendish was born into the aristocracy before the Civil War, and spent many of her early years in exile in Paris. Whilst there she married William Cavendish, Duke of Newcastle, and through him she mixed in the same circles as the likes of Thomas Hobbes and René Descartes. Th",
+          "publishedAt": "2026-12-10T09:45:00.000Z",
+          "duration": "3082",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmffqz.mp3",
+          "link": "http://www.bbc.co.uk/programmes/m003417m"
+        },
         {
           "id": "urn:bbc:podcast:p0plmh9b",
           "title": "Archive: Karma",
@@ -2177,19 +2186,10 @@
           "duration": "3302",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pl9xzb.mp3",
           "link": "http://www.bbc.co.uk/programmes/m0033pd5"
-        },
-        {
-          "id": "urn:bbc:podcast:p0pkv1j3",
-          "title": "Archive: The Cell",
-          "description": "Every organism alive today consists of one or more cells: a single human body contains up to a hundred trillion of them. In this archive episode, first released in September 2012, Melvyn Bragg and guests discuss the origins and structure of the cell, which was first observed in 1665 by the English polymath Robert Hooke (1635-1703). The first life on Earth was a single-celled organism which is thought to have appeared",
-          "publishedAt": "2026-11-30T09:45:00.000Z",
-          "duration": "2635",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pkv1z5.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0pkv1j3"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.101Z"
+      "checkedAt": "2026-12-10T22:58:41.735Z"
     },
     {
       "id": "youre-dead-to-me",
@@ -2231,7 +2231,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.112Z"
+      "checkedAt": "2026-12-10T22:58:41.803Z"
     },
     {
       "id": "sysk",
@@ -2244,6 +2244,15 @@
       "artwork": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
       "description": "If you've ever wanted to know about champagne, satanism, the Stonewall Uprising, chaos theory, LSD, El Nino, true crime and Rosa Parks, then look no further. Josh and Chuck have you covered.",
       "episodes": [
+        {
+          "id": "ccff4431-6a83-46cf-88fd-b504016eb6a3",
+          "title": "What Does It Mean To Be An Authentic Person?",
+          "description": "People have been wondering what makes a person authentic for several millennia now. In the last several decades, we&rsquo;ve really honed in on it &ndash; being authentic essentially means that your inner self and your outer self align pretty much all the time. See omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "duration": "3078",
+          "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ccff4431-6a83-46cf-88fd-b504016eb6a3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+          "link": "https://omny.fm/shows/stuff-you-should-know-1/what-does-it-mean-to-be-an-authentic-person"
+        },
         {
           "id": "df4c0fb3-ae88-4f4b-a41a-b51300eef61f",
           "title": "Short Stuff: Blue-Ringed Octopus",
@@ -2261,19 +2270,10 @@
           "duration": "2635",
           "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
           "link": "https://omny.fm/shows/stuff-you-should-know-1/hermits-quiet-solitary-living"
-        },
-        {
-          "id": "c3ea9047-d7c1-4da9-b5cd-b512015199a9",
-          "title": "Selects: La Dame de Fer (Eiffel Tower)",
-          "description": "The Eiffel Tower is one of the top destinations on Planet Earth. It turns out to be a pretty cool feat of engineering as well. Take a tour with Josh and Chuck in this classic episode. See omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-05T10:00:00.000Z",
-          "duration": "2970",
-          "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c3ea9047-d7c1-4da9-b5cd-b512015199a9/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-          "link": "https://omny.fm/shows/stuff-you-should-know-1/selects-la-dame-de-fer-eiffel-tower"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.494Z"
+      "checkedAt": "2026-12-10T22:58:42.314Z"
     },
     {
       "id": "revisionist-history",
@@ -2286,6 +2286,15 @@
       "artwork": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/0d4cc74d-fff7-4b89-8818-ae32006cd7f0/image.jpg?t=1790020110&size=Large",
       "description": "Revisionist History is Malcolm Gladwell's journey through the overlooked and the misunderstood. Every episode re-examines something from the past&mdash;an event, a person, an idea, even a song&mdash;and asks whether we got it right the first time. From Pushkin Industries. Because sometimes the past deserves a second chance. To get early access to ad-free episodes and extra content, subscribe to Pushkin+ in Apple Podcasts or at pushkin.fm/plus . iHeartMedia is the exclusive podcast partner of Pushkin Industries.",
       "episodes": [
+        {
+          "id": "85fae779-036a-4624-8400-b51c002d0a4d",
+          "title": "Father Christmas",
+          "description": "In a little town in Michigan, there is a school where people go to learn how to become Santa Claus. This week, Ben enrolls in Santa school and confronts some complicated feelings about belief and fatherhood. See omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "duration": "2389",
+          "audio": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/85fae779-036a-4624-8400-b51c002d0a4d/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
+          "link": "https://omny.fm/shows/revisionist-history/father-christmas"
+        },
         {
           "id": "54f6cfa0-91ad-4224-949d-b4f8014535f9",
           "title": "A Day in the Life of a Puritan | A Thanksgiving Special from American History Hit",
@@ -2303,19 +2312,10 @@
           "duration": "3109",
           "audio": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/6587cf8e-7e2b-4f0a-b859-b507002ed8b0/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
           "link": "https://omny.fm/shows/revisionist-history/pete-hegseth-s-spiritual-adviser-wants-a-christian-america-from-reveal"
-        },
-        {
-          "id": "5dd35aec-81d4-4bc9-a519-b4ef010b8668",
-          "title": "From The Big Dig: Mitt & Ted",
-          "description": "Healthcare is the problem American politics cannot solve. It&rsquo;s the subject of screaming matches at town halls, the cause of the longest government shutdown in U.S. history, the justification for political assassination in cold blood.&nbsp; Mitt & Ted, a Healthcare story, the new season from The Big Dig, looks at how Mitt Romney and Ted Kennedy began their political journeys on opposite sides of the issue&mdash;",
-          "publishedAt": "2026-11-10T08:00:00.000Z",
-          "duration": "1652",
-          "audio": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/5dd35aec-81d4-4bc9-a519-b4ef010b8668/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
-          "link": "https://omny.fm/shows/revisionist-history/from-the-big-dig-mitt-ted"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.717Z"
+      "checkedAt": "2026-12-10T22:58:42.469Z"
     },
     {
       "id": "conan-friend",
@@ -2328,6 +2328,15 @@
       "artwork": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/371e5714-91ee-4e31-9ef3-cdd31ebfb9f5/3000x3000/conanobrienneedsafriend-keyart-sxm-3000x3000.jpg?aid=rss_feed",
       "description": "After 25 years at the Late Night desk, Conan realized that the only people at his holiday party are the men and women who work for him. Over the years and despite thousands of interviews, Conan has never made a real and lasting friendship with any of his celebrity guests. So, he started a podcast to do just that. Deeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Subscribe to SiriusXM Podcasts+ to listen to new episodes of Conan O'Brien Needs a Friend ad-free and a whole week early. Start a free trial now on Apple Podcasts or by visiting siriusxm.com/podcastsplus.",
       "episodes": [
+        {
+          "id": "70cfacac-16b3-400f-a8f4-18fa8015b90e",
+          "title": "A Very Merry White Elephant with Conan and the Chill Chums",
+          "description": "Conan and the Chums enjoy festive holiday cocktails paired with a heated white elephant gift exchange. &nbsp; Wanna get a chance to talk to Conan? Submit here: teamcoco.com/apply Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link: https://siriusxm.com/conan . Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information",
+          "publishedAt": "2026-12-10T05:05:00.000Z",
+          "duration": "00:36:48",
+          "audio": "https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/e9a2cd15-14f0-452d-8f5d-e1420149c889/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=e9a2cd15-14f0-452d-8f5d-e1420149c889&feed=dHoohVNH",
+          "link": "https://www.siriusxm.com"
+        },
         {
           "id": "ebf457ab-ca22-45e5-acc8-147ceb4d5914",
           "title": "Timothy Olyphant Live from the SiriusXM Garage",
@@ -2345,19 +2354,10 @@
           "duration": "01:06:07",
           "audio": "https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/9af1f745-9508-46e1-bbc3-766a880eb443/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=9af1f745-9508-46e1-bbc3-766a880eb443&feed=dHoohVNH",
           "link": "https://www.siriusxm.com"
-        },
-        {
-          "id": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
-          "title": "Breaking Down the James Bond News with the Chill Chums",
-          "description": "Conan, Matt, and Sona discuss the recent casting announcement for the new James Bond. &nbsp; Wanna get a chance to talk to Conan? Submit here: teamcoco.com/apply Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link: https://siriusxm.com/conan . Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collec",
-          "publishedAt": "2026-12-03T05:05:00.000Z",
-          "duration": "00:29:40",
-          "audio": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
-          "link": "https://www.siriusxm.com"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.549Z"
+      "checkedAt": "2026-12-10T22:58:42.369Z"
     },
     {
       "id": "fresh-air",
@@ -2370,6 +2370,15 @@
       "artwork": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
       "description": "Fresh Air from WHYY, the Peabody Award-winning weekday magazine of contemporary arts and issues, is one of public radio's most popular programs. Hosted by Terry Gross and Tonya Mosley, the show features intimate conversations with today's biggest luminaries. Support public media by joining NPR+ at plus.npr.org. You’ll get perks for over 25 NPR podcasts, including weekly bonus episodes and curated playlists of archive interviews from Fresh Air. And subscribe to our weekly newsletter, Fresh Air Weekly, to get interview highlights, staff recommendations, gems from the archive, and the week's interviews and reviews all in one place. Sign up at www.whyy.org/freshair",
       "episodes": [
+        {
+          "id": "5f32ac98-14bb-4990-8480-f3576f353425",
+          "title": "The ‘Secret History’ of White Christian Women",
+          "description": "How has Evangelical Christian pop culture, including romance novels, wall art and clothing, shaped many Christian women’s understanding of their gender? Kristin Kobes Du Mez talks with Terry Gross about the world she was steeped in growing up. Her new book, Live Laugh Love , critiques that culture’s emphasis on beauty, purity, positive thinking and submission to men. Also, Carolina Miranda reviews Secret Daughter , a",
+          "publishedAt": "2026-12-10T19:06:47.000Z",
+          "duration": "2691",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/aad7e0c0-1c3d-4e90-9ed9-2ed449329e08/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=aad7e0c0-1c3d-4e90-9ed9-2ed449329e08&feed=jBsBZBHh&t=podcast&e=nx-s1-6071943&p=381444908&d=2691&size=43070362",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071943/the-secret-history-of-white-christian-women"
+        },
         {
           "id": "1fce2cc8-a695-42f0-af2f-3a86f0f56ade",
           "title": "A portrait of the first American pope",
@@ -2387,19 +2396,10 @@
           "duration": "2720",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/4a8b89dc-e838-488b-830d-9aba10007a9c/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=4a8b89dc-e838-488b-830d-9aba10007a9c&feed=jBsBZBHh&t=podcast&e=nx-s1-6069521&p=381444908&d=2720&size=43528844",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6069521/naza-filmmakers-expose-israeli-militarys-killings-of-gaza-civilians"
-        },
-        {
-          "id": "92e7a817-f5dd-48a3-98f1-3b28d2706e9b",
-          "title": "Jesse Eisenberg is great in a crisis—and ‘bad in normal life’",
-          "description": "Eisenberg’s new film, The Debut , stars Julianne Moore as a woman who throws herself full-force into a community theater musical and loses control of her life. Eisenberg talks with Terry Gross about how community theater saved him, why he wishes he was bullied as a kid, and donating a kidney to a stranger. This conversation was recorded from a live event at the Philadelphia Film Festival. Subscribe to our free weekly",
-          "publishedAt": "2026-12-07T18:59:57.000Z",
-          "duration": "2697",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/059c9b97-c399-436a-a2b1-d283ce55ee7e/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=059c9b97-c399-436a-a2b1-d283ce55ee7e&feed=jBsBZBHh&t=podcast&e=nx-s1-6067983&p=381444908&d=2697&size=43155188",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6067983/jesse-eisenberg-is-great-in-a-crisis-and-bad-in-normal-life"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.522Z"
+      "checkedAt": "2026-12-10T22:58:42.458Z"
     },
     {
       "id": "criminal",
@@ -2441,7 +2441,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.566Z"
+      "checkedAt": "2026-12-10T22:58:42.401Z"
     },
     {
       "id": "heavyweight",
@@ -2454,6 +2454,15 @@
       "artwork": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
       "description": "Maybe you&rsquo;ve laid awake and imagined how it could have been, how it might yet be, but the moment to act was never right. Well, the moment is here and the podcast making it happen is Heavyweight. Join Jonathan Goldstein for road trips, thorny reunions, and difficult conversations as he backpedals his way into the past like a therapist with a time machine.&nbsp;",
       "episodes": [
+        {
+          "id": "48eb43fb-962f-4c00-b447-b51b01379345",
+          "title": "#73 The Fish Man",
+          "description": "Over the course of a year, a mysterious stranger left 17-year-old Devin a series of twenty messages&mdash;each one about gefilte fish. Devin and her mom enlist Jonathan to get to the bottom of it. See omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "duration": "1758",
+          "audio": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/48eb43fb-962f-4c00-b447-b51b01379345/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
+          "link": "https://omny.fm/shows/heavyweight/73-the-fish-man"
+        },
         {
           "id": "5bb61cd1-67c4-4393-96f1-b51301577e16",
           "title": "Presenting: Shell Game | Into the Slop",
@@ -2471,19 +2480,10 @@
           "duration": "2423",
           "audio": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/af19367d-4683-49e4-b04b-b5070035b723/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
           "link": "https://omny.fm/shows/heavyweight/72-sido"
-        },
-        {
-          "id": "fc5be94e-f22b-49c6-80fd-b4fe015e67d8",
-          "title": "Hyman Kaplan (A Live Reading)",
-          "description": "As a young reporter in 2001, Jonathan was sent to profile a 93-year-old man known as the &ldquo;nursing home Casanova.&rdquo; What Jonathan found instead was something he hadn&rsquo;t expected at all: A man in the throes of heartbreak. See omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-12T09:00:00.000Z",
-          "duration": "1220",
-          "audio": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/fc5be94e-f22b-49c6-80fd-b4fe015e67d8/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
-          "link": "https://omny.fm/shows/heavyweight/hyman-kaplan-a-live-reading"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.659Z"
+      "checkedAt": "2026-12-10T22:58:42.476Z"
     },
     {
       "id": "song-exploder",
@@ -2525,7 +2525,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:57.733Z"
+      "checkedAt": "2026-12-10T22:58:42.440Z"
     },
     {
       "id": "culture-limited",
@@ -2567,7 +2567,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:59.473Z"
+      "checkedAt": "2026-12-10T22:58:44.152Z"
     },
     {
       "id": "blackwater-park",
@@ -2609,7 +2609,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:58.679Z"
+      "checkedAt": "2026-12-10T22:58:43.559Z"
     },
     {
       "id": "story-hunting",
@@ -2651,7 +2651,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:59.825Z"
+      "checkedAt": "2026-12-10T22:58:44.502Z"
     },
     {
       "id": "dao-pub",
@@ -2693,7 +2693,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:00.365Z"
+      "checkedAt": "2026-12-10T22:58:44.786Z"
     },
     {
       "id": "dscience",
@@ -2734,9 +2734,8 @@
           "link": "https://www.lizhi.fm/dhp_static/static/h5_dhp_app/share.html#/voice?voiceId=3241638082095348742&podcastId=5146691941812958847"
         }
       ],
-      "status": "cached",
-      "checkedAt": "2026-12-10T03:15:22.736Z",
-      "error": "The operation was aborted due to timeout"
+      "status": "ok",
+      "checkedAt": "2026-12-10T22:58:51.368Z"
     },
     {
       "id": "expand-talk",
@@ -2778,7 +2777,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:14:59.111Z"
+      "checkedAt": "2026-12-10T22:58:44.408Z"
     },
     {
       "id": "vistopia-roundtable",
@@ -2820,7 +2819,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:25.495Z"
+      "checkedAt": "2026-12-10T22:58:53.733Z"
     },
     {
       "id": "mostly-harmless",
@@ -2862,7 +2861,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:15:23.110Z",
+      "checkedAt": "2026-12-10T22:58:52.054Z",
       "error": "No playable episodes"
     },
     {
@@ -2905,7 +2904,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-10T03:15:32.925Z",
+      "checkedAt": "2026-12-10T22:59:01.846Z",
       "error": "fetch failed"
     },
     {
@@ -2948,7 +2947,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:25.567Z"
+      "checkedAt": "2026-12-10T22:58:53.790Z"
     },
     {
       "id": "mario-drink",
@@ -2990,7 +2989,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:24.224Z"
+      "checkedAt": "2026-12-10T22:58:53.275Z"
     },
     {
       "id": "unlock-earth",
@@ -3032,7 +3031,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:23.881Z"
+      "checkedAt": "2026-12-10T22:58:52.962Z"
     },
     {
       "id": "pan-science-lab",
@@ -3074,7 +3073,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:33.853Z"
+      "checkedAt": "2026-12-10T22:59:02.951Z"
     },
     {
       "id": "next-book",
@@ -3087,6 +3086,15 @@
       "artwork": "https://image.firstory-cdn.me/Avatar/cl39lz2ky01co01ugaba7gr9y/1746157627292.jpg",
       "description": "你喜歡閱讀嗎？還是你雖然喜歡，但是又抽不出時間讀呢？又或者，你不知道下一本到底該讀什麼書？這個頻道就是為你而生。 你好，我是「閱讀前哨站」的站長瓦基，歡迎來到「下一本讀什麼？」我想回答每個愛書人都曾問過自己的這個問題。我也會和你分享關於閱讀的大小事，還有許多書籍的心得和評論。更重要的是，我如何運用從書裡面學到的東西，開拓自己的視野，改變自己的生活。我希望你在這裡，可以認識更多的好書，找到你的下一本讀什麼。 📚 關於「閱讀前哨站」 部落格 https://readingoutpost.com/ 聯絡我 https://readingoutpost.com/contact/ 傳送門 https://readingoutpost.com/bio/ ☕ 歡迎你用每個月99元支持瓦基持續創作 贊助瓦基 https://readingoutpost.com/support/ Powered by Firstory Hosting",
       "episodes": [
+        {
+          "id": "cmxh58v8000vg01zg0kofbzl2",
+          "title": "EP.680 《原始智慧》讀後心得：AI 無法取代的四種人類天賦",
+          "description": "【本集節目由 知識衛星 贊助播出】 【AI 學院】知識衛星獨家開發｜六級能力測驗 × 完整 AI 學習路徑 不確定自己的 AI 能力在哪一級，也不知道下一步該練什麼？ 知識衛星獨家開發，結合 AI 能力測驗與 6 個 Level 主題課程，陪你把 AI 練成能完成工作、做出成果，並持續進步的能力。 💪 先檢測、後學習：找到個人與組織的 AI 升級方向 🔹AI 能力測驗｜從簡單對話開始，取得專屬能力報告，精準找到學習起點 🔸完整學習路徑｜「6 Level 分級地圖 × 主題課程」打造系統性學習 🔹實戰講師雲集｜匯集 AI 界具影響力講師同台開課，分享可落地的方法與經驗 🔸持續共學與實作｜定期 AI 小聚 × Skill 技能庫，把方法內化成能重複使用的實力 🔹個人／企業雙軌適用｜個人可依能力階段安排學習；企業可盤點團隊差距、規劃分級培訓 首次 AI能力 測驗免費！ 測完想進一步學習，也可以看看 AI 學院的六階課程。 ",
+          "publishedAt": "2026-12-10T22:02:08.000Z",
+          "duration": "1777",
+          "audio": "https://m.cdn.firstory.me/track/cl39lz2ky01co01ugaba7gr9y/cmxh58v8000vg01zg0kofbzl2/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcl39lz2ky01co01ugaba7gr9y%2Fcmxh58v8000vh01zg8jnagg87.mp3?v=1796882188731",
+          "link": "https://open.firstory.fm/story/cmxh58v8000vg01zg0kofbzl2"
+        },
         {
           "id": "cmxctzwrt087r01xq77qb6akp",
           "title": "EP.679 《選擇的自由》讀後心得：傅利曼教我選擇的四個經濟學觀念",
@@ -3104,19 +3112,10 @@
           "duration": "1731",
           "audio": "https://m.cdn.firstory.me/track/cl39lz2ky01co01ugaba7gr9y/cmx8bq1dc08ck01yk7q8daugy/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcl39lz2ky01co01ugaba7gr9y%2Fcmx8bq1dc08cl01yk2jh5ey6t.mp3?v=1796348889507",
           "link": "https://open.firstory.fm/story/cmx8bq1dc08ck01yk7q8daugy"
-        },
-        {
-          "id": "cmx2v6bdz0a5901y96h0wc48d",
-          "title": "EP.677 《高手心態》讀後心得：努力又聽話，為什麼還不夠？",
-          "description": "【本集節目由 師父 贊助播出】 《超級 AI 個體》 每次開新對話，都要重新跟 AI 交代一次你是誰？ 我公司的團隊成員 Joey 上完這堂陪跑課，開始讓 AI 分身幫我的 Podcast 補畫面。 剪的第一支影片上線不到 3 週就破 10 萬次觀看，一支的製作時間也從 27 小時縮到 4 個多小時 我自己上了一個月左右，也做出一套用 AI 語音辨識跟稿的 Windows 中文提詞機、5 個社群網站小工具，程式一行都沒有親手寫 這堂課你會學到： ▪️ AI 分身住在你的電腦裡：記憶、知識、技能，都是看得見、帶得走的資料夾 ▪️ 讓 AI 讀教材、帶你建分身：你只要回答問題、做決定、驗收成果，不需要會寫程式 ▪️ 萃取他人的知識：把專家、老師傅的方法，變成 AI 可以調用的技能 ▪️ 從聊天走到做事：讓 AI 分身幫你把回信、彙整、報表這些雜事做完 陪跑課設計：6 章 31 單元＋22 篇附錄，一年社群、12 場直播、Discor",
-          "publishedAt": "2026-11-30T22:02:10.000Z",
-          "duration": "1303",
-          "audio": "https://m.cdn.firstory.me/track/cl39lz2ky01co01ugaba7gr9y/cmx2v6bdz0a5901y96h0wc48d/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcl39lz2ky01co01ugaba7gr9y%2Fcmx2v6bdz0a5a01y93ctq53qc.mp3?v=1796018742159",
-          "link": "https://open.firstory.fm/story/cmx2v6bdz0a5901y96h0wc48d"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.018Z"
+      "checkedAt": "2026-12-10T22:59:03.144Z"
     },
     {
       "id": "baodao-bros",
@@ -3158,7 +3157,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:33.005Z"
+      "checkedAt": "2026-12-10T22:59:01.954Z"
     },
     {
       "id": "treehole-psychology",
@@ -3200,7 +3199,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:33.079Z"
+      "checkedAt": "2026-12-10T22:59:01.904Z"
     },
     {
       "id": "sbs-cantonese",
@@ -3214,35 +3213,35 @@
       "description": "Independent news and stories from SBS Audio, connecting you to life in Australia and Cantonese-speaking Australians. - 獨立的新聞和故事，將你與澳洲生活和廣東話社群連繫一起。",
       "episodes": [
         {
-          "id": "000001a2-5da1-d565-a1be-ffaff4910000",
-          "title": "16歲以下社交媒體禁令實施一年 有青少年指可輕易避規",
-          "description": "澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-10T01:56:00.000Z",
-          "duration": "00:02:52",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210125639_806049-cantonese-09731094-24b7-4678-9343-a2673401ed56.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5da1-d565-a1be-ffaff4910000&dur_cat=2",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-kids-are-still-getting-around-australias-social-media-ban-as-first-penalty-issued/ilah23mb4"
+          "id": "000001a2-61fe-d2a5-abe3-fbffb4ea0000",
+          "title": "SBS九點半新聞 (2026 年 12 月 11 日)",
+          "description": "2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-10T22:33:00.000Z",
+          "duration": "00:11:54",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261211093318_259879-cantonese-cdcea01b-5b1b-4d49-89ae-8d1946f644eb.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-61fe-d2a5-abe3-fbffb4ea0000&dur_cat=3",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-12112026/z4wutd35r"
         },
         {
-          "id": "000001a2-5d84-d565-a1be-ffaeb8360000",
-          "title": "澳洲家庭消費縮減 你的生活水平是否正在倒退 ?",
-          "description": "財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-10T01:24:00.000Z",
-          "duration": "00:21:29",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210122458_860273-cantonese-48fe53a0-1ba7-4e39-b7fa-978be4cbb53f.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5d84-d565-a1be-ffaeb8360000&dur_cat=4",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-that-your-standard-of-living-is-declining/gfn8yxk5e"
+          "id": "000001a2-5ede-d66b-a7fe-7ffe77510000",
+          "title": "SBS 晚間新聞 (2026 年 12 月 10 日)",
+          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-10T07:35:00.000Z",
+          "duration": "00:07:11",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210183531_842677-cantonese-1012-newsupdate.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5ede-d66b-a7fe-7ffe77510000&dur_cat=2",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261210-sbs-cantonese-nightly-news/1l9xh23vq"
         },
         {
-          "id": "000001a2-5d29-d7bd-a9e3-fd2dcb530000",
-          "title": "邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》",
-          "description": "2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand",
-          "publishedAt": "2026-12-10T00:12:00.000Z",
-          "duration": "00:05:02",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210111228_321013-cantonese-2a757e52-93bc-4948-9d51-4516eb49f14d.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5d29-d7bd-a9e3-fd2dcb530000&dur_cat=2",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq"
+          "id": "000001a2-5ebc-dc9d-abfa-5ffdae870000",
+          "title": "新一輪熱浪將至 新州火災風險上升",
+          "description": "新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-10T07:12:00.000Z",
+          "duration": "00:02:58",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210181250_588177-cantonese-f5fb4f14-2b62-4bcd-ae8f-f40ae06828c3.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5ebc-dc9d-abfa-5ffdae870000&dur_cat=2",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sydney-bushfire-threatens-homes-ahead-of-new-heatwave/zawg4cxwd"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:33.409Z"
+      "checkedAt": "2026-12-10T22:59:02.507Z"
     },
     {
       "id": "zaobao-global",
@@ -3284,7 +3283,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:33.300Z"
+      "checkedAt": "2026-12-10T22:59:02.018Z"
     },
     {
       "id": "bfm-current-affairs",
@@ -3326,7 +3325,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.137Z"
+      "checkedAt": "2026-12-10T22:59:03.239Z"
     },
     {
       "id": "bfm-business",
@@ -3368,7 +3367,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.177Z"
+      "checkedAt": "2026-12-10T22:59:03.263Z"
     },
     {
       "id": "wsj-whats-news",
@@ -3382,6 +3381,24 @@
       "description": "What's News brings you the biggest news of the day, from business and finance to global and political developments that move markets. Get caught up in minutes twice a day on weekdays, then take a step back with our What’s News in Markets wrap-up on Saturday and our What’s News Sunday deep dive.",
       "episodes": [
         {
+          "id": "D5417C22-ED4E-4999-8EAD-6E99AA831350",
+          "title": "Indexes Slide 3% on Worries That Fed Could Tank Market Rally",
+          "description": "P.M. Edition for Dec. 10. Falling gas prices helped bring inflation down slightly last month. But as economics reporter Matt Grossman discusses, investors still widely expect the Fed to step up its fight against inflation. That sent stocks sliding , with the Dow down more than 1,500 points. Plus, Israeli lawmakers oust Benjamin Netanyahu , ending his run as the country’s longest-serving prime minister. Reporter Anat ",
+          "publishedAt": "2026-12-10T22:11:00.000Z",
+          "duration": "00:12:40",
+          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/66fc6a06-7619-444a-a0ce-2af4cd117d34/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=66fc6a06-7619-444a-a0ce-2af4cd117d34&feed=BA5QWI2p",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
+          "id": "8FD65D15-054A-4A88-BE10-21069F360594",
+          "title": "Nvidia’s Disclosure Day",
+          "description": "A.M. Edition for Dec. 10. Nvidia’s delayed quarterly report disclosed a host of legal issues , raising questions about the companies’ corporate governance. Dow Jones ’ Angela Mancini weighs in on that and concerns around Nvidia’s financing of other AI companies. Plus, the Trump administration investigates a pair of Brazilian meatpackers as it battles record-high beef prices. And NYC takes aim at Amazon’s delivery bus",
+          "publishedAt": "2026-12-10T10:55:00.000Z",
+          "duration": "00:15:18",
+          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/ab15d985-8232-44d5-bb8e-0c0db07a579f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=ab15d985-8232-44d5-bb8e-0c0db07a579f&feed=BA5QWI2p",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
+        {
           "id": "0276591C-94CA-468D-AD6C-F5EA98E001AE",
           "title": "Fed Raises Interest Rates, Signals More Hikes To Come",
           "description": "P.M. Edition for Dec. 9. The Federal Reserve raised interest rates by a quarter point today and signaled that at least two more increases were likely next year. WSJ chief economics commentator Greg Ip discusses the changes in the economy that led to that decision and the state of Fed Chairman Kevin Warsh’s relationship with President Trump, who’s been unusually direct in his push for lower rates . Plus, U.S. home sal",
@@ -3389,28 +3406,10 @@
           "duration": "00:09:11",
           "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d39a097c-c1fd-469a-ae53-f99b23e1b668/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d39a097c-c1fd-469a-ae53-f99b23e1b668&feed=BA5QWI2p",
           "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "05BC4E51-0C22-448E-BDF4-454057406677",
-          "title": "It’s Fed Day. Don’t Hold Your Breath",
-          "description": "A.M. Edition for Dec. 9. It’s Fed Day, with investors preparing to scour the central bank’s footnotes , and not the press conference, for clues on the course of future rate hikes. Plus, the Supreme Court takes on the constitutionality of the Trump administration’s “third country” deportations . And economics editor Paul Hannon breaks down a new report from the OECD that suggests overseas investments into a range of s",
-          "publishedAt": "2026-12-09T11:00:00.000Z",
-          "duration": "00:14:46",
-          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/2434c87b-fa15-45e3-a92d-2d332f555fd4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=2434c87b-fa15-45e3-a92d-2d332f555fd4&feed=BA5QWI2p",
-          "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "2ECACF1A-F724-4D60-8FAF-6B4E98390FE3",
-          "title": "The Risky Bets Driving the Stock Market’s Huge Swings",
-          "description": "P.M. Edition for Dec. 8. You’re not imagining it: November was a pretty wild month for stocks … and not just because of market-moving events like the midterms and the Nvidia scandal. Markets reporter Jack Pitcher breaks down the market forces making it more volatile now. Plus, the U.S. has accused a Chinese tech executive of helping Megaspeed smuggle Nvidia chips into China. And New York Democratic Representative Ale",
-          "publishedAt": "2026-12-08T22:03:00.000Z",
-          "duration": "00:12:41",
-          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d491e753-ea50-4f95-99b9-6c0084f1f3e7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d491e753-ea50-4f95-99b9-6c0084f1f3e7&feed=BA5QWI2p",
-          "link": "https://www.wsj.com/podcasts/whats-news"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.408Z"
+      "checkedAt": "2026-12-10T22:59:03.348Z"
     },
     {
       "id": "bbc-global-story",
@@ -3423,6 +3422,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0pqlh8j.jpg",
       "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:w3ct8mgc",
+          "title": "The fake transcript that could upend the Ukraine peace talks",
+          "description": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK ",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "duration": "1632",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psgbf8.mp3",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8mgc"
+        },
         {
           "id": "urn:bbc:podcast:w3ct8mlw",
           "title": "Should we prepare for an AI Y2K?",
@@ -3440,19 +3448,10 @@
           "duration": "1639",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ps220r.mp3",
           "link": "http://www.bbc.co.uk/programmes/w3ct8mjm"
-        },
-        {
-          "id": "urn:bbc:podcast:w3ct8md3",
-          "title": "Will the Iran war derail Vance and Rubio’s 2028 prospects?",
-          "description": "Vice President JD Vance and Secretary of State Marco Rubio are widely seen as potential contenders for the 2028 presidential race – and competing heirs to the Republican Party in the post-Trump era. But they have very different visions for American foreign policy. If they do seek the presidency, both men face a major challenge: how to distance themselves from President Trump’s unpopular policies – particularly the wa",
-          "publishedAt": "2026-12-07T10:00:00.000Z",
-          "duration": "1664",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prygyx.mp3",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8md3"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.435Z"
+      "checkedAt": "2026-12-10T22:59:03.556Z"
     },
     {
       "id": "bbc-documentary",
@@ -3494,7 +3493,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.302Z"
+      "checkedAt": "2026-12-10T22:59:03.883Z"
     },
     {
       "id": "today-explained",
@@ -3507,6 +3506,15 @@
       "artwork": "https://megaphone-images.spotifycdn.com/podcasts/23d52a2a-1c5f-11ea-9a0e-b70170f2a827/image/uploads_2F1588357113366-jjsdfzx6x4m-c0339c10f9b113a5fcc93436e66e5ef4_2FTodayExplained+V2_Tile_3000x3000+_281_29.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "Today, Explained&nbsp;is Vox's daily news explainer podcast. Hosts&nbsp;Sean Rameswaram&nbsp;and&nbsp;Noel King&nbsp;will guide you through the most important stories of the day. Part of the Vox Media Podcast Network.",
       "episodes": [
+        {
+          "id": "7ecc013a-d05c-11f0-a63b-03240e6bb111",
+          "title": "When a roller coaster kills",
+          "description": "After a string of serious injuries this summer, Six Flags shut down its X2 roller coaster. But California regulators had spent years declining to investigate reports of injuries on the ride. This episode was produced by Hady Mawajdeh, edited by Amina Al-Sadi, fact-checked by Gabriel Dunatov, engineered by Patrick Boyd, and hosted by Sean Rameswaram. Jacque Marquez and Sarah Martinez were among the first riders to exp",
+          "publishedAt": "2026-12-10T19:00:00.000Z",
+          "duration": "1540",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5775885411.mp3",
+          "link": ""
+        },
         {
           "id": "7eb855d6-d05c-11f0-a63b-f36a091643dc",
           "title": "AOC chooses the Senate",
@@ -3524,19 +3532,10 @@
           "duration": "1539",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1158666228.mp3",
           "link": ""
-        },
-        {
-          "id": "7e97138a-d05c-11f0-a63b-17d3816a9b93",
-          "title": "The new money ruining sports",
-          "description": "The MLB lockout is the latest example of how sports franchise owners are looking to juice their bottom line, while wrecking the experience for fans. This episode was produced by Peter Balonon-Rosen and Denise Guerra, edited by Amina Al-Sadi, fact-checked by Gabriel Dunatov, engineered by David Tatasciore and Patrick Boyd, and hosted by Noel King. A baseball sits with a lock and chain to represent a potential lockout ",
-          "publishedAt": "2026-12-07T19:15:00.000Z",
-          "duration": "1539",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7967666680.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.494Z"
+      "checkedAt": "2026-12-10T22:59:03.512Z"
     },
     {
       "id": "short-wave",
@@ -3578,7 +3577,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.926Z"
+      "checkedAt": "2026-12-10T22:59:04.078Z"
     },
     {
       "id": "nature-podcast",
@@ -3620,7 +3619,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.710Z"
+      "checkedAt": "2026-12-10T22:59:04.181Z"
     },
     {
       "id": "gastropod",
@@ -3662,7 +3661,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.626Z"
+      "checkedAt": "2026-12-10T22:59:06.959Z"
     },
     {
       "id": "happiness-lab",
@@ -3704,7 +3703,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.611Z"
+      "checkedAt": "2026-12-10T22:59:04.102Z"
     },
     {
       "id": "empire-history",
@@ -3746,7 +3745,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.662Z"
+      "checkedAt": "2026-12-10T22:59:03.981Z"
     },
     {
       "id": "fall-civilizations",
@@ -3788,7 +3787,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.515Z"
+      "checkedAt": "2026-12-10T22:59:03.890Z"
     },
     {
       "id": "tides-history",
@@ -3830,7 +3829,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.632Z"
+      "checkedAt": "2026-12-10T22:59:07.595Z"
     },
     {
       "id": "cautionary-tales",
@@ -3872,7 +3871,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.125Z"
+      "checkedAt": "2026-12-10T22:59:07.105Z"
     },
     {
       "id": "ezra-klein",
@@ -3914,7 +3913,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.966Z"
+      "checkedAt": "2026-12-10T22:59:07.000Z"
     },
     {
       "id": "throughline",
@@ -3927,6 +3926,15 @@
       "artwork": "https://media.npr.org/assets/img/2024/05/15/throughline_tile-art_sq-a59d7da2ea2bf97562aeec6440ddf837e8f7de65.jpg?s=1400&c=66&f=jpg",
       "description": "Throughline is a time machine. Each episode, we travel beyond the headlines to answer the question, \"How did we get here?\" We use sound and stories to bring history to life and put you into the middle of it. From ancient civilizations to forgotten figures, we take you directly to the moments that shaped our world. Throughline is hosted by Peabody Award-winning journalist Rund Abdelfatah. Support public media by joining NPR+ at plus.npr.org . You’ll get perks for over 25 NPR podcasts, including sponsor-free listening for Throughline.",
       "episodes": [
+        {
+          "id": "93254584-e8d3-41c0-b196-69037653c439",
+          "title": "The Communist Manifesto",
+          "description": "Why do politicians invoke Karl Marx to criticize everything from universal health care to their political opponents? Today, we go back to The Communist Manifesto to get to the bottom of what it actually says, the bromance that birthed it, and how this surprisingly short pamphlet came to cast such a long shadow. Guest: Andrew Hartman, professor of history at Illinois State University and author of Karl Marx in America",
+          "publishedAt": "2026-12-10T08:05:01.000Z",
+          "duration": "1504",
+          "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/eb390766-e687-4748-ae9e-71ebae397bbc/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=eb390766-e687-4748-ae9e-71ebae397bbc&feed=gvAZ3nqF&t=podcast&e=nx-s1-6069805&p=510333&d=1504&size=24068684",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6069805/the-communist-manifesto"
+        },
         {
           "id": "0667dad6-6541-46e2-b882-c93f91d8db2c",
           "title": "The hope for universal childcare",
@@ -3944,19 +3952,10 @@
           "duration": "3158",
           "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/9274bd32-ffaa-4300-970e-97c5f23cd93a/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=9274bd32-ffaa-4300-970e-97c5f23cd93a&feed=gvAZ3nqF&t=podcast&e=nx-s1-6062468&p=510333&d=3158&size=50528844",
           "link": "https://www.npr.org/2026/12/03/nx-s1-6062468/together-alone"
-        },
-        {
-          "id": "425017dc-1161-4b41-ad03-6ad312139a86",
-          "title": "The Mother of Thanksgiving",
-          "description": "Most of us know Thanksgiving as a story of friendship and unity. That’s what Sarah Josepha Hale had in mind when she wrote a letter to President Lincoln in 1863 during the Civil War. Five days after reading her letter, Lincoln declared Thanksgiving a national holiday. Soon, the myth of a harmonious first feast between Pilgrims and Native Americans would gain traction. Today on the show: an encore of the Thanksgiving ",
-          "publishedAt": "2026-11-26T08:05:00.000Z",
-          "duration": "2960",
-          "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/e1cc9f8f-e35c-43b7-b976-7d547382eec7/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=e1cc9f8f-e35c-43b7-b976-7d547382eec7&feed=gvAZ3nqF&t=podcast&e=nx-s1-6052396&p=510333&d=2960&size=47366544",
-          "link": "https://www.npr.org/2026/11/26/nx-s1-6052396/the-mother-of-thanksgiving"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:34.994Z"
+      "checkedAt": "2026-12-10T22:59:07.129Z"
     },
     {
       "id": "on-being",
@@ -3969,6 +3968,15 @@
       "artwork": "https://image.simplecastcdn.com/images/d5bd87cf-c1b4-4724-a2e0-67be37425906/a6b148ee-97c6-4a85-9e41-868133c93db6/3000x3000/onbe-isolated-master-logo-square.jpg?aid=rss_feed",
       "description": "Wisdom to replenish and orient in a tender, tumultuous time to be alive. Spiritual inquiry, science, social healing, and poetry. Conversations to live by. With a 20-year archive featuring luminaries like Mary Oliver, Thich Nhat Hanh, and Desmond Tutu, each episode brings a new discovery about the immensity of our lives. Hosted by Krista Tippett, Learn more about the On Being Project’s work in the world at onbeing.org.",
       "episodes": [
+        {
+          "id": "3a6e74cb-ea4e-4f91-bfa6-0c727454bc1f",
+          "title": "Rachel Naomi Remen, in Memoriam — The Difference Between Curing and Healing",
+          "description": "From Krista:&nbsp; This conversation with the physician Rachel Naomi Remen, in the earliest years of this show, made a profound impression on me and On Being . She was one of the wisest people I've known to grace our world. She died on August 8, 2026. Rachel trained as a doctor in a generation that understood death as a failure of medicine. Yet her lifelong struggle with Crohn’s disease and her pioneering work with c",
+          "publishedAt": "2026-12-10T19:00:00.000Z",
+          "duration": "00:47:09",
+          "audio": "https://dts.podtrac.com/redirect.mp3/afp-901179-injected.calisto.simplecastaudio.com/85760130-020c-4d30-8e15-26c5c451394f/episodes/fb507089-1ed5-4c17-8756-ae7790c8e1da/audio/128/default.mp3?aid=rss_feed&awCollectionId=85760130-020c-4d30-8e15-26c5c451394f&awEpisodeId=fb507089-1ed5-4c17-8756-ae7790c8e1da&feed=AuAxH_Bf",
+          "link": "https://onbeing.org/programs/rachel-naomi-remen-in-memoriam-the-difference-between-curing-and-healing/"
+        },
         {
           "id": "c173a22e-35b1-4361-8dce-798da0e316a7",
           "title": "Krista Tippett, with Rana el Kaliouby — Where AI Meets Inner Life",
@@ -3986,19 +3994,10 @@
           "duration": "00:59:29",
           "audio": "https://dts.podtrac.com/redirect.mp3/afp-901179-injected.calisto.simplecastaudio.com/85760130-020c-4d30-8e15-26c5c451394f/episodes/e9ff110d-740a-4c67-a9e5-0cb812289b7c/audio/128/default.mp3?aid=rss_feed&awCollectionId=85760130-020c-4d30-8e15-26c5c451394f&awEpisodeId=e9ff110d-740a-4c67-a9e5-0cb812289b7c&feed=AuAxH_Bf",
           "link": "https://onbeing.org/programs/robin-wall-kimmerer-and-azita-ardakani-walton-to-bring-life-into-a-trembling-world/"
-        },
-        {
-          "id": "6d6d51c7-db1f-45eb-baf2-358bfc5746a6",
-          "title": "Michael Pollan — The Mystery of Consciousness",
-          "description": "From Krista: Michael Pollan’s latest book, A World Appears , is an exploration — with scientists and journalists and technologists and spiritual teachers — of what consciousness is, and is not, or might be: from the plants which have always fascinated him, to the new technologies which we are marveling at and fearing in equal measure. Do sentience, feeling, thought, or a sense of self amount to consciousness? Does it",
-          "publishedAt": "2026-05-14T18:00:00.000Z",
-          "duration": "01:14:02",
-          "audio": "https://dts.podtrac.com/redirect.mp3/afp-901179-injected.calisto.simplecastaudio.com/85760130-020c-4d30-8e15-26c5c451394f/episodes/690bab98-6d60-4aaa-9f96-0c430d287a3a/audio/128/default.mp3?aid=rss_feed&awCollectionId=85760130-020c-4d30-8e15-26c5c451394f&awEpisodeId=690bab98-6d60-4aaa-9f96-0c430d287a3a&feed=AuAxH_Bf",
-          "link": "https://onbeing.org"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.114Z"
+      "checkedAt": "2026-12-10T22:59:07.188Z"
     },
     {
       "id": "no-such-thing-fish",
@@ -4040,7 +4039,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.079Z"
+      "checkedAt": "2026-12-10T22:59:07.210Z"
     },
     {
       "id": "pivot",
@@ -4050,7 +4049,7 @@
       "region": "美國",
       "category": "商業科技",
       "feed": "https://feeds.megaphone.fm/pivot",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/d6280242-e5c9-11e8-a7e3-d766bb7d2d3e/image/bbb7849ef30865b87218347b3a090613.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "With great power, comes great scrutiny. Every Tuesday and Friday, journalist Kara Swisher and NYU Professor Scott Galloway offer sharp, unfiltered insights into the biggest stories in tech, business, and politics. They make bold predictions, pick winners and losers, and bicker and banter like no one else. From New York Magazine and the Vox Media Podcast Network.",
       "episodes": [
         {
@@ -4082,7 +4081,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.700Z"
+      "checkedAt": "2026-12-10T22:59:07.664Z"
     },
     {
       "id": "darknet-diaries",
@@ -4124,7 +4123,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.776Z"
+      "checkedAt": "2026-12-10T22:59:07.736Z"
     },
     {
       "id": "snap-judgment",
@@ -4137,6 +4136,15 @@
       "artwork": "https://f.prxu.org/320/images/5ccc1770-da95-4557-8352-5e75adf7e5c5/SnapIconKQEDPRX-3000x3000.png",
       "description": "Snap Judgment mixes real stories with beats to produce cinematic, dramatic audio. Snap’s raw, musical brand of storytelling dares listeners to see the world through the eyes of another. It's storytelling... with a BEAT.",
       "episodes": [
+        {
+          "id": "prx_320_371287dd-da15-4474-9c64-bf7ee1305efb",
+          "title": "Runaway Bunny",
+          "description": "A 12-year-old girl uses groceries, homework, and black market street smarts to woo her mother back from Taiwan to Buenos Aires in an elaborate plan to get a hug. Plus, a story about finding family in unexpected places. STORIES Runaway Bunny A 12-year-old girl uses groceries, homework, and black market street smarts to woo her mother back from Taiwan to Buenos Aires in an elaborate plan to get a hug. A very big thank ",
+          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "duration": "50:06",
+          "audio": "https://pdrl.fm/7a4827/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/mgln.ai/e/48/pscrb.fm/rss/p/dovetail.prxu.org/320/371287dd-da15-4474-9c64-bf7ee1305efb/1755_RunawayBunny_Podcast_MST_FINAL.mp3",
+          "link": "https://play.prx.org/listen?ge=prx_320_371287dd-da15-4474-9c64-bf7ee1305efb&uf=https%3A%2F%2Fsnap.feed.snapjudgment.org"
+        },
         {
           "id": "prx_320_fbfbf8f8-9252-4697-a495-240f708ee0b7",
           "title": "Howl - Snap Classic",
@@ -4154,19 +4162,10 @@
           "duration": "48:14",
           "audio": "https://pdrl.fm/7a4827/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/mgln.ai/e/48/pscrb.fm/rss/p/dovetail.prxu.org/320/44e1eb91-d465-4aca-bb80-066fffd40add/1506_RBCST_GengisKhan_Podcast_MST.mp3",
           "link": "https://play.prx.org/listen?ge=prx_320_44e1eb91-d465-4aca-bb80-066fffd40add&uf=https%3A%2F%2Fsnap.feed.snapjudgment.org"
-        },
-        {
-          "id": "prx_320_23534a86-24e0-40f9-8491-082f32c0edd0",
-          "title": "Freedom Fathers",
-          "description": "When elephants fight, the grass suffers. STORIES “Disappeared” When you’re the child of a changemaker, it can be a very isolating experience. For Lupita Nyong’o and her family, it feels like everything is at stake all the time. This story contains a brief mention of torture. Sensitive listeners, please be advised. Told by Lupita Nyong’o, original score by Khari Lucas. “The Lions’ Den” Portia is the daughter of a hous",
-          "publishedAt": "2026-11-19T14:00:00.000Z",
-          "duration": "48:29",
-          "audio": "https://pdrl.fm/7a4827/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/mgln.ai/e/48/pscrb.fm/rss/p/dovetail.prxu.org/320/23534a86-24e0-40f9-8491-082f32c0edd0/Snap1752_FreedomFathers_Podcast_Rev.mp3",
-          "link": "https://play.prx.org/listen?ge=prx_320_23534a86-24e0-40f9-8491-082f32c0edd0&uf=https%3A%2F%2Fsnap.feed.snapjudgment.org"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:36.160Z"
+      "checkedAt": "2026-12-10T22:59:08.141Z"
     },
     {
       "id": "ear-hustle",
@@ -4208,7 +4207,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:35.908Z"
+      "checkedAt": "2026-12-10T22:59:07.724Z"
     },
     {
       "id": "loveq",
@@ -4250,7 +4249,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:36.324Z"
+      "checkedAt": "2026-12-10T22:59:08.314Z"
     },
     {
       "id": "tiny-room",
@@ -4292,7 +4291,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:36.235Z"
+      "checkedAt": "2026-12-10T22:59:08.074Z"
     },
     {
       "id": "waterc",
@@ -4334,7 +4333,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:36.914Z"
+      "checkedAt": "2026-12-10T22:59:08.938Z"
     },
     {
       "id": "exitfm",
@@ -4376,7 +4375,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-10T03:15:37.301Z"
+      "checkedAt": "2026-12-10T22:59:08.930Z"
     }
   ]
 }

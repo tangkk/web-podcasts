@@ -10,6 +10,15 @@
   "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:w3ct8mgc",
+      "title": "The fake transcript that could upend the Ukraine peace talks",
+      "description": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK ",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "duration": "1632",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psgbf8.mp3",
+      "link": "http://www.bbc.co.uk/programmes/w3ct8mgc"
+    },
+    {
       "id": "urn:bbc:podcast:w3ct8mlw",
       "title": "Should we prepare for an AI Y2K?",
       "description": "Anthropic and OpenAI have clarified that they have “found weaknesses in some of the cryptography that protects the internet” after they issued a joint statement last week alongside six other major tech companies urging organisations to upgrade their cyber security. The joint statement came after a warning from the Trump administration about the threats AI poses to encryption. Today, Asma asks Tom Whipple, host of BBC",
@@ -6401,5 +6410,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-10T03:15:34.435Z"
+  "checkedAt": "2026-12-10T22:59:03.556Z"
 }
