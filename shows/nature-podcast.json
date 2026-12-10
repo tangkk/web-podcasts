@@ -10,6 +10,15 @@
   "description": "The Nature Podcast brings you the best stories from the world of science each week. We cover everything from astronomy to zoology, highlighting the most exciting research from each issue of the Nature journal. We meet the scientists behind the results and provide in-depth analysis from Nature 's award-winning journalists. Hosted on Acast. See acast.com/privacy for more information.",
   "episodes": [
     {
+      "id": "6b197ee65d923ef52bd99fd9",
+      "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "description": "In this episode: 00:46 Ancient hominins butchered an elephant 2.6 million years ago Research article: Braun et al. 13:01 Research Highlights Nature: A rare runaway pulsar hurtles away from home Nature: ‘Ghost’ ships revealed by microphone-toting seabirds 15:11 How bubbles in the Milky Way may help matter take shape Nature: The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them Subscribe to Nature",
+      "publishedAt": "2026-12-09T16:16:37.000Z",
+      "duration": "23:52",
+      "audio": "https://sphinx.acast.com/p/acast/s/nature/e/6b197ee65d923ef52bd99fd9/media.mp3",
+      "link": "https://www.nature.com/articles/d41586-026-04029-4"
+    },
+    {
       "id": "6b12f50eff179819d7cfdf30",
       "title": "What’s going on with AI and Internet encryption?",
       "description": "The last seven days has seen a whirlwind of news surrounding artificial-intelligence and the cracking of various types of Internet encryption. In this podcast we unpick what has happened, what it means for data security and what might be yet to come. Nature: Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists Nature: Anthropic releases quantum code-breaking algorithm — but the Internet is s",
@@ -8588,5 +8597,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-09T11:37:04.969Z"
+  "checkedAt": "2026-12-10T03:15:34.710Z"
 }

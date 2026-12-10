@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T11:37:07.844Z",
+  "generatedAt": "2026-12-10T03:15:38.045Z",
   "showCount": 104,
-  "episodeCount": 75627,
+  "episodeCount": 75662,
   "shows": [
     {
       "id": "left-right",
@@ -43,7 +43,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:07.772Z",
+      "checkedAt": "2026-12-10T03:14:47.300Z",
       "error": "No playable episodes"
     },
     {
@@ -86,7 +86,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:07.182Z"
+      "checkedAt": "2026-12-10T03:14:46.930Z"
     },
     {
       "id": "story-fm",
@@ -128,7 +128,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:09.226Z"
+      "checkedAt": "2026-12-10T03:14:49.181Z"
     },
     {
       "id": "stovol",
@@ -170,7 +170,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:07.400Z"
+      "checkedAt": "2026-12-10T03:14:47.064Z"
     },
     {
       "id": "the-weirdo",
@@ -212,7 +212,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:07.773Z",
+      "checkedAt": "2026-12-10T03:14:47.300Z",
       "error": "No playable episodes"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:07.465Z"
+      "checkedAt": "2026-12-10T03:14:47.185Z"
     },
     {
       "id": "sv101",
@@ -297,7 +297,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:09.516Z"
+      "checkedAt": "2026-12-10T03:14:49.275Z"
     },
     {
       "id": "business-as-usual",
@@ -310,6 +310,15 @@
       "artwork": "https://fdfs.xmcdn.com/storages/2b5c-audiofreehighqps/22/03/GKwRIaIJ7ZTwAAPiRgLE4sXp.jpeg",
       "description": "用简单易懂的语言解读商业现象。联系我们：thatisbiz@yicai.com",
       "episodes": [
+        {
+          "id": "xmly_track_1039758730",
+          "title": "Vol.285 资生堂起诉奥乐齐，“平替”带来的争议",
+          "description": "2025年，德国超市品牌奥乐齐入华后，因为独特的策略获得了一定知名度。当时我们也趁热这打铁，对奥乐齐做了较为系统的研究。因为篇幅限制，有些内容没能完整呈现。没想到一年多之后，竟然有了意想不到的契机。 2026年9月，资生堂将奥乐齐（中国）投资有限公司告上法庭，相关案由为“不正当竞争”。同为被告的还有科丽思化妆品（上海）有限公司，它为奥乐齐代工部分日化产品。外界普遍认为，这次诉讼与奥乐齐自营品牌“撞款”CPB的经典隔离霜产品有关。 大牌平替并不罕见，但是否有必要连包装也撞款？除了商标之外，品牌到底有哪些合理的手段，来保护独特设计的商业价值？世界各国的法律在处理这类纠纷时，关注的重点又有什么区别？本期知识产权101小课堂（划掉）节目，我们将基于多个案例，尝试讨论一下这些问题。 | 主播 | 约小亚、陈锐 | 鸣谢 | 崔向一，知恒(上海)律师事务所知识产权部副主任 | 时间轴 | 01:55 生鲜超市怎么开始卖化妆品了？ 05:10",
+          "publishedAt": "2026-12-09T23:00:00.000Z",
+          "duration": "47:43",
+          "audio": "https://jt.ximalaya.com//GKwRIJEO7ygXAWG1zQUKQqCO.m4a?channel=rss&album_id=46587439&track_id=1039758730&uid=296309989&jt=https://podcast.xmcdn.com/storages/390d-audiofreehighqps/F0/29/GKwRIJEO7ygXAWG1zQUKQqCO.m4a",
+          "link": "https://www.ximalaya.com/sound/1039758730"
+        },
         {
           "id": "xmly_track_1038016820",
           "title": "特番｜当屏幕不只是电视，新型显示技术已经走到哪里了？",
@@ -327,19 +336,10 @@
           "duration": "37:34",
           "audio": "https://jt.ximalaya.com//GKwRIW4O5fLsARZ_rAUF9f1G.m4a?channel=rss&album_id=46587439&track_id=1037662492&uid=296309989&jt=https://podcast.xmcdn.com/storages/ac7f-audiofreehighqps/2C/B7/GKwRIW4O5fLsARZ_rAUF9f1G.m4a",
           "link": "https://www.ximalaya.com/sound/1037662492"
-        },
-        {
-          "id": "xmly_track_1035834278",
-          "title": "特番｜蛋白质的世界，比宇宙更大",
-          "description": "这是《商业就是这样》与全新梅赛德斯-奔驰长轴距GLE SUV联合推出的特别系列节目“气度之约，越见从容”。我们将前往5座城市，访谈5位技术企业的创办者、管理者，聊聊他们所处的技术浪潮、产业环境，以及身处其中的判断与选择。本期节目，我们来到深圳，访谈粒影生物创始人、董事长、首席科学家张影。 2024年，Google的AI一号人物哈萨比斯和他的同事获得了诺贝尔化学奖，原因就是他们主持开发的模型在蛋白质结构预测方面的突飞猛进。一时间，很多人认为这一领域的科研已经完全可被AI取代了。而这恰好是张影深耕了近20年的领域。在他看来，AI的日行千里非但不会让自己无事可做，反而会拓展科学家和产业界的可能性。 31岁那年，张影拿到了英国国家医学研究所的永久合同。但不到一年，他就打算回国、创业，因为他不想“一眼看到二三十年后的生活”，同时，他也想看看自己研究的蛋白质结构，究竟可以如何在实验室之外改变人类的生活。为此，这位科学家需要学习如何成为一名管",
-          "publishedAt": "2026-11-26T23:00:00.000Z",
-          "duration": "57:24",
-          "audio": "https://jt.ximalaya.com//GKwRIW4O3f7CAamFHwUB3SHp.m4a?channel=rss&album_id=46587439&track_id=1035834278&uid=296309989&jt=https://aod.cos.tx.xmcdn.com/storages/1ac9-audiofreehighqps/B5/EE/GKwRIW4O3f7CAamFHwUB3SHp.m4a",
-          "link": "https://www.ximalaya.com/sound/1035834278"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.168Z"
+      "checkedAt": "2026-12-10T03:14:50.321Z"
     },
     {
       "id": "invest-talk",
@@ -381,7 +381,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:09.272Z",
+      "checkedAt": "2026-12-10T03:14:49.238Z",
       "error": "No playable episodes"
     },
     {
@@ -395,6 +395,15 @@
       "feed": "https://proxy.wavpub.com/caffebreve.xml",
       "description": "商业不枯燥 财经媒体人和互联网老兵陪你闲聊商业见闻。 来杯半拿铁，边喝边唠。",
       "episodes": [
+        {
+          "id": "xmly_track_1038837099",
+          "title": "No.230 安利一个安利：纽崔莱、直销、成功学与财富梦的百年往事",
+          "description": "主播 | 刘飞 潇磊 现在我们说「安利」，一般就是强烈推荐某个东西。但很多年轻朋友可能不知道，这个词原本是一家公司的名字，而且是一家曾经在中国一年卖出近 300 亿元产品的公司。 它的故事，要从两个美国少年搭乘一辆福特汽车说起。他们一起开飞机、做餐厅、驾帆船出海，创业失败了好多次，最后却靠着卖维生素和清洁剂，建立起了全球最大的直销帝国。 而另一条故事线，居然要追溯到一百年前的上海。一位在中国卖牛奶、卖牙膏的美国商人，因为一场时代动荡失去几乎全部家产，回国后却创造了改变营养品行业的纽崔莱。 一个营养品品牌，为什么会发展出庞大的销售网络？合法直销与金字塔骗局之间，究竟差在哪里？一家以熟人推荐为核心的公司，又是怎么让自己的名字变成了互联网流行语？ 这一期，我们来安利一个安利。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我",
+          "publishedAt": "2026-12-09T12:00:00.000Z",
+          "duration": "9216",
+          "audio": "https://tk.wavpub.com/WPTK_lQVBdfqkgn1vaYfl.m4a",
+          "link": "https://www.ximalaya.com/sound/1038837099"
+        },
         {
           "id": "xmly_track_1037555892",
           "title": "No.229 中国相机简史：从排队买海鸥，到镜头跟人走",
@@ -412,19 +421,10 @@
           "duration": "9586",
           "audio": "https://tk.wavpub.com/WPTK_RL1VQqVS4EHFUzVS.m4a",
           "link": "https://www.ximalaya.com/sound/1035547028"
-        },
-        {
-          "id": "xmly_track_1033712034",
-          "title": "No.227 长虹往事：彩电大王今何在",
-          "description": "主播 | 潇磊 刘飞 ———— 曾经，很多人家的第一台彩电，机身上都印着“长虹”。它的前身，却是四川绵阳一家为军用飞机生产机载雷达的工厂。 本期节目，我们从780厂讲起，看倪润峰如何引进生产线、组织团购、走出四川，又如何靠大屏幕彩电和两轮降价，带长虹登上“彩电大王”的位置。 但成为大王之后，前路并不平坦。囤下彩管，为什么没能让价格战停下来？出口美国，为什么卖的越多赔的越多？后倪润峰时代，长虹又为什么选择等离子屏幕，尝试智能家居和能识别物质成分的手机？ 从军工厂到千家万户的客厅，再到横跨家电、压缩机和ICT服务的千亿企业，我们一起聊聊长虹的几次关键选择，以及这些选择带来的机会与代价。 坐吧，来杯半拿铁，我们边喝边唠 ———— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 ———— 半拿铁宇宙之： 半拿铁·周刊 ，欢迎酌情收听 半拿铁宇宙之： ",
-          "publishedAt": "2026-11-18T12:00:00.000Z",
-          "duration": "6924",
-          "audio": "https://tk.wavpub.com/WPTK_R1EYjGmGQqnHEhAP.m4a",
-          "link": "https://www.ximalaya.com/sound/1033712034"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:10.652Z"
+      "checkedAt": "2026-12-10T03:14:51.124Z"
     },
     {
       "id": "ritan-park",
@@ -437,6 +437,15 @@
       "artwork": "https://fdfs.xmcdn.com/group53/M08/04/7F/wKgLfFxFi1DyK_sOAAIVVH_yP2g776.jpg",
       "description": "我们的所思所想所好奇，我们眼中的世界。",
       "episodes": [
+        {
+          "id": "xmly_track_1039662599",
+          "title": "东亚人的“卷”，这事竟然怪地理？！",
+          "description": "主播 | 李叔 嘉宾 | 川不过气 临川问雪 我们总以为，地理是课本里的等高线、气候带和洋流，是考试前必须记住的知识点。但真正迷人的，往往是下一句话——这是为什么？ 为什么南方的雨落在你身上，会变得黏稠？为什么乌斯怀亚的云低得仿佛触手可及？为什么东亚人总有一种停不下来的危机感？又为什么看见苍山洱海，疲惫的人就像重新充满了电？ 本期「917 访客」，李叔邀请到两位地理领域创作者：川不过气与临川问雪。川不过气拥有十年高中地理教学经验，是浙江省优质课一等奖得主。每年暑假，他骑上摩托车奔赴山河，把冰川、峡谷、风蚀壁龛和沿途的云，一一带回课堂。临川问雪是中科院博士、高校教师。她铺开一张张板书地图，让地理与诗词、历史、经济彼此照见，也让论文里的专业知识，抵达每一个具体的人。 两位老师走着不同的路，却愿意在同一件事上停留，他们让地理离开标准答案，重新进入生活。于是，地理有了触感。墨脱的冰川让人看见空间的辽阔，沙坑里流动的河水让地貌有了形状，南",
+          "publishedAt": "2026-12-09T20:00:00.000Z",
+          "duration": "1:30:01",
+          "audio": "https://jt.ximalaya.com//GKwRIJIO7r4KApsoaAUJ-JbG.m4a?channel=rss&album_id=5574153&track_id=1039662599&uid=59126029&jt=https://podcast.xmcdn.com/storages/aa36-audiofreehighqps/5D/48/GKwRIJIO7r4KApsoaAUJ-JbG.m4a",
+          "link": "https://www.ximalaya.com/sound/1039662599"
+        },
         {
           "id": "xmly_track_1038777245",
           "title": "城市帝王陵漫游指南：帝王将相，最后都成了我们的邻居",
@@ -454,19 +463,10 @@
           "duration": "1:24:08",
           "audio": "https://jt.ximalaya.com//GKwRIaIO5ycSAm-RxQUGbL2v.m4a?channel=rss&album_id=5574153&track_id=1037961490&uid=59126029&jt=https://podcast.xmcdn.com/storages/4fb0-audiofreehighqps/C2/D3/GKwRIaIO5ycSAm-RxQUGbL2v.m4a",
           "link": "https://www.ximalaya.com/sound/1037961490"
-        },
-        {
-          "id": "xmly_track_1036794556",
-          "title": "广告！出海寻鲸，夜探雨林，去暹罗野境开启新年",
-          "description": "主播｜李叔 嘉宾｜郑洋 2027年的第一场旅行，日谈看世界携手博旅文化，邀请大家带上好奇心，准备迎接新年的第一场自然奇遇吧！1月1日-6日（6天5晚）从泰国湾跃入热带丛林，深入暹罗野境开启奇遇记。在观鲸、观鸟与寻兽的旅途中，找回平日错过的生命与风景，为新的一年注入满满能量。 / 组队报名优惠 / 原价13,500元/人，特别推出组队福利价——2人组队，立减300元/人；3人组队，立减500元/人，同行人数越多，优惠越大。 了解更多详情，请移步链接：https://mp.weixin.qq.com/s/sTDs5VW9Gwp39rYu91nVKg 识别海报二维码，进入报名通道 2027 年的第一场旅行，想去一个万物生长的地方。1 月 1 日 —6 日（6 天 5 晚），日谈看世界携手博旅文化，邀你和主播李叔、带队老师郑洋一起，去看看寺庙与海滩之外，那个野生的、热气腾腾的泰国。本期节目，我们提前启程，从泰国湾走向雨林深处，在观鲸、观",
-          "publishedAt": "2026-11-30T20:00:00.000Z",
-          "duration": "30:47",
-          "audio": "https://jt.ximalaya.com//GKwRIW4O41ZXAOQ7yQUEvbJ1.m4a?channel=rss&album_id=5574153&track_id=1036794556&uid=59126029&jt=https://podcast.xmcdn.com/storages/445d-audiofreehighqps/74/4B/GKwRIW4O41ZXAOQ7yQUEvbJ1.m4a",
-          "link": "https://www.ximalaya.com/sound/1036794556"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.359Z"
+      "checkedAt": "2026-12-10T03:14:50.457Z"
     },
     {
       "id": "tiaodao",
@@ -508,7 +508,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:09.546Z",
+      "checkedAt": "2026-12-10T03:14:49.641Z",
       "error": "HTTP 402"
     },
     {
@@ -551,7 +551,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:21.605Z"
+      "checkedAt": "2026-12-10T03:14:52.823Z"
     },
     {
       "id": "cw-podcast",
@@ -565,6 +565,24 @@
       "description": "【聽天下】天下雜誌精闢觀點、深度解析，不只用看的也可以用聽的！ 提供聚焦財經、國際、趨勢的優質新聞、訪談與評論，天天更新。最新節目表看這邊：https://bit.ly/3Esp2Fl 【天下零時差】早上8點聽天下，掌握國際、財經趨勢零時差。 【決策者・聽天下】天下總編輯對話產官學界關鍵領袖人物，導讀天下封面故事。 【經濟學人＠天下】每週導讀最新一期《經濟學人》，掌握世界政經趨勢。 【阿榕伯胡說科技】科技輕鬆聊，天下總主筆陳良榕暢談半導體產業趨勢與科技時事。 【永續會】投資新準則，企業好公民，永續會不會，收聽掌握ESG大機會。 【未來城市】科技、經濟和永續的總和，城市的未來，充滿無限想像。 【管理同學會】天下雜誌出版總編輯為你解析管理實務與應用。 【Off學】星期天用聽的美好時尚生活提案。 【微笑台灣】以深度旅遊和人情故事，體驗台灣鄉鎮魅力。（完整節目表：https://bit.ly/3HSN7T2 ） 【聰明慢老】陪你從日常養成保持活力不顯老的習慣。 【獨立評論】擁抱多元觀點，獨立評論帶你聽見看不見的台灣 【服務一點訣】掌握一點訣，與廣大服務業好朋友一起打拚！ 【換日線關鍵字】從台灣出發，串連全球新世代作者分享觀點與故事。（完整節目表：https://bit.ly/3RUaots ） 【天下經濟論壇】CWEF天下經濟論壇，搭建產官學菁英對話平台。 ＊姊妹頻道「天下學習」，歡迎搜尋收聽：https://pse.is/7c7lp8 ＊訂閱天下全閱讀：https://reurl.cc/g7g0EN ＊意見信箱：bill@cw.com.tw ＊「聽天下」清楚分類更好聽，下載天下雜誌App：https://topic.cw.com.tw/cwapp/applink/cwapp.html -- Hosting provided by SoundOn",
       "episodes": [
         {
+          "id": "5f558447-63cc-4bd5-8abe-b51e3034afae",
+          "title": "【決策者・聽天下Ep.170】人均GDP即將破5萬，但高房價、低薪資難解！中產階級消失中？",
+          "description": "台灣經濟成長率站上 13.28% 的 48 年新高，人均 GDP 也即將突破 5 萬美元，但亮眼數據背後卻藏著嚴重的「K型失衡」。半導體與電子業獨自狂飆，多數內需產業卻陷入低薪、高房價與人才外流的泥淖。 這場由長期重商主義與「雙率政策」交織而成的「台灣病」，正考驗著企業的留才能力與金融體系的穩定度；若不及早時啟動漸進式改革，繁榮的果實恐會反噬成長動能。 【聽完這集你會知道】 05:01｜拆解「台灣病」與荷蘭病差異 不同於出口暴增推升幣值的荷蘭病，台灣在強勁順差下，刻意壓低台幣匯率與利率。重商主義思維雖扶植了製造業規模經濟，卻變相拿全民存款補貼出口商，引發低薪與高房價的結構性代價。 19:02｜檢視順差與房價所得比的失衡警訊 台灣出口順差佔 GDP 比重高居工業國之冠，台北房租投報率卻僅有新加坡的三分之一，民眾被迫追逐高風險的資本利得。 28:51｜解套金融風險 台幣匯率面臨「升至 28 即引爆金融危機」的緊箍咒，解方在於金管會先",
+          "publishedAt": "2026-12-09T22:30:00.000Z",
+          "duration": "2032",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/5f558447-63cc-4bd5-8abe-b51e3034afae/rssFileVip.mp3?timestamp=1796855458966",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/5f558447-63cc-4bd5-8abe-b51e3034afae"
+        },
+        {
+          "id": "f914b9c9-a972-4f10-9f0f-32d8be08de94",
+          "title": "【天下零時差12.10.26】「全世界只有我們能提供！」英特爾先進封裝新招，憑什麼搶台積電ASIC生意？",
+          "description": "輝達GPU正面臨ASIC的挑戰，英特爾先進封裝也選擇從ASIC切入。打入微軟、AWS和思科的平台，能否幫英特爾扭轉落後局面？ 文：林宏達 製作團隊：莊志偉、張雅媛、鄭子鴻 ＊閱讀零時差，點這看全文👀： https://pse.is/9ykv98 ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-09T21:00:00.000Z",
+          "duration": "406",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/f914b9c9-a972-4f10-9f0f-32d8be08de94/rssFileVip.mp3?timestamp=1796854913677",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/f914b9c9-a972-4f10-9f0f-32d8be08de94"
+        },
+        {
           "id": "7c7b521a-3a8e-4ab6-96b2-850ecd19f026",
           "title": "【永續會Ep.125】打造台灣公共自行車文化！微笑單車 YouBike 如何靠電輔車與「減碳存摺」串聯城市永續？",
           "description": "台灣人平日通勤、假日休閒，少不了共享單車！本集邀請微笑單車 YouBike 企劃室 Duncan，揭秘台灣如何靠公私協力，打造出獨特的公共自行車文化，以及高周轉率與電輔車維運幕後，並分享「減碳存摺」如何從個人、企業到校園，把低碳行動變成看得見的數字與獎勵。 【聽完這集你會知道】 00:01｜永續城市的起點：面對汽機車數量攀升造成的擁塞與空氣污染，公共自行車不只是代步工具，更串連起通勤通學的「最後一哩路」。 04:59｜台灣公共自行車為何能成功：微笑單車透過政府與企業的密切合作，精準配置密集站點，創造高周轉率與高便利性的城市交通模式。 08:28｜加入電輔車，長途更便利：電輔車會在踩踏時依力道提供輔助動力，適合長距離或有坡度的路線；透過系統即時回傳電量至監控中心，不僅方便民眾在 App 上選車，維運人員也能即時更換電池 14:24｜什麼是「減碳存摺」：減碳存摺透過串聯悠遊卡與每次租借紀錄，將日常低碳交通轉化為具體減碳數字，並推出互",
@@ -572,28 +590,10 @@
           "duration": "1722",
           "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/7c7b521a-3a8e-4ab6-96b2-850ecd19f026/rssFileVip.mp3?timestamp=1796808037608",
           "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/7c7b521a-3a8e-4ab6-96b2-850ecd19f026"
-        },
-        {
-          "id": "5fba4267-0eeb-49d3-b227-c4a4fa17b392",
-          "title": "【天下零時差12.09.26】比特幣為什麼大暴跌？要被破解了嗎？",
-          "description": "加密貨幣一哥比特幣週末跳水超過20%、跌穿4萬1000美元，市值蒸發5分之1。比特幣為什麼這麼慘？跟AI有關嗎？ 文：樂羽嘉 製作團隊：莊志偉、張雅媛、鄭子鴻 ＊閱讀零時差，點這看全文👀： https://pse.is/9ydn3l ＊2027天下經濟論壇，高成本時代下，台灣的下一步： https://bit.ly/4zR6hCG ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-08T21:00:00.000Z",
-          "duration": "436",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/5fba4267-0eeb-49d3-b227-c4a4fa17b392/rssFileVip.mp3?timestamp=1796808039039",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/5fba4267-0eeb-49d3-b227-c4a4fa17b392"
-        },
-        {
-          "id": "aa295214-a254-42f8-9609-5ae6d829f784",
-          "title": "【經濟學人@天下 Ep.285】從拖鞋到電動車都是中國製造！民主陣營怎麼守住非紅供應鏈？",
-          "description": "經歷近十年的貿易戰與關稅壁壘，中國在全球製造業附加價值的佔比仍攀升至約三分之一，遠超美國的 15%。擁有 14 億人口與僅 1.5 萬美元人均 GDP 的中國，打破了過往製造強國皆為高所得經濟體的歷史常態，具備從低階拖鞋到電動車的全價值鏈資源壟斷力。這種製造規模不僅在 2025 年藉稀土磁鐵管制迫使美方讓步，更在機器人時代轉化為軍事戰略優勢——目前全球超過五分之四的人形機器人由中國製造。 民主陣營若無法建立獨立的友好供應鏈，恐將面臨安全保障與產業主導權變相縮水。 【聽完這集你會知道】 16:13｜歐洲統一新創公司法遭成員國架空 為留住流向美國的獨角獸創業者，歐盟原擬推出簡化註冊、破產與股票期權的「EU Inc」單一公司架構，卻遭成員國、工會與公證人聯手弱化核心條款。經濟學人認為，若法案難以推行，歐洲恐徹底錯失 AI 時代的創新競賽。 26:45｜哈薩克砸重金押注「實體 AI」 哈薩克投入百億美元興建「資料中心谷」，並打造 AI ",
-          "publishedAt": "2026-12-08T07:00:00.000Z",
-          "duration": "3893",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/aa295214-a254-42f8-9609-5ae6d829f784/rssFileVip.mp3?timestamp=1796713368802",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/aa295214-a254-42f8-9609-5ae6d829f784"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.968Z"
+      "checkedAt": "2026-12-10T03:14:51.537Z"
     },
     {
       "id": "mindi",
@@ -635,7 +635,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.459Z"
+      "checkedAt": "2026-12-10T03:14:51.308Z"
     },
     {
       "id": "udn-global",
@@ -649,6 +649,15 @@
       "description": "Podcast by 轉角國際 主編／林齊晧 編輯／張郁婕、丁昱瑄 網站：https://global.udn.com 主編信箱：chihao.lin@udngroup.com -- Hosting provided by SoundOn",
       "episodes": [
         {
+          "id": "ab443622-755e-4138-b99d-3438627a218d",
+          "title": "2026.12.10 伊朗能源短缺危機，宣告全國放假／俄羅斯「普丁年度直播連線」將登場／NASA與義大利合作建造月球「多用途居住艙」／無國界記者年度統計：全球記者遇害情形",
+          "description": "主持／編輯七號 感謝《轉角國際》讀者與聽友們的支持，《轉角國際》駐烏克蘭記者 曹雨昕 的「烏克蘭的天空守護者：無人機產線與戰火下的人們」系列報導，以及編輯 張郁婕 的「台灣－沖繩－福島的傷心陣線」雙雙入圍第40屆吳舜文新聞獎 的「國際新聞報導獎－文字類」 入圍報導請看： https://global.udn.com/global_vision/story/8662/9877145 -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-09T22:00:00.000Z",
+          "duration": "936",
+          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/ab443622-755e-4138-b99d-3438627a218d/rssFileVip.mp3?timestamp=1796854435812",
+          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/ab443622-755e-4138-b99d-3438627a218d"
+        },
+        {
           "id": "4df9c745-8338-4e9b-91f9-67e895412387",
           "title": "2026.12.09 Megaspeed 美超微公司非法轉運輝達晶片進中國／五角大廈證實：伊朗戰爭期間海軍14人自殺身亡／德國AfD獲選邦長，戰後首次極右派掌權",
           "description": "主持／編輯七號 【活動報名】 轉角國際 X 衛城出版：《雲端亡魂》 日期｜2026/12/12（六） 時間｜14：00 ~ 15：30 主講｜ 洪仕翰（衛城出版社總編輯）、黃哲翰（中研院歐美所博士後、轉角遊樂器主持人） 主持｜林齊晧（轉角國際主編「編輯七號」） -- Hosting provided by SoundOn",
@@ -658,26 +667,17 @@
           "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/4df9c745-8338-4e9b-91f9-67e895412387"
         },
         {
-          "id": "f05ce71e-27aa-47da-8911-1c2f2dcc52b9",
-          "title": "2026.12.08 輝達法務長證詞：曾與中國達成秘密協議／加薩強風暴雨讓當地難民更艱困／紐約中國裔廚師被攻擊致死案／中國國務院副總理張國清接任上海",
-          "description": "主持／編輯七號 【轉角國際 X 衛城出版 】003《雲端亡魂》 日期｜2026/12/12（六） 時間｜14：00 ~ 15：30 主講｜ 洪仕翰（衛城出版社總編輯）、黃哲翰（中研院歐美所博士後、轉角遊樂器主持人） 主持｜林齊晧（轉角國際主編「編輯七號」） 地點｜書房有光（台北市大同區重慶北路三段25巷26號） 費用｜200元（現場付款，可電子支付） 報名→ https://forms.gle/xJNjHUoyAydP3PVn7 -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-08T03:51:32.000Z",
-          "duration": "788",
-          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/f05ce71e-27aa-47da-8911-1c2f2dcc52b9/rssFileVip.mp3?timestamp=1796704301367",
-          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/f05ce71e-27aa-47da-8911-1c2f2dcc52b9"
-        },
-        {
-          "id": "fa958525-45cf-4429-80c4-547fef527d1d",
-          "title": "2026.12.07 以色列組閣協商完成，納坦雅胡大勢已去？／美國情資：中國已進行太空武器實驗／戰爭財曾加：全球百大軍工業收益成長創新高",
-          "description": "主持／編輯七號 -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-07T08:18:15.000Z",
-          "duration": "771",
-          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/fa958525-45cf-4429-80c4-547fef527d1d/rssFileVip.mp3?timestamp=1796632002470",
-          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/fa958525-45cf-4429-80c4-547fef527d1d"
+          "id": "4df9c745-8338-4e9b-91f9-67e895412387",
+          "title": "2026.12.09 Megaspeed 美超微公司非法轉運輝達晶片進中國／五角大廈證實：伊朗戰爭期間海軍14人自殺身亡／德國AfD獲選邦長，戰後首次極右派掌權",
+          "description": "主持／編輯七號 【活動報名】 轉角國際 X 衛城出版：《雲端亡魂》 日期｜2026/12/12（六） 時間｜14：00 ~ 15：30 主講｜ 洪仕翰（衛城出版社總編輯）、黃哲翰（中研院歐美所博士後、轉角遊樂器主持人） 主持｜林齊晧（轉角國際主編「編輯七號」） -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-09T05:08:00.000Z",
+          "duration": "817",
+          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/4df9c745-8338-4e9b-91f9-67e895412387/rssFileVip.mp3?timestamp=1796820250985",
+          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/4df9c745-8338-4e9b-91f9-67e895412387"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.606Z"
+      "checkedAt": "2026-12-10T03:14:51.345Z"
     },
     {
       "id": "reporter-real-story",
@@ -700,13 +700,13 @@
           "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/099f0153-f7ac-4965-9274-c9647d7bc991"
         },
         {
-          "id": "1f5c0c09-73b4-4a22-9293-58accac8856e",
-          "title": "儘管世界爛透了｜當一試定終身的教育思維不再被信任：榜首的AI作弊風暴，如何動搖韓國的升學制度？",
-          "description": "今（2026）年韓國接連爆發大考AI作弊事件，稅務師考試榜首以針孔攝影機連結AI設備應答，「狀元網紅」在法學院入學資格考拿下異常滿分、引發社會質疑。這場AI作弊風暴也延燒到一年一度的修學能力測驗，倉促上路的防弊措施讓考場充滿混亂，使得教育部長引咎辭職。 本集節目從韓國修能考場現場與作弊醜聞起點出發，解析科技作弊防禦的極限與未來的教育隱憂：當AI浪潮席捲而來，一試定終身的修能大考制度是否已走到盡頭？仰賴標準化、升學競爭的入學制度，究竟該如何改革才能回應下一代所需？ 02:20 修能考場的防弊大混亂：嚴格的文具與服裝檢查、啟動國家警報系統警告？ 12:38 稅務師考試榜首韓元錫如何靠AI作弊取得驚人高分？ 18:28 狀元網紅李振宇出版分享讀書心得，卻在輿論壓力下結束生命？ 28:24 中國大考防弊策略在韓國行得通嗎？作弊道具從哪裡來？ 32:13 比分數、比資源、比地位：大考的公平與不公平 39:49 考試制度需要的AI改革：AI",
-          "publishedAt": "2026-12-02T09:00:42.000Z",
-          "duration": "2700",
-          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/1f5c0c09-73b4-4a22-9293-58accac8856e/rssFileVip.mp3?timestamp=1796207842528",
-          "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/1f5c0c09-73b4-4a22-9293-58accac8856e"
+          "id": "099f0153-f7ac-4965-9274-c9647d7bc991",
+          "title": "今天來敲婉｜別再讓求救訊號藏鞋底：照顧現場「不敢言」的結構難題，吹哨者制度可能撐起防線？",
+          "description": "新北市蘆洲兩家同集團的精神護理之家近期接連發生住民死亡悲劇，甚至有住民將求救訊息寫在鞋底與內褲上，引發諸多爭議。然而這兩家機構先前皆通過衛福部評鑑，地方政府考核也未見異常，在合格的表象下，藏著哪些結構性問題？社會期待政府重罰爭議機構，取消其補助或要求關閉，但「出事才介入或懲罰」的做法，能夠確實保障住民的安全嗎？ 照顧服務員面對高難度照顧對象，卻長期缺乏足夠專業訓練與支持；職場環境封閉又缺乏人手，主動通報問題容易被視為通風報信的叛徒，現行結構讓「隱匿」成了必然。北護大長期照護系特聘教授陳正芬提出建立吹哨者制度的做法，讓照顧工作者敢說出來且不會被犧牲，才能讓住民的照顧品質能被確實保障。 製作團隊｜李牧宜、陳思樺 📍搭配閱讀： 【求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？】 https://pse.is/9ydr5 💰支持獨立媒體，一起為好新聞鋪路： https://pse.is/5953dg 👉",
+          "publishedAt": "2026-12-09T03:30:00.000Z",
+          "duration": "854",
+          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/099f0153-f7ac-4965-9274-c9647d7bc991/rssFileVip.mp3?timestamp=1796820405426",
+          "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/099f0153-f7ac-4965-9274-c9647d7bc991"
         },
         {
           "id": "1f5c0c09-73b4-4a22-9293-58accac8856e",
@@ -714,12 +714,12 @@
           "description": "今（2026）年韓國接連爆發大考AI作弊事件，稅務師考試榜首以針孔攝影機連結AI設備應答，「狀元網紅」在法學院入學資格考拿下異常滿分、引發社會質疑。這場AI作弊風暴也延燒到一年一度的修學能力測驗，倉促上路的防弊措施讓考場充滿混亂，使得教育部長引咎辭職。 本集節目從韓國修能考場現場與作弊醜聞起點出發，解析科技作弊防禦的極限與未來的教育隱憂：當AI浪潮席捲而來，一試定終身的修能大考制度是否已走到盡頭？仰賴標準化、升學競爭的入學制度，究竟該如何改革才能回應下一代所需？ 02:20 修能考場的防弊大混亂：嚴格的文具與服裝檢查、啟動國家警報系統警告？ 12:38 稅務師考試榜首韓元錫如何靠AI作弊取得驚人高分？ 18:28 狀元網紅李振宇出版分享讀書心得，卻在輿論壓力下結束生命？ 28:24 中國大考防弊策略在韓國行得通嗎？作弊道具從哪裡來？ 32:13 比分數、比資源、比地位：大考的公平與不公平 39:49 考試制度需要的AI改革：AI",
           "publishedAt": "2026-12-02T09:00:42.000Z",
           "duration": "2700",
-          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/1f5c0c09-73b4-4a22-9293-58accac8856e/rssFileVip.mp3?timestamp=1796286658552",
+          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/1f5c0c09-73b4-4a22-9293-58accac8856e/rssFileVip.mp3?timestamp=1796207842528",
           "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/1f5c0c09-73b4-4a22-9293-58accac8856e"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:20.529Z"
+      "checkedAt": "2026-12-10T03:14:51.263Z"
     },
     {
       "id": "bailingguo",
@@ -761,7 +761,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:22.940Z"
+      "checkedAt": "2026-12-10T03:14:53.149Z"
     },
     {
       "id": "gooaye",
@@ -784,13 +784,13 @@
           "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/840da0e7-17d5-4437-a7f4-fbd900c181a7"
         },
         {
-          "id": "34ad139f-8903-488a-9555-bc258aa8d6d6",
-          "title": "EP720 | 🌰",
-          "description": "我認得這些渣男 股市投資大家都知道要做資產配置📈 ETF、債券、個股該怎麼搭配，大家都研究得很認真；但每天高強度工作、開會、出差，甚至還要兼顧家庭與生活，你有幫自己的健康狀態做好配置嗎？🤔 其實健康跟投資很像。 與其想到什麼補什麼，不如建立一套能長期執行的配置策略✅ 像我最近在吃的【善存 我的每日營養】就幫你一次配置每日需要的營養📦 每日一包，每包3顆科學研發精準搭配營養 🔹 善存綜合維他命 一天補充24種關鍵營養素，幫每日基礎營養打好底，就像投資組合裡的 ETF，是核心配置。 🔹 專利益生菌 專利益生菌搭配益生質成分，照顧日常順暢，有點像投資組合中的防守部位，平常不一定最顯眼，但長期很重要。 🔹 男性版加碼正宗秘魯馬卡 除了基礎營養之外，再針對男性需求做進一步配置，工作、生活兩頭燒的時候，也能幫自己維持續航力^💪 而且全部直接幫你裝進隨身包🎒 不用每天打開好幾罐瓶瓶罐罐研究怎麼搭配，一包就能完成每日營養配置，出",
-          "publishedAt": "2026-12-05T07:47:13.000Z",
-          "duration": "3049",
-          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/34ad139f-8903-488a-9555-bc258aa8d6d6/rssFileVip.mp3?timestamp=1796457119423",
-          "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/34ad139f-8903-488a-9555-bc258aa8d6d6"
+          "id": "840da0e7-17d5-4437-a7f4-fbd900c181a7",
+          "title": "EP721 | 🌵",
+          "description": "爸，我看看就好 📈 股市有漲有跌，但睡眠品質不能跟著跌，要一直維持在高檔。 ✈️ 出國最累的其實不是飛行時間長，而是你在機上到底睡得好不好。戴對頸枕，落地就有精神。 👑 Travel Blue 豪華頸枕套組 🥇全球機場銷售第一、連續三年榮獲最佳旅行配件獎： ｜支撐好、睡起來穩，落地精神真的差超多 ｜高級慢回彈記憶棉，搭配天鵝絨表布，睡眠品質再升級 ｜三步驟就能捲起來收進專屬收納盒，不占行李箱空間 ｜全系列產品享全球 36 個月保固 🎁 接下來有旅遊計畫，或是聖誕節交換禮物想送到對方心坎裡，選這組就對了。 🧳 優惠資訊 ・孟恭專屬價：只要$1,290 ・限量加碼：前 500 名下單，再加贈「親膚烤漆斜背包」 ・活動只到12/23 👉 孟恭專屬賣場： https://reurl.cc/omO3xM 股市漲跌我管不了，睡眠品質，至少自己能顧好～ #TravelBlue #英國藍旅 #豪華頸枕 #出國必備 #交換禮物 股癌傳",
+          "publishedAt": "2026-12-09T07:40:50.000Z",
+          "duration": "3066",
+          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/840da0e7-17d5-4437-a7f4-fbd900c181a7/rssFileVip.mp3?timestamp=1796819906484",
+          "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/840da0e7-17d5-4437-a7f4-fbd900c181a7"
         },
         {
           "id": "34ad139f-8903-488a-9555-bc258aa8d6d6",
@@ -798,12 +798,12 @@
           "description": "我認得這些渣男 股市投資大家都知道要做資產配置📈 ETF、債券、個股該怎麼搭配，大家都研究得很認真；但每天高強度工作、開會、出差，甚至還要兼顧家庭與生活，你有幫自己的健康狀態做好配置嗎？🤔 其實健康跟投資很像。 與其想到什麼補什麼，不如建立一套能長期執行的配置策略✅ 像我最近在吃的【善存 我的每日營養】就幫你一次配置每日需要的營養📦 每日一包，每包3顆科學研發精準搭配營養 🔹 善存綜合維他命 一天補充24種關鍵營養素，幫每日基礎營養打好底，就像投資組合裡的 ETF，是核心配置。 🔹 專利益生菌 專利益生菌搭配益生質成分，照顧日常順暢，有點像投資組合中的防守部位，平常不一定最顯眼，但長期很重要。 🔹 男性版加碼正宗秘魯馬卡 除了基礎營養之外，再針對男性需求做進一步配置，工作、生活兩頭燒的時候，也能幫自己維持續航力^💪 而且全部直接幫你裝進隨身包🎒 不用每天打開好幾罐瓶瓶罐罐研究怎麼搭配，一包就能完成每日營養配置，出",
           "publishedAt": "2026-12-05T07:47:13.000Z",
           "duration": "3049",
-          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/34ad139f-8903-488a-9555-bc258aa8d6d6/rssFileVip.mp3?timestamp=1796458296637",
+          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/34ad139f-8903-488a-9555-bc258aa8d6d6/rssFileVip.mp3?timestamp=1796457119423",
           "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/34ad139f-8903-488a-9555-bc258aa8d6d6"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:23.072Z"
+      "checkedAt": "2026-12-10T03:14:53.237Z"
     },
     {
       "id": "commute-brand",
@@ -845,7 +845,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:23.112Z"
+      "checkedAt": "2026-12-10T03:14:53.348Z"
     },
     {
       "id": "plain-law",
@@ -856,8 +856,17 @@
       "category": "社會文化",
       "feed": "https://feed.firstory.me/rss/user/ckudnw7fn4tqg0870axzgirva",
       "artwork": "https://image.firstory-cdn.me/Avatar/ckudnw7fn4tqg0870axzgirva/1796206522059.jpg",
-      "description": "🎙法律白話文運動無極限！寫文、寫書跨界經營【法客電台】 【法客電台】法客電台是網路獨立媒體《法律白話文運動》製作的Podcast節目，議題橫跨法律知識探索、社會議題批判及政治時事話題，力求擺脫廉價批評，以打造指標性深度知識性社會議題節目為目標。 —— 🏆 本節目榮獲第19屆卓越新聞獎得獎作品 🏆 本節目入圍第20屆卓越新聞獎得獎作品 —— ✉️ 廣告合作邀約 傳送門連結：https://portaly.cc/plainlawradio EMAIL：business@plainlaw.me 法白官網：http://plainlaw.me 法白商城：https://store.plainlaw.me 支持法白，現在加入法白的定期定額計畫：https://lihi1.com/x2eSn —— 🥷 製作團隊 出品人：法律白話文運動 製作人：楊貴智 主持人：貴智、珞亦、Yoyo（鎬佑）、廷奕、子鈺 後製：韁河媒體工作室 Powered by Firstory Hosting",
+      "description": "🎙法律白話文運動無極限！寫文、寫書跨界經營【法客電台】 【法客電台】法客電台是網路獨立媒體《法律白話文運動》製作的Podcast節目，議題橫跨法律知識探索、社會議題批判及政治時事話題，力求擺脫廉價批評，以打造指標性深度知識性社會議題節目為目標。 —— 🏆 本節目榮獲第19屆卓越新聞獎得獎作品 🏆 本節目入圍第20屆、第25屆卓越新聞獎 —— ✉️ 廣告合作邀約，請寄送至：business@plainlaw.me —— ✏️ 免費留言：https://open.firstory.fm/user/ckudnw7fn4tqg0870axzgirva/comments 對這一集有什麼想法？歡迎在這裡留言告訴我們。 💳 單次留言抖內：https://plainlaw.tw/plm-single 想讓你的留言在節目中被念出來嗎？歡迎從這裡抖內留言給我們。因系統限制，留言上限 1000 字，敬請見諒。 💰 成為法白會員：https://plainlaw.oen.tw/ 免費會員：0 元加入，收到法白電子報。1 49 會員：每月 149 元，另享自辦活動 8 折與優先報名、專屬互動社團。 549 會員：每月 549 元，另享自辦活動半價、專屬互動社團、市民書店購書優惠、藝文活動贈票與不定期優惠回饋。 —— 💻 法白官網：https://plainlaw.me/ 📸 法白 Instagram：https://www.instagram.com/plainlaw.me 👍 法白 Facebook：https://www.facebook.com/plainlaw.me 🧵 法白 Threads：https://www.threads.net/@plainlaw.me 🎬 法客電台YouTube：https://plainlaw.tw/7e648u 🥳 法客電台Line社群：https://plainlaw.tw/7e64d9 ✈️ 法客電台 Telegram：https://t.me/plmradio —— 🥷 製作團隊 出品人：法律白話文運動 製作人：楊貴智 主持人：貴智、珞亦、Yoyo（鎬佑）、廷奕、子鈺 後製：韁河媒體工作室 Powered by Firstory Hosting",
       "episodes": [
+        {
+          "id": "cmxgcb3tu06p601ys5vu1a99u",
+          "title": "政治歸政治 #236｜行政院長不副署違憲嗎？珞亦貴智正面交鋒",
+          "description": "🎫 法客面對面 2026 Live Podcast 最終場，這次我們飛到金門！ 一樣，想聽什麼？我們講給你聽！記得在報名表單許願哦～⭐️ 我們金門見！ ◇2026/12/12 (六) 15:30開放入場，16:00開始。活動時間預計 90~120分鐘 (含Q&A) ◇地點：歐厝聚落｜歐陽鐘遠洋樓（金門縣金城鎮歐厝50號） ◇👉購票請點 https://plainlaw.tw/9vx2ef ======================================= 🔍「法白放大鏡」2026 年全面上架！ 即日起，前往各大 Podcast 平台訂閱「法白放大鏡」，收聽 2024～2026 年的「法白放大鏡」系列節目。 另外，為了感謝法白會員長久以來的支持，12/1～12/31 期間，回饋 549 方案會員一年期的「法白放大鏡」訂閱，詳細規則請見 法白社群公告 ！ 現在就去訂閱「法白放大鏡」 🔍&nbsp; https:/",
+          "publishedAt": "2026-12-10T01:56:19.000Z",
+          "duration": "6113",
+          "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmxgcb3tu06p601ys5vu1a99u/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmxgcb3tu06p701ys5imx3xrh.mp3?v=1796833684514",
+          "link": "https://open.firstory.fm/story/cmxgcb3tu06p601ys5vu1a99u"
+        },
         {
           "id": "cmxfcuvuj037l01z37cyudn07",
           "title": "法客話題 #220｜「為什麼現在才講？」性暴力倖存者的沉默、記憶與承認 feat. 暖暖 Sunshine 協會 湯淨、姿雯",
@@ -875,19 +884,10 @@
           "duration": "3993",
           "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmx6t283n006p01z3bn19501a/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmx6t283n006q01z369ta1v4w.mp3?v=1796278849774",
           "link": "https://open.firstory.fm/story/cmx6t283n006p01z3bn19501a"
-        },
-        {
-          "id": "cmx46b6hb0dj701x3bb3mcipi",
-          "title": "政治歸政治 #234｜洋流賽後分析（上）之我好想拿金牌啊",
-          "description": "🎫 法客面對面 2026 Live Podcast 最終場，這次我們飛到金門！ 一樣，想聽什麼？我們講給你聽！記得在報名表單許願哦～⭐️ ◇2026/12/12 (六) 15:30開放入場，16:00開始。活動時間預計 90~120分鐘 (含Q&A) ◇地點：歐厝聚落｜歐陽鐘遠洋樓（金門縣金城鎮歐厝50號） ◇👉購票請點擊我們的IG首頁傳送門連結，我們金門見！ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 法白 x 親子天下書籍團購 11/19~12/2 團購期間，法白聽眾可享團購優惠： 童書單本75折、任選三本7折、五本以上66折起，套書享專屬開團價 請以商城購物車顯示金額為準，結帳時請認明品名帶到「 ★法白 」，才有確保跟上團購喔！ 書單除了節目聊到的書籍《晨讀10分鐘：AI時代的生存遊戲》，還有法白與親子天下精選好書，選書方向包含法律、媒體識讀與AI、公民素養、自我心理探索與情緒，還有法白的熱銷書籍《童話陪審團》",
-          "publishedAt": "2026-12-01T04:10:15.000Z",
-          "duration": "5193",
-          "audio": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmx46b6hb0dj701x3bb3mcipi/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmx46b6hb0dj801x37ym953hu.mp3?v=1796097996964",
-          "link": "https://open.firstory.fm/story/cmx46b6hb0dj701x3bb3mcipi"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.091Z"
+      "checkedAt": "2026-12-10T03:14:54.873Z"
     },
     {
       "id": "daodu-tech",
@@ -929,7 +929,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:23.543Z"
+      "checkedAt": "2026-12-10T03:14:53.618Z"
     },
     {
       "id": "adult-small-talk",
@@ -942,6 +942,15 @@
       "artwork": "https://files.soundon.fm/1604463249059-a5bd228d-f64c-469c-8923-ed014e7bb20d.jpeg",
       "description": "職涯發展｜人際溝通｜個人成長｜商業管理｜兩性關係 姚詩豪(Bryan)與張國洋(Joe)兩位管理顧問，和你分享「成為成熟大人」的必備學問。 － 有什麼問題想問Joe跟Bryan嗎？ 提問&合作信箱：podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** － ➡ 大人學網站 https://www.darencademy.com/ ➡大人學Facebook https://www.facebook.com/darencademy/ ➡大人學Instagram https://www.instagram.com/da.ren.cademy/ -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "4444b8a9-9501-4486-8fe3-8671c51a3e4d",
+          "title": "EP731 我如何讓 AI 代理人翻遍上千封舊信，挖出多筆新生意？｜M 觀點創辦人 Miula 專訪",
+          "description": "AI 新工具一直出，回到辦公室，信箱裡那幾千封舊信，還是得自己翻嗎？這集 Bryan 邀請 M 觀點的 Miula，聊聊一般上班族該怎麼用 AI & AI Agent。你也可以想想，手上哪件每週都得做的事，其實可以交給 AI 試一次？ 大人學課程 【【限定場】用 AI 提升工作效率的實戰工作坊】 https://reurl.cc/R8nLLx 如果你喜歡這集節目，請到 Apple Podcast 給我們五星評價，並留言給我們鼓勵！ 有問題想問 Joe 跟 Bryan 嗎？提問＆合作信箱 podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** 歡迎贊助我們： https://core.newebpay.com/EPG/darencademy/8Nf6Of 本集節目影音後製由【聲歷其境】製作。 https://www.facebook.com/darencademy/ https://www.instagram.c",
+          "publishedAt": "2026-12-09T20:30:00.000Z",
+          "duration": "3991",
+          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/4444b8a9-9501-4486-8fe3-8671c51a3e4d/rssFileVip.mp3?timestamp=1796850829613",
+          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/4444b8a9-9501-4486-8fe3-8671c51a3e4d"
+        },
         {
           "id": "b1052a07-db6b-47ef-a2f2-fbfbb5e70a96",
           "title": "EP730 曾經無話不談的好朋友，漸漸地失去了聯絡，我該努力挽回，還是好好放手？",
@@ -959,19 +968,10 @@
           "duration": "1710",
           "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96/rssFileVip.mp3?timestamp=1796621006308",
           "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/b1052a07-db6b-47ef-a2f2-fbfbb5e70a96"
-        },
-        {
-          "id": "3742c487-34bd-4aac-af5b-72acb53c1ad4",
-          "title": "EP729「冒牌者症候群」根本不是病？一字之差，決定你怎麼面對心虛",
-          "description": "剛升主管、換了產業、開始被人叫老師，心裡卻很慌：「我真的夠格嗎？會不會哪天被發現，其實我沒那麼厲害？」這種感覺，我們習慣叫它「冒牌者症候群」。 但你知道嗎？1978 年兩位心理學家最早提出這個概念時，用的字其實是「現象」，而不是「症候群」。一字之差，意義完全不同：症候群是病，得治好才能往前；現象卻只是在告訴你，你正踏進一個還不熟悉的新領域。 這集 Joe 想跟你聊：為什麼越厲害的人反而越常心虛？為什麼大腦的警報器不該被當成判決書？以及當「我不夠格」的聲音出現時，可以做的三件事，把模糊的恐懼翻譯成具體、可以行動的問題。 你缺的可能不是自信，而是一張新地圖。 大人學課程 【V041不內耗心理養成課】 https://reurl.cc/yW5EQM 如果你喜歡這集節目，請到 Apple Podcast 給我們五星評價，並留言給我們鼓勵！ 有問題想問 Joe 跟 Bryan 嗎？提問＆合作信箱 podcast@ftpm.com.tw *",
-          "publishedAt": "2026-12-02T20:30:00.000Z",
-          "duration": "1601",
-          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/3742c487-34bd-4aac-af5b-72acb53c1ad4/rssFileVip.mp3?timestamp=1796275391860",
-          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/3742c487-34bd-4aac-af5b-72acb53c1ad4"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:23.033Z"
+      "checkedAt": "2026-12-10T03:14:53.210Z"
     },
     {
       "id": "onyourpsy",
@@ -984,6 +984,15 @@
       "artwork": "https://d3mww1g1pfq2pt.cloudfront.net/Avatar/ck7t2fz77qu7g0873ln5hz5cl/1607924637250.jpg",
       "description": "這個節目專門聊心理學，不管是生活、育兒、司法、自我成長...等，只要跟人有關就有心理學在裡面。但我們不是心靈雞湯那種感性的，而是大腦牛肉湯那種理性的。透過理論與科學研究來談心理學，而不是哪個大師說了算。 目前有五個不同的單元： 哇賽心觀點：講者為蔡宇哲博士，透過一些生活事件或專訪來聊心理學。 法客心法聊天室：講者為蔡宇哲與黃致豪律師，聊的是司法心理學相關的議題，主要會從心理科學的角度來談。 哇賽療心室：講者為娜娜臨床心理師，主要談一些軟性、生活與心理的主題。 今天看劇說書：講者為蔡宇哲，影劇/書的成份多了點，主要透過閒聊的方式來談，再佐以心理學來調味。 犯罪不思議：講者為蔡宇哲與戴伸峰教授，談犯罪心理學，以及更深入地談犯罪案件背後的脈絡與成因。 目前是每週更新至少一次。歡迎一起來從這些有趣的心理學知識，來更瞭解自己與這個奇妙的社會。 若你覺得我們節目不錯，請記得要訂閱哦。也歡迎來跟我們聊聊 哇賽！心理學 👇臉書粉絲專頁 www.facebook.com/onyourpsy/ 👇IG帳號 www.instagram.com/onyourpsy/ 👇Telegram頻道 t.me/onyourpsy Powered by Firstory Hosting",
       "episodes": [
+        {
+          "id": "cmxefchbr01pb01yzbgu26d5g",
+          "title": "時間管理卻沒效率？你該管的是節奏ft.郝哥｜哇賽心觀點ep224",
+          "description": "本集金句 「機器沒有留15%休息會掛點，人也一樣。」 「行程接得太滿，大腦切換時會留下注意力殘留。」 「留白給自己，留空給他人，留心給彼此。」 本集重點 。時間貧窮讓人注意力變窄 。忙到沒空檔會降低同理心 。大腦切換任務會有殘留 。像指揮家一樣管理節奏 。連機器都要留15%保養 。看重「重要但不緊急」 。破例一次就會一瀉千里 。每天留白三分鐘找回自己 . 贊助支持哇賽心理學： https://portaly.cc/onyourpsy/support 留言告訴我你對這一集的想法： https://open.firstory.fm/user/ck7t2fz77qu7g0873ln5hz5cl/comments . 若你覺得我們節目不錯，請記得要訂閱哦。也歡迎來跟我們聊聊 https://portaly.cc/onyourpsy -- 主談人：蔡宇哲博士、郝旭烈(郝哥) Powered by Firstory Hosting",
+          "publishedAt": "2026-12-09T21:02:09.000Z",
+          "duration": "2570",
+          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmxefchbr01pb01yzbgu26d5g/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmxefchbr01pc01yz2end6qvj.mp3?v=1796717772437",
+          "link": "https://open.firstory.fm/story/cmxefchbr01pb01yzbgu26d5g"
+        },
         {
           "id": "cmx4ib7sk00ka010m7haqdn6f",
           "title": "沒試過怎知不行？椅人用行動拿回人生主控權｜哇賽療心室ep168",
@@ -1001,19 +1010,10 @@
           "duration": "1924",
           "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmx4ib7sk00ka010m7haqdn6f/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmx4ib7sk00kb010mhy4f7cux.mp3?v=1796465099875",
           "link": "https://open.firstory.fm/story/cmx4ib7sk00ka010m7haqdn6f"
-        },
-        {
-          "id": "cmx17sf0n079o01vg4fjt1kap",
-          "title": "心煩不快樂？用呼吸找回內在喜樂ft.松柏仁波切｜哇賽心觀點ep223",
-          "description": "呼吸也要學？想放鬆可以從呼吸開始 松柏仁波切：「氣和念頭是連在一起的，呼吸安定了，心才靜得下來。」 每天只要 5 分鐘，陪伴你一起： 1.調整呼吸——從坐姿、手勢到吸氣吐氣，一步步跟著練 2.收回注意力——把注意力放回每一次吸吐，看見當下的自己 3.改變生活——讓呼吸成為日常，帶著從容面對身邊的人 ➤《千年呼吸法》完整課程介紹： https://shifuclass.com/phSRK ➤ 募資優惠低於 4 折，輸入哇賽折扣碼【ws300】現折 300 元！ . 本集金句 「念頭不是心，念頭只是大海起浪。」 「心像五星級飯店，好壞客人來去不留。」 「不是放下什麼都不做，是放下什麼都要做。」 . 本集重點 。放慢呼吸啟動副交感神經 。現代正念與佛教身念處的淵源 。把氣當野馬，先控制再自然 。三種呼吸法對應焦躁與失眠 。心如五星級飯店，不排斥念頭 。真正的快樂來自往內安頓自己 。手印與瑜伽輔助氣脈順暢運行 。八種呼吸法兼顧身體與精神",
-          "publishedAt": "2026-11-29T21:02:08.000Z",
-          "duration": "2174",
-          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmx17sf0n079o01vg4fjt1kap/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmx17sf0n079p01vgbyitcbc0.mp3?v=1795919013147",
-          "link": "https://open.firstory.fm/story/cmx17sf0n079o01vg4fjt1kap"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:24.541Z"
+      "checkedAt": "2026-12-10T03:14:54.260Z"
     },
     {
       "id": "initium-audio",
@@ -1027,6 +1027,24 @@
       "description": "「新聞，這樣聽」。「端聞」是一檔源自端傳媒編輯部的音頻新聞播客。每一期，我們將選擇一則值得聽眾關心的新聞，邀請端傳媒的編輯、記者，特約記者或特約撰稿人，透過緊密而有信息增量的新聞敘事，解釋新聞脈絡及其背後的議題，講述新聞之中的故事，聆聽人物與現場的聲音。每週三和週五更新。 Hosted on Acast. See acast.com/privacy for more information.",
       "episodes": [
         {
+          "id": "6b190fe594cc81165f9a403a",
+          "title": "宏福苑大火一週年：失去家園之後，何處是家？",
+          "description": "（本集涉及火災後心理創傷及相關經歷的描述，請聽眾視自身狀況斟酌收聽。） 2025年11月26日，香港大埔宏福苑發生大火，造成168人罹難。 一年過去，居民仍在承受火災帶來的心理創傷，尋找新家也未能讓他們重新獲得安全感。 面對政府的安置方案，有人希望儘快安頓家人，有人則堅持不出售業權。原本在災後彼此扶持的街坊，為何逐漸陷入競爭與猜忌？除了安置，居民對問責還有怎樣的期待？ 本期「端聞」，端傳媒記者李慧筠帶我們走進宏福苑災後一週年的現場，聆聽居民尚未平復的創傷與追問。 ➤在重大新聞發生的關鍵時刻，端傳媒帶你聽見現場的聲音，掌握事件脈動。現在就點擊連結訂閱會員，隨時獲取值得信賴的深度新聞：https://buff.ly/Ri9bzFw ➤延伸閱讀 以為還在宏福苑 https://campaign.theinitium.com/20261125-hongkong-wang-fuk-court-fire-1year-feature/inde",
+          "publishedAt": "2026-12-09T11:45:00.000Z",
+          "duration": "31:32",
+          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b190fe594cc81165f9a403a/media.mp3",
+          "link": "https://theinitium.com/20261209-initium-audio-hongkong-wang-fuk-court-fire-1year-residents-voices"
+        },
+        {
+          "id": "6b19111b8854c2c5a86d7e48",
+          "title": "（廣東話版）宏福苑大火一週年：失去家園之後，何處是家？",
+          "description": "【本集為廣東話版本】 （本集涉及火災後心理創傷及相關經歷的描述，請聽眾視自身狀況斟酌收聽。） 2025年11月26日，香港大埔宏福苑發生大火，造成168人罹難。 一年過去，居民仍在承受火災帶來的心理創傷，尋找新家也未能讓他們重新獲得安全感。 面對政府的安置方案，有人希望儘快安頓家人，有人則堅持不出售業權。原本在災後彼此扶持的街坊，為何逐漸陷入競爭與猜忌？除了安置，居民對問責還有怎樣的期待？ 本期「端聞」，端傳媒記者Sonia曾雪雯帶我們走進宏福苑災後一週年的現場，聆聽居民尚未平復的創傷與追問。 ➤在重大新聞發生的關鍵時刻，端傳媒帶你聽見現場的聲音，掌握事件脈動。現在就點擊連結訂閱會員，隨時獲取值得信賴的深度新聞：https://buff.ly/Ri9bzFw ➤延伸閱讀 以為還在宏福苑 https://campaign.theinitium.com/20261125-hongkong-wang-fuk-court-fire-1y",
+          "publishedAt": "2026-12-09T11:45:00.000Z",
+          "duration": "32:07",
+          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b19111b8854c2c5a86d7e48/media.mp3",
+          "link": "https://theinitium.com/20261209-initium-audio-hongkong-wang-fuk-court-fire-1year-residents-voices-cantonese"
+        },
+        {
           "id": "6b125f1a3cd1cb09e16835a8",
           "title": "辭職十一天後復職，誰讓黃仁勳重返輝達？",
           "description": "辭職僅十一天後，在員工、投資人與特朗普的公開支持下，黃仁勳獲董事會全票通過，重返輝達。消息公布當天，輝達股價大漲約三成。 然而，市場的歡呼並未讓調查與訴訟畫下句點。特朗普的背書，究竟能替黃仁勳擋住多少風險？當輝達始終離不開這位創辦人，董事會又能否真正履行監督責任、培養接班人？ 本期「端聞」，端傳媒特約撰稿人謝達文解讀黃仁勳的戲劇性回歸：這會是帶領輝達再創高峰的起點，還是一場拿破崙式的復辟？ ➤宏福苑大火一年，居民何處安身？一年來，端傳媒端傳媒持續跟進，記錄居民災後生活，追問未明的責任。 與我們同行：https://theinitium.com/ su5jvelvttazmtdfvfjjquxfmjayng-3d-3d ➤延伸閱讀 評論｜ 黃仁勳，一場拿破崙式的復辟 https://theinitium.com/20261125-international-jensen-huang-as-napoleon-bonaparte/ ➤",
@@ -1034,28 +1052,10 @@
           "duration": "21:51",
           "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b125f1a3cd1cb09e16835a8/media.mp3",
           "link": "https://theinitium.com/20261204-initium-audio-international-jensen-huang-as-napoleon-bonaparte"
-        },
-        {
-          "id": "6b0cd928adf59e39f7916351",
-          "title": "解讀台灣九合一大選結果：游離選民去了哪裡？",
-          "description": "台湾九合一大选於11月28日落下帷幕。 備受關注的台北市市長選舉，民進黨候選人沈伯洋敗選，國民黨籍現任市長蔣萬安成功連任。 但在台中，選情則出現逆轉。民進黨籍候選人何欣純以2.3%的差距翻轉藍營在台中的八年執政。從全台22县市整體來看，不少地方执政版图都在出現变动。 這場九合一台灣大選結果反應了哪些地方政治的變化？ 而選民的投票選擇，又呈現出台灣游離選民怎樣的特點？ 本期「端聞」，端傳媒特約撰稿人謝達文帶你解讀這場大選。 ➤宏福苑大火一年，居民何處安身？一年來，端傳媒端傳媒持續跟進，記錄居民災後生活，追問未明的責任。 與我們同行：https://theinitium.com/ su5jvelvttazmtdfvfjjquxfmjayng-3d-3d ➤延伸閱讀 解讀｜綠營輸雙北卻贏台中，從數據看一場詮釋空間巨大的選舉 https://theinitium.com/20261129-taiwan-post-election-ana",
-          "publishedAt": "2026-11-30T02:30:00.000Z",
-          "duration": "15:25",
-          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b0cd928adf59e39f7916351/media.mp3",
-          "link": "https://theinitium.com/20261130-initium-audio-taiwan-post-election-analysis"
-        },
-        {
-          "id": "6b06b256ea5e837f8fe77554",
-          "title": "AI數據標注，能否為縣城「寶媽」帶來「就業賦能」？",
-          "description": "在中國 AI 產業擴張的早期，部分基礎的數據標註工作，曾被有意識地轉移到中西部欠發達地區的縣城。數據公司在這裡找到了一群合適的勞動力：因為家庭照顧責任而難以外出工作的「寶媽」。 對這些縣城女性來說，這份收入較高、看起來也更體面的工作，是否真的能改善她們的處境？而當 AI 模型愈來愈強，越來越多數據標註工作可能被自動化取代，她們又將何去何從？ 本期「端聞」，端傳媒特約撰稿人小佳（Luqing)、陳陽帶你走進中國小縣城的數據標註產業，看看 AI 浪潮之下，一群女性如何尋找工作與生活的出路。 🛡 【守護 8 折】即使 AI 不再出錯，近 99% 讀者仍認為需要專業新聞機構。與端並肩，守護這個時代需要的深度報導。 立即加入守護：https://theinitium.com/su5jvelvttayotffvfjjquxfmjayng-3d-3d ➤延伸閱讀 教會機器認識蘋果之後，縣城「寶媽」被 AI 拋棄 https://theini",
-          "publishedAt": "2026-11-25T11:45:00.000Z",
-          "duration": "32:01",
-          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b06b256ea5e837f8fe77554/media.mp3",
-          "link": "https://theinitium.com/20261125-initium-audio-mom-dataworker-in-china"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.193Z"
+      "checkedAt": "2026-12-10T03:14:55.281Z"
     },
     {
       "id": "corrupt-youth",
@@ -1097,7 +1097,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.104Z"
+      "checkedAt": "2026-12-10T03:14:54.898Z"
     },
     {
       "id": "hoi-show-la",
@@ -1139,7 +1139,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.120Z"
+      "checkedAt": "2026-12-10T03:14:54.982Z"
     },
     {
       "id": "mak-mak-radio",
@@ -1181,7 +1181,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.221Z"
+      "checkedAt": "2026-12-10T03:14:55.024Z"
     },
     {
       "id": "just-talk",
@@ -1223,7 +1223,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.258Z"
+      "checkedAt": "2026-12-10T03:14:55.047Z"
     },
     {
       "id": "mystery-talk",
@@ -1265,7 +1265,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.239Z"
+      "checkedAt": "2026-12-10T03:14:55.038Z"
     },
     {
       "id": "the-daily",
@@ -1307,7 +1307,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.367Z"
+      "checkedAt": "2026-12-10T03:14:55.447Z"
     },
     {
       "id": "up-first",
@@ -1349,7 +1349,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.345Z"
+      "checkedAt": "2026-12-10T03:14:55.511Z"
     },
     {
       "id": "bbc-global-news",
@@ -1362,6 +1362,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0pc2j9y.jpg",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:p0psbqfn",
+          "title": "An impromptu public holiday takes place in Iran",
+          "description": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities. Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition d",
+          "publishedAt": "2026-12-09T16:08:00.000Z",
+          "duration": "1627",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0psbqfn"
+        },
         {
           "id": "urn:bbc:podcast:p0ps76x2",
           "title": "Chinese executive accused of smuggling Nvidia chips to China",
@@ -1379,19 +1388,10 @@
           "duration": "1550",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0ps52pp"
-        },
-        {
-          "id": "urn:bbc:podcast:p0ps164l",
-          "title": "NASA publishes 'magical' first images from new telescope",
-          "description": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces ",
-          "publishedAt": "2026-12-08T05:53:00.000Z",
-          "duration": "1720",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0ps164l"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.621Z"
+      "checkedAt": "2026-12-10T03:14:55.755Z"
     },
     {
       "id": "today-in-focus",
@@ -1405,6 +1405,24 @@
       "description": "Today in Focus brings you closer to the Guardian's journalism. Our award-winning morning edition hosted by Nosheen Iqbal, Annie Kelly and Helen Pidd combines on-the-ground reporting, insightful analysis and personal testimony from the people at the heart of the stories that matter, to give you a deeper understanding of the world we live in. And to make sense of a rapidly-changing news cycle, our new evening edition 'The Latest' hosted by Lucy Hough, brings you up to speed on the big news story of the day in just 10 minutes. Available on YouTube and all podcast platforms.",
       "episodes": [
         {
+          "id": "6b1993188f08330801053237",
+          "title": "A daughter’s search for her disappeared father",
+          "description": "Syrian journalist and film-maker Wafa Mustafa on her search for her father, disappeared by the Assad regime, two years since its fall. Help support our independent journalism at theguardian.com/infocus",
+          "publishedAt": "2026-12-10T03:00:15.000Z",
+          "duration": "00:35:02",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/09-65498-20261210tifwafa.mp3",
+          "link": ""
+        },
+        {
+          "id": "6b19673a8f08aae62855dfd6",
+          "title": "Why are the Houthis ramping up attacks on Saudi Arabia? – The Latest",
+          "description": "An attack by Yemen’s Houthis has hit the Kingdom Tower in Riyadh, injuring 13 people. The latest strike on the capital is part of the Yemeni militant group’s escalating campaign of attacks on symbols of Saudi Arabia’s economic development, on its infrastructure and oil facilities. Michael Safi speaks to the Guardian’s Middle East correspondent William Christou about why the attacks seem to be getting bigger and bolde",
+          "publishedAt": "2026-12-09T17:28:13.000Z",
+          "duration": "00:10:16",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/09-62843-091226HOUTHISTifLatest.mp3",
+          "link": ""
+        },
+        {
           "id": "6b183b288f08ffcbc68073ff",
           "title": "Will a UAE diplomat who denied war crimes become the next UN chief?",
           "description": "Emirati diplomat Lana Nusseibeh is the front runner to become secretary general – but a group of British MPs are firmly opposed to her. Nesrine Malik reports. Help support our independent journalism at theguardian.com/infocus",
@@ -1412,28 +1430,10 @@
           "duration": "00:28:06",
           "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/08-72426-FULLMIXNusseibeh.mp3",
           "link": ""
-        },
-        {
-          "id": "6b181d4a8f08ffcbc680723f",
-          "title": "UK supersizes social media ban for under-16s – The Latest",
-          "description": "The UK government has set out its plans to ban social media for under-16s, with restrictions that go further than those introduced in Australia. Access to popular platforms such as YouTube, Instagram and TikTok will be cut off for a vast number of teenagers from May next year. But the proposals could also stop under-16s accessing hundreds of other online services. Why has the UK gone further than Australia? And how w",
-          "publishedAt": "2026-12-08T17:16:11.000Z",
-          "duration": "00:11:52",
-          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/08-62000-V2%20081226UKSOCIALMEDIA.mp3",
-          "link": ""
-        },
-        {
-          "id": "6b16cbc48f08820ce271063e",
-          "title": "Israel’s anti-Netanyahu government takes shape",
-          "description": "Gadi Eisenkot has finally managed to cobble together a coalition to form a government. What does it mean for Israel – and Palestinians? Julian Borger reports.. Help support our independent journalism at theguardian.com/infocus",
-          "publishedAt": "2026-12-08T03:00:47.000Z",
-          "duration": "00:26:03",
-          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/07-76322-FULLMIXByeByeBibi2.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.389Z"
+      "checkedAt": "2026-12-10T03:14:55.573Z"
     },
     {
       "id": "economist-intelligence",
@@ -1475,7 +1475,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.601Z"
+      "checkedAt": "2026-12-10T03:14:55.741Z"
     },
     {
       "id": "planet-money",
@@ -1517,7 +1517,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.653Z"
+      "checkedAt": "2026-12-10T03:14:55.553Z"
     },
     {
       "id": "indicator",
@@ -1559,7 +1559,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.753Z"
+      "checkedAt": "2026-12-10T03:14:55.814Z"
     },
     {
       "id": "freakonomics",
@@ -1601,7 +1601,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.728Z"
+      "checkedAt": "2026-12-10T03:14:55.846Z"
     },
     {
       "id": "acquired",
@@ -1643,7 +1643,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.786Z"
+      "checkedAt": "2026-12-10T03:14:55.914Z"
     },
     {
       "id": "hard-fork",
@@ -1685,7 +1685,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.677Z"
+      "checkedAt": "2026-12-10T03:14:55.882Z"
     },
     {
       "id": "this-american-life",
@@ -1727,7 +1727,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.258Z"
+      "checkedAt": "2026-12-10T03:14:56.283Z"
     },
     {
       "id": "99pi",
@@ -1769,7 +1769,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:25.838Z"
+      "checkedAt": "2026-12-10T03:14:55.981Z"
     },
     {
       "id": "decoder",
@@ -1811,7 +1811,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.510Z"
+      "checkedAt": "2026-12-10T03:14:56.650Z"
     },
     {
       "id": "search-engine",
@@ -1853,7 +1853,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.437Z"
+      "checkedAt": "2026-12-10T03:14:56.657Z"
     },
     {
       "id": "the-moth",
@@ -1895,7 +1895,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.573Z"
+      "checkedAt": "2026-12-10T03:14:56.889Z"
     },
     {
       "id": "radiolab",
@@ -1937,7 +1937,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.390Z"
+      "checkedAt": "2026-12-10T03:14:56.351Z"
     },
     {
       "id": "science-vs",
@@ -1947,7 +1947,7 @@
       "region": "美國・澳大利亞",
       "category": "科學健康",
       "feed": "https://feeds.megaphone.fm/sciencevs",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "There are a lot of fads, blogs and strong opinions, but then there’s SCIENCE. Science Vs is the show from Spotify Studios that finds out what’s fact, what’s not, and what’s somewhere in between. We do the hard work of sifting through all the science so you don't have to and cover everything from 5G and ADHD, to Fluoride and Fasting Diets.",
       "episodes": [
         {
@@ -1979,7 +1979,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.536Z"
+      "checkedAt": "2026-12-10T03:14:56.551Z"
     },
     {
       "id": "ologies",
@@ -2021,7 +2021,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.338Z"
+      "checkedAt": "2026-12-10T03:14:56.438Z"
     },
     {
       "id": "startalk",
@@ -2063,7 +2063,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.737Z"
+      "checkedAt": "2026-12-10T03:14:56.965Z"
     },
     {
       "id": "huberman",
@@ -2105,7 +2105,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.874Z"
+      "checkedAt": "2026-12-10T03:14:57.037Z"
     },
     {
       "id": "rest-is-history",
@@ -2119,11 +2119,20 @@
       "description": "Take a deep dive into History’s biggest moments with Tom Holland & Dominic Sandbrook. Explore the stories of History’s most brutal rulers, deadly battles, and world-changing events. From the rise and fall of the Roman Empire, the Nazi conquest of Europe, and Hitler’s evil master plan for world domination, to the French Revolution, the sinking of the Titanic, or the Norman Conquest of England in 1066, Tom and Dominic bring the past to life with gripping storytelling and expert analysis, as they unpack the high-drama moments that shaped our world. Join The Rest Is History Club:&nbsp;Unlock the full experience of the show – with exclusive bonus episodes, ad-free listening, early access to every series and live show tickets, a members-only newsletter, discounted books from the show, and access to our private Discord chatroom. Sign up directly at&nbsp;therestishistory.com. For more Goalhanger Podcasts, head to www.goalhanger.com.",
       "episodes": [
         {
+          "id": "95aaa578-f3bf-11f1-8068-271cdb5b905a",
+          "title": "730. Watergate: The Most Disastrous Burglary In History (Part 2)",
+          "description": "Who were the characters at the heart of the Watergate scandal? How was the second attempt to break-into the Democrat headquarters discovered? Who were the burglars caught red-handed? And, how was the scandal gradually exposed in the wake of Nixon’s greatest victory?&nbsp; Join Dominic and Tom as they discuss the discovery of the Watergate scandal following Nixon’s efforts to spy on his Democrat rivals.&nbsp;&nbsp; ⁠⁠",
+          "publishedAt": "2026-12-10T00:05:00.000Z",
+          "duration": "4652",
+          "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8827192768.mp3",
+          "link": ""
+        },
+        {
           "id": "d036338a-f313-11f1-98c1-339a07bf34d2",
           "title": "The Vietnam War: How America Walked Into Disaster (Part 1)",
           "description": "How did Richard Nixon’s background as supply officer in the Pacific theatre influence the start of his political career and his term as Vice President under Dwight D. Eisenhower? What was his secret plan to end the Vietnam War and did it ever even exist? And, how did the Battle of Dien Bien Phu set a precedent for the war's outcome? In today’s special episode, Dominic is joined by professor, author, and friend of the",
           "publishedAt": "2026-12-09T00:05:00.000Z",
-          "duration": "3546",
+          "duration": "3681",
           "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT9750090905.mp3",
           "link": ""
         },
@@ -2135,19 +2144,10 @@
           "duration": "6429",
           "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT7011518707.mp3",
           "link": ""
-        },
-        {
-          "id": "48f1b3b8-efda-11f1-a712-af92d133324f",
-          "title": "729. Watergate: The Rise of Richard Nixon (Part 1)",
-          "description": "Where did Richard Nixon come from and what impact did this have on his Presidency? How did the approaching election and the paranoia of Nixon’s White House inspire the mad schemes that culminated in the Watergate scandal? And, how did the early attempts to break into the Democrat headquarters unfold?&nbsp;&nbsp;&nbsp;&nbsp; Join Dominic and Tom as they launch into the most shocking political scandals of American hist",
-          "publishedAt": "2026-12-07T00:05:00.000Z",
-          "duration": "6484",
-          "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7011518707.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.660Z"
+      "checkedAt": "2026-12-10T03:14:56.992Z"
     },
     {
       "id": "in-our-time",
@@ -2189,7 +2189,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.826Z"
+      "checkedAt": "2026-12-10T03:14:57.101Z"
     },
     {
       "id": "youre-dead-to-me",
@@ -2231,7 +2231,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:26.754Z"
+      "checkedAt": "2026-12-10T03:14:57.112Z"
     },
     {
       "id": "sysk",
@@ -2273,7 +2273,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.132Z"
+      "checkedAt": "2026-12-10T03:14:57.494Z"
     },
     {
       "id": "revisionist-history",
@@ -2315,7 +2315,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.250Z"
+      "checkedAt": "2026-12-10T03:14:57.717Z"
     },
     {
       "id": "conan-friend",
@@ -2357,7 +2357,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.210Z"
+      "checkedAt": "2026-12-10T03:14:57.549Z"
     },
     {
       "id": "fresh-air",
@@ -2370,6 +2370,15 @@
       "artwork": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
       "description": "Fresh Air from WHYY, the Peabody Award-winning weekday magazine of contemporary arts and issues, is one of public radio's most popular programs. Hosted by Terry Gross and Tonya Mosley, the show features intimate conversations with today's biggest luminaries. Support public media by joining NPR+ at plus.npr.org. You’ll get perks for over 25 NPR podcasts, including weekly bonus episodes and curated playlists of archive interviews from Fresh Air. And subscribe to our weekly newsletter, Fresh Air Weekly, to get interview highlights, staff recommendations, gems from the archive, and the week's interviews and reviews all in one place. Sign up at www.whyy.org/freshair",
       "episodes": [
+        {
+          "id": "1fce2cc8-a695-42f0-af2f-3a86f0f56ade",
+          "title": "A portrait of the first American pope",
+          "description": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV? Terry Gross talks with NPR’s Scott Detrow and Daniel Burke about how Leo differs from Pope Francis, his relatively liberal education, and his family’s mixed-race background. Their biography is called American Pope . Also, critic Maureen Corrigan shares her picks for the best books of the year . Subscribe to our free weekly newsletter Follow ",
+          "publishedAt": "2026-12-09T18:47:22.000Z",
+          "duration": "2762",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/6b1a1d47-f6d8-440a-9734-fb62b3fdb921/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=6b1a1d47-f6d8-440a-9734-fb62b3fdb921&feed=jBsBZBHh&t=podcast&e=nx-s1-6070610&p=381444908&d=2762&size=44200504",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070610/a-portrait-of-the-first-american-pope"
+        },
         {
           "id": "bfb2eb4b-bcf3-404b-b61b-1d8fa8447a22",
           "title": "'NAZA' filmmakers expose Israeli military's killings of Gaza civilians",
@@ -2387,19 +2396,10 @@
           "duration": "2697",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/059c9b97-c399-436a-a2b1-d283ce55ee7e/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=059c9b97-c399-436a-a2b1-d283ce55ee7e&feed=jBsBZBHh&t=podcast&e=nx-s1-6067983&p=381444908&d=2697&size=43155188",
           "link": "https://www.npr.org/2026/12/07/nx-s1-6067983/jesse-eisenberg-is-great-in-a-crisis-and-bad-in-normal-life"
-        },
-        {
-          "id": "98200a13-1e12-4ac9-b2e7-0af2ec24e87b",
-          "title": "Brad Bird explains what an animation director does (NPR+)",
-          "description": "With The Incredibles, The Incredibles 2, and Ratoutouille , Brad Bird has written and directed some of the most popular animated films of the past 30 years. He now returns this month with a new animated movie called Ray Gunn . So for this week’s bonus episode, we’re looking back to Bird’s 2005 Fresh Air interview, in which he spoke about what a director for an animated movie actually does, what it was like being ment",
-          "publishedAt": "2026-12-06T08:04:59.000Z",
-          "duration": "2254",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/79fb830e-ffa8-469e-acca-d8e44d0f9ff8/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=79fb830e-ffa8-469e-acca-d8e44d0f9ff8&feed=jBsBZBHh&t=podcast&e=nx-s1-6058171&p=381444908&d=2254&size=36075796",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6058171/brad-bird-explains-what-an-animation-director-does-npr"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.229Z"
+      "checkedAt": "2026-12-10T03:14:57.522Z"
     },
     {
       "id": "criminal",
@@ -2409,7 +2409,7 @@
       "region": "美國",
       "category": "故事娛樂",
       "feed": "https://feeds.megaphone.fm/VMP7924981569",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f547b046-5de4-11ec-acc5-733706bb297f/image/9ed2d59bc3ab179245d05a3c10636f99.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f547b046-5de4-11ec-acc5-733706bb297f/image/9ed2d59bc3ab179245d05a3c10636f99.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "Criminal is&nbsp;the&nbsp;first&nbsp;of&nbsp;its&nbsp;kind.&nbsp;A show about people who’ve done wrong, been wronged, or gotten caught somewhere in the middle. Hosted by Phoebe Judge. Named a Best Podcast of 2023 by the New York Times. Part of the Vox Media Podcast Network.",
       "episodes": [
         {
@@ -2441,7 +2441,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.173Z"
+      "checkedAt": "2026-12-10T03:14:57.566Z"
     },
     {
       "id": "heavyweight",
@@ -2483,7 +2483,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.240Z"
+      "checkedAt": "2026-12-10T03:14:57.659Z"
     },
     {
       "id": "song-exploder",
@@ -2496,6 +2496,15 @@
       "artwork": "https://f.prxu.org/song-exploder/images/3b97a9c5-fef1-4c84-8038-3c6efa808016/songexploder-logo-2025-with-title.jpg",
       "description": "Song Exploder is a podcast where musicians take apart their songs, and piece by piece, tell the story of how they were made. Each episode features an artist discussing a song of theirs, breaking down the sounds and ideas that went into the writing and recording. Hosted and produced by Hrishikesh Hirway.",
       "episodes": [
+        {
+          "id": "prx_93_bd9245c3-a279-4232-9491-0714cb6e8507",
+          "title": "Madison Cunningham - My Full Name",
+          "description": "Madison Cunningham is a Grammy-winning singer and songwriter from California. She signed a record deal when she was 21, and she’s released 3 albums since then. She’s collaborated as a guitarist and as a vocalist with Andrew Bird, Lucy Dacus, Mumford & Sons, and more. She got her fifth Grammy nomination for her song “My Full Name,” from her 2025 album Ace . She co-produced it with Robbie Lackritz, and for this episode",
+          "publishedAt": "2026-12-09T15:00:00.000Z",
+          "duration": "24:35",
+          "audio": "https://dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/pscrb.fm/rss/p/dovetail.prxu.org/93/bd9245c3-a279-4232-9491-0714cb6e8507/SongExploder326-MadisonCunningham-Part1.mp3",
+          "link": "https://play.prx.org/listen?ge=prx_93_bd9245c3-a279-4232-9491-0714cb6e8507&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
+        },
         {
           "id": "prx_93_daa88f9e-7cdb-4947-a6d4-c2e25675b129",
           "title": "Erykah Badu and The Alchemist - I Just Play a Part",
@@ -2513,19 +2522,10 @@
           "duration": "28:58",
           "audio": "https://dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/pscrb.fm/rss/p/dovetail.prxu.org/93/7e9d1e47-5f37-4213-9619-5a12af87a5e8/SongExploder324-Mastodon-Part1.mp3",
           "link": "https://play.prx.org/listen?ge=prx_93_7e9d1e47-5f37-4213-9619-5a12af87a5e8&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
-        },
-        {
-          "id": "prx_93_0f8c4ee6-8875-41a8-847d-e0d4062ee45f",
-          "title": "Jason Mantzoukas & Hrishikesh Hirway on 'In the Last Hour of Light'",
-          "description": "Listen to 'In the Last Hour of Light' here – lnk.to/inthelasthouroflight Listen to \"Never Going Anywhere\" here — lnk.to/nevergoinganywhere Dropbox archive of demos, photos, and more – hrishikesh.co/albumarchive I wanted to share this conversation that I had with my friend Jason Mantzoukas earlier this year. It was on stage, here in Los Angeles, at my album release show on May 14, 2026. Before playing my songs, I had ",
-          "publishedAt": "2026-11-04T20:00:00.000Z",
-          "duration": "43:37",
-          "audio": "https://dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/dovetail.prxu.org/93/0f8c4ee6-8875-41a8-847d-e0d4062ee45f/SongExploderBonus-JasonMantzoukas-and-Hrishikesh-Part1.mp3",
-          "link": "https://play.prx.org/listen?ge=prx_93_0f8c4ee6-8875-41a8-847d-e0d4062ee45f&uf=http%3A%2F%2Ffeed.songexploder.net%2FSongExploder"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:27.354Z"
+      "checkedAt": "2026-12-10T03:14:57.733Z"
     },
     {
       "id": "culture-limited",
@@ -2567,7 +2567,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:29.986Z"
+      "checkedAt": "2026-12-10T03:14:59.473Z"
     },
     {
       "id": "blackwater-park",
@@ -2609,7 +2609,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:28.359Z"
+      "checkedAt": "2026-12-10T03:14:58.679Z"
     },
     {
       "id": "story-hunting",
@@ -2651,7 +2651,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:30.073Z"
+      "checkedAt": "2026-12-10T03:14:59.825Z"
     },
     {
       "id": "dao-pub",
@@ -2674,6 +2674,15 @@
           "link": ""
         },
         {
+          "id": "ccc9273b-c0cf-493f-bd61-07e4a5bed865",
+          "title": "算力真的不够用吗？那些闲置的 GPU 里藏着怎样的生意？",
+          "description": "一边是大模型厂商疯狂抢购 GPU，算力价格居高不下；另一边，却有大量已经投入使用的 GPU，在一天中的某些时段处于闲置状态。 算力真的不够用，还是我们没有用好已有的算力？ 在2026可持续社会价值创新大会（简称&#34;S大会”）现场，我们邀请到共绩科技联合创始人兼 CTO 许钟子珩，聊聊他们正在做的一门有趣的生意——给算力做一个「滴滴」。 从数据中心闲置的 GPU，到普通玩家的游戏电脑，再到工厂、写字楼和新能源汽车充电站富余的电力容量，这些看似毫不相关的资源，能否通过一套分布式调度系统，成为 AI 时代的算力基础设施？ 我们也试图在这期节目中讨论一个更长远的问题：算力能否像电力一样，形成一张互联互通的网络？不同的算力生产者、运营商和消费者之间，能否建立统一的计量、交易与结算机制？ 或许，AI 时代真正值得关注的基础设施创业机会，不仅在于生产更多的算力，更在于如何组织、调度和交易这些算力。 本期节目与 「共同叙事播客马拉松」 联",
+          "publishedAt": "2026-12-08T10:48:42.000Z",
+          "duration": "2882",
+          "audio": "https://tk.wavpub.com/WPTK_uoLG3jsYZXjoyiEc-bcee8ce3ee62.m4a",
+          "link": ""
+        },
+        {
           "id": "77c3a592-77ff-4889-b47a-dde204fa85f4",
           "title": "从限制投资到封堵算力，美国正在如何重构中国 AI 的发展边界？ | 在野 feat. 晚点聊LateTalk",
           "description": "在英伟达和黄仁勋的一系列风波之外，过去一个月，美国在法律和政策层面对中国科技产业的限制也发生了值得关注的变化。 从美国《综合对外投资国家安全法》（COINS Act）实施细则征求意见稿，到美国商务部针对远程算力和芯片代工出台的新规，美国对中国科技发展的限制，正在从资本、技术、算力等多个维度进一步收紧。监管范围也不再局限于大模型和高端芯片，AI Agent、具身智能、自动驾驶等领域的创业公司，都可能受到影响。 本期节目，我们邀请了汉坤律师事务所合伙人刘夏义，以及 Argo Venture Partners 联合创始人、华创资本创始合伙人、津津乐道《在野》主播 Wayne，分别从法律合规和风险投资的视角，拆解这些新规的具体变化，以及美国在国家安全、商业利益与全球科技竞争之间的复杂博弈。 我们也把视角拉回中国。从曾经的美元基金、VIE 架构和赴美上市，到如今的拆红筹、国资入场与国产替代，中国科技创业的融资方式、资源组织方式乃至创新机制",
@@ -2681,19 +2690,10 @@
           "duration": "6202",
           "audio": "https://tk.wavpub.com/WPTK_8TC5lRCoHBDpm6bl.m4a",
           "link": ""
-        },
-        {
-          "id": "808e8dec-bf3f-49cf-a867-e4dc7afe83ba",
-          "title": "拆解 AI 时代的内容创作流水线，哪些环节在提效，哪些正在贬值？ | 狂喜播客节",
-          "description": "当算法与大模型逐步接管内容生产里的标准化“行活”，我们熟悉的那条创作流水线，正在经历一场静默却剧烈的重塑。 技术不断把行业的水位线与及格线推向高处—— 过去依赖苦力堆砌、单点技能或信息差换取红利的环节，正在以肉眼可见的速度失去溢价； 而那些曾经被视作“低效、冗长、甚至有些笨拙”的真实瞬间，却在算力洪流中显露出前所未有的稀缺性。 本期节目录制与狂喜播客节现场，围绕“AI 时代的内容创作”展开了一场线下现场对谈。 我们从一线创作者的真实账本出发，逐一拆解这条正在被改写的流水线：从多模态出图、辅助剪辑与视频切片，到制作人思维、定价权博弈，再到碳基生命独有的“活人感”与情感连接。 当 AI 已经能轻松交出一份 80 分的标准化答卷，创作者该如何安放自己的时间、审美与偏见？ 希望这场充满坦诚与交锋的对话，能为你提供一份清醒而笃定的创作坐标。 本期主播与对谈嘉宾 朱峰 ：《津津乐道》播客创始人、声湃（Wavpub）创始人 姝琦 ：《津津乐道",
-          "publishedAt": "2026-11-23T15:00:00.000Z",
-          "duration": "5090",
-          "audio": "https://tk.wavpub.com/WPTK_vAi0Ca5dsV7Dr5l5.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:29.743Z"
+      "checkedAt": "2026-12-10T03:15:00.365Z"
     },
     {
       "id": "dscience",
@@ -2735,7 +2735,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:52.357Z",
+      "checkedAt": "2026-12-10T03:15:22.736Z",
       "error": "The operation was aborted due to timeout"
     },
     {
@@ -2778,7 +2778,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:28.651Z"
+      "checkedAt": "2026-12-10T03:14:59.111Z"
     },
     {
       "id": "vistopia-roundtable",
@@ -2820,7 +2820,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:53.803Z"
+      "checkedAt": "2026-12-10T03:15:25.495Z"
     },
     {
       "id": "mostly-harmless",
@@ -2862,7 +2862,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:36:52.663Z",
+      "checkedAt": "2026-12-10T03:15:23.110Z",
       "error": "No playable episodes"
     },
     {
@@ -2905,7 +2905,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-09T11:37:02.809Z",
+      "checkedAt": "2026-12-10T03:15:32.925Z",
       "error": "fetch failed"
     },
     {
@@ -2948,7 +2948,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:54.117Z"
+      "checkedAt": "2026-12-10T03:15:25.567Z"
     },
     {
       "id": "mario-drink",
@@ -2990,7 +2990,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:53.916Z"
+      "checkedAt": "2026-12-10T03:15:24.224Z"
     },
     {
       "id": "unlock-earth",
@@ -3032,7 +3032,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:36:53.845Z"
+      "checkedAt": "2026-12-10T03:15:23.881Z"
     },
     {
       "id": "pan-science-lab",
@@ -3074,7 +3074,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.261Z"
+      "checkedAt": "2026-12-10T03:15:33.853Z"
     },
     {
       "id": "next-book",
@@ -3116,7 +3116,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.184Z"
+      "checkedAt": "2026-12-10T03:15:34.018Z"
     },
     {
       "id": "baodao-bros",
@@ -3158,7 +3158,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:02.904Z"
+      "checkedAt": "2026-12-10T03:15:33.005Z"
     },
     {
       "id": "treehole-psychology",
@@ -3200,7 +3200,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:02.860Z"
+      "checkedAt": "2026-12-10T03:15:33.079Z"
     },
     {
       "id": "sbs-cantonese",
@@ -3214,35 +3214,35 @@
       "description": "Independent news and stories from SBS Audio, connecting you to life in Australia and Cantonese-speaking Australians. - 獨立的新聞和故事，將你與澳洲生活和廣東話社群連繫一起。",
       "episodes": [
         {
-          "id": "000001a2-5950-dd67-a1fb-db7cc8140000",
-          "title": "SBS 晚間新聞 (2026 年 12 月 9 日)",
-          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-09T07:30:00.000Z",
-          "duration": "00:09:00",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261209183118_485426-cantonese-03222bb0-5fc8-4b45-a1d4-cc6c08ae8250.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5950-dd67-a1fb-db7cc8140000&dur_cat=3",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261209-sbscantonese-nightly-news/uj5cswj6i"
+          "id": "000001a2-5da1-d565-a1be-ffaff4910000",
+          "title": "16歲以下社交媒體禁令實施一年 有青少年指可輕易避規",
+          "description": "澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-10T01:56:00.000Z",
+          "duration": "00:02:52",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210125639_806049-cantonese-09731094-24b7-4678-9343-a2673401ed56.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5da1-d565-a1be-ffaff4910000&dur_cat=2",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-kids-are-still-getting-around-australias-social-media-ban-as-first-penalty-issued/ilah23mb4"
         },
         {
-          "id": "000001a2-57ff-dc9d-abfa-57ff669a0000",
-          "title": "【護照迷思】蓋紀念印章也有風險？拆解護照使用禁忌及須注意事項",
-          "description": "聖誕及新年旅遊旺季即將來臨，市民出外旅遊前，除了檢查護照有效期及辦妥簽證外，還有哪些細節需要留意？ #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-09T04:07:00.000Z",
-          "duration": "00:17:22",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261209150819_375772-cantonese-7f061a19-a0ae-4e87-b4d3-134a6fe3b941.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-57ff-dc9d-abfa-57ff669a0000&dur_cat=3",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/passport-issues-09122026/essdah4yk"
+          "id": "000001a2-5d84-d565-a1be-ffaeb8360000",
+          "title": "澳洲家庭消費縮減 你的生活水平是否正在倒退 ?",
+          "description": "財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-10T01:24:00.000Z",
+          "duration": "00:21:29",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210122458_860273-cantonese-48fe53a0-1ba7-4e39-b7fa-978be4cbb53f.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5d84-d565-a1be-ffaeb8360000&dur_cat=4",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-that-your-standard-of-living-is-declining/gfn8yxk5e"
         },
         {
-          "id": "000001a2-584a-d703-afe6-f97fea010000",
-          "title": "黑斑、雀斑點樣去？拆解美白護膚迷思",
-          "description": "臉上出現黑斑或雀斑，不少人會感到困擾，尤其女士更希望透過護膚產品改善膚色。市面上美白淡斑產品種類繁多，哪些成份真正有效？又是否適合不同膚質使用？ #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-09T01:00:00.000Z",
-          "duration": "00:23:32",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261209120105_439775-cantonese-0f89f4e2-b900-4812-9ade-5214402ad2a1.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-584a-d703-afe6-f97fea010000&dur_cat=4",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-should-we-do-when-dark-spots-appear/g7x5ne1zc"
+          "id": "000001a2-5d29-d7bd-a9e3-fd2dcb530000",
+          "title": "邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》",
+          "description": "2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand",
+          "publishedAt": "2026-12-10T00:12:00.000Z",
+          "duration": "00:05:02",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261210111228_321013-cantonese-2a757e52-93bc-4948-9d51-4516eb49f14d.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-5d29-d7bd-a9e3-fd2dcb530000&dur_cat=2",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/bondi-7-minutes-that-changed-australia-cantonese/jn826ngfq"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:03.376Z"
+      "checkedAt": "2026-12-10T03:15:33.409Z"
     },
     {
       "id": "zaobao-global",
@@ -3284,7 +3284,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:02.982Z"
+      "checkedAt": "2026-12-10T03:15:33.300Z"
     },
     {
       "id": "bfm-current-affairs",
@@ -3326,7 +3326,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.374Z"
+      "checkedAt": "2026-12-10T03:15:34.137Z"
     },
     {
       "id": "bfm-business",
@@ -3368,7 +3368,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.380Z"
+      "checkedAt": "2026-12-10T03:15:34.177Z"
     },
     {
       "id": "wsj-whats-news",
@@ -3381,6 +3381,15 @@
       "artwork": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
       "description": "What's News brings you the biggest news of the day, from business and finance to global and political developments that move markets. Get caught up in minutes twice a day on weekdays, then take a step back with our What’s News in Markets wrap-up on Saturday and our What’s News Sunday deep dive.",
       "episodes": [
+        {
+          "id": "0276591C-94CA-468D-AD6C-F5EA98E001AE",
+          "title": "Fed Raises Interest Rates, Signals More Hikes To Come",
+          "description": "P.M. Edition for Dec. 9. The Federal Reserve raised interest rates by a quarter point today and signaled that at least two more increases were likely next year. WSJ chief economics commentator Greg Ip discusses the changes in the economy that led to that decision and the state of Fed Chairman Kevin Warsh’s relationship with President Trump, who’s been unusually direct in his push for lower rates . Plus, U.S. home sal",
+          "publishedAt": "2026-12-09T22:01:00.000Z",
+          "duration": "00:09:11",
+          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d39a097c-c1fd-469a-ae53-f99b23e1b668/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d39a097c-c1fd-469a-ae53-f99b23e1b668&feed=BA5QWI2p",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
         {
           "id": "05BC4E51-0C22-448E-BDF4-454057406677",
           "title": "It’s Fed Day. Don’t Hold Your Breath",
@@ -3398,19 +3407,10 @@
           "duration": "00:12:41",
           "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/d491e753-ea50-4f95-99b9-6c0084f1f3e7/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=d491e753-ea50-4f95-99b9-6c0084f1f3e7&feed=BA5QWI2p",
           "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "078425BB-D8DF-42CE-B9D8-DDC23DD87DE5",
-          "title": "Another Government Shutdown Looms",
-          "description": "A.M. Edition for Dec. 9. Defense Secretary Pete Hegseth is preparing to halt all support to Ukraine and pull thousands of troops out of Europe if Congress can’t agree to fund the government ahead of a Friday deadline. Plus, carmakers brace for another chip shortage as data centres soak up the supply. And correspondent Sune Rasmussen explains why Europe is taking on the U.S. and China and getting back into the space r",
-          "publishedAt": "2026-12-08T11:02:00.000Z",
-          "duration": "00:12:11",
-          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/f84bd1bc-3ff9-4f90-9f50-4c0ed5ec5b5f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=f84bd1bc-3ff9-4f90-9f50-4c0ed5ec5b5f&feed=BA5QWI2p",
-          "link": "https://www.wsj.com/podcasts/whats-news"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.518Z"
+      "checkedAt": "2026-12-10T03:15:34.408Z"
     },
     {
       "id": "bbc-global-story",
@@ -3452,7 +3452,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.591Z"
+      "checkedAt": "2026-12-10T03:15:34.435Z"
     },
     {
       "id": "bbc-documentary",
@@ -3466,6 +3466,24 @@
       "description": "The best documentaries from the BBC World Service. Hear the voices at the heart of global stories. Where curious minds can uncover hidden truths and make sense of the world. From the Chinese export boom, to Malawi's food security, to the fading influence of Russia's oligarchs, we go beyond the headlines. Each week, all year round, we bring you the stories shaping our world. From the personal voices behind the headlines to perspectives on faith and spirituality and how work and money impact our lives. Discover how people find solutions to global problems and look at the world through the lens of its media. Powered by the BBC World Service's global network, The Documentary Podcast is about the people living the story - helping you see the world with greater clarity.",
       "episodes": [
         {
+          "id": "urn:bbc:podcast:p0ps4npj",
+          "title": "UAE and Saudi Arabia: From partners to rivals - part two",
+          "description": "The rivalry between “brotherly” Saudi Arabia and the UAE seems to be fuelling conflict far beyond their borders. For years, the two countries were seen as close strategic partners - conservative, anti-revolutionary states, aligned against political Islamism and Iran, while championing multipolarity and new technologies. But their competing ambitions for regional leadership have increasingly pitted them against one an",
+          "publishedAt": "2026-12-10T01:31:00.000Z",
+          "duration": "2315",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4n25.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0ps4npj"
+        },
+        {
+          "id": "urn:bbc:podcast:p0ps4lm6",
+          "title": "UAE and Saudi Arabia: From partners to rivals - part one",
+          "description": "The rivalry between “brotherly” Saudi Arabia and the UAE seems to be fuelling conflict far beyond their borders. For years, the two countries were seen as close strategic partners - conservative, anti-revolutionary states, aligned against political Islamism and Iran, while championing multipolarity and new technologies. But their competing ambitions for regional leadership have increasingly pitted them against one an",
+          "publishedAt": "2026-12-10T01:30:00.000Z",
+          "duration": "2357",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4kdq.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0ps4lm6"
+        },
+        {
           "id": "urn:bbc:podcast:p0ps5y4t",
           "title": "The maths makeover",
           "description": "Learning maths is important, with research showing that children’s performance in the subject is linked to developing everyday skills and future employment prospects. But it is now thought that variation in performance is often shaped less by ability and more by anxiety. Myra Anubi meets Brook Tate, a man with a radical solution to maths anxiety: get rid of numbers altogether and replace them with colours. It is a te",
@@ -3473,28 +3491,10 @@
           "duration": "1397",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps5xkh.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0ps5y4t"
-        },
-        {
-          "id": "urn:bbc:podcast:p0ps1v0b",
-          "title": "Gaza birders without borders",
-          "description": "\"We wish we were birds! Bird’s don’t know borders.\" Mandy and Lara Serdah have been watching birds in their native Gaza for the last 15 years. And despite the war and devastation around them, they are still keeping their eyes and ears open for birds and all kinds of wildlife. Gaza might seem a surprising place for naturalists, but the Gaza Valley, running from the Negev desert to the Mediterranean coast, is part of o",
-          "publishedAt": "2026-12-08T07:06:00.000Z",
-          "duration": "1703",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps1t7x.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0ps1v0b"
-        },
-        {
-          "id": "urn:bbc:podcast:p0prkkf3",
-          "title": "The cult of the tech founder",
-          "description": "Jensen Huang is in charge at Nvidia again after intervention from President Trump and a boardroom climbdown. Despite continuing questions about his personal conduct, the company has brought him back. What does that reveal about the cult of the tech founder, the influence of a handful of star executives, and how much the economy is betting on AI?",
-          "publishedAt": "2026-12-07T01:30:00.000Z",
-          "duration": "1065",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prkfpr.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0prkkf3"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.795Z"
+      "checkedAt": "2026-12-10T03:15:34.302Z"
     },
     {
       "id": "today-explained",
@@ -3504,9 +3504,18 @@
       "region": "美國",
       "category": "新聞時事",
       "feed": "https://feeds.megaphone.fm/VMP5705694065",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/23d52a2a-1c5f-11ea-9a0e-b70170f2a827/image/uploads_2F1588357113366-jjsdfzx6x4m-c0339c10f9b113a5fcc93436e66e5ef4_2FTodayExplained+V2_Tile_3000x3000+_281_29.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/23d52a2a-1c5f-11ea-9a0e-b70170f2a827/image/uploads_2F1588357113366-jjsdfzx6x4m-c0339c10f9b113a5fcc93436e66e5ef4_2FTodayExplained+V2_Tile_3000x3000+_281_29.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "Today, Explained&nbsp;is Vox's daily news explainer podcast. Hosts&nbsp;Sean Rameswaram&nbsp;and&nbsp;Noel King&nbsp;will guide you through the most important stories of the day. Part of the Vox Media Podcast Network.",
       "episodes": [
+        {
+          "id": "7eb855d6-d05c-11f0-a63b-f36a091643dc",
+          "title": "AOC chooses the Senate",
+          "description": "Representative Alexandria Ocasio-Cortez isn’t running for president, but her decision will have major implications on how the 2028 race plays out. This episode was produced by Juan Diego Ramirez and Avishay Artsy, edited by Amina Al-Sadi, fact-checked by Gabriel Dunatov, engineered by David Tatasciore and Patrick Boyd, and hosted by Sean Rameswaram. Rep. Alexandria Ocasio-Cortez attends a news conference outside the ",
+          "publishedAt": "2026-12-09T19:25:00.000Z",
+          "duration": "1540",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1889148546.mp3",
+          "link": ""
+        },
         {
           "id": "7ea7f1a0-d05c-11f0-a63b-ab5958b6491d",
           "title": "Netanya-who?",
@@ -3524,19 +3533,10 @@
           "duration": "1539",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7967666680.mp3",
           "link": ""
-        },
-        {
-          "id": "65b0bcb2-d05d-11f0-9f07-1f4ab18a5fdd",
-          "title": "Your guide to canceling plans",
-          "description": "Flaking on plans happens. Here’s how to do it considerately. This episode was produced by Dustin DeSoto, edited by Avishay Artsy, fact-checked by Melissa Hirsch, engineered by David Tatasciore, and hosted by Jonquilyn Hill. A stock photo of a young adult man sleeping on the couch with a TV remote in his hand. Photo courtesy Glasshouse Images via Getty Images. If you have a question, give us a call at 1-800-618-8545 o",
-          "publishedAt": "2026-12-06T13:00:00.000Z",
-          "duration": "1817",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7563595145.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.692Z"
+      "checkedAt": "2026-12-10T03:15:34.494Z"
     },
     {
       "id": "short-wave",
@@ -3578,7 +3578,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.158Z"
+      "checkedAt": "2026-12-10T03:15:34.926Z"
     },
     {
       "id": "nature-podcast",
@@ -3591,6 +3591,15 @@
       "artwork": "https://assets.pippa.io/shows/61b9f3b71a8cbe675f3cedcb/1768403592746-2c5f9e78-ae15-499a-9d0a-ae6ca82bb9ca.jpeg",
       "description": "The Nature Podcast brings you the best stories from the world of science each week. We cover everything from astronomy to zoology, highlighting the most exciting research from each issue of the Nature journal. We meet the scientists behind the results and provide in-depth analysis from Nature 's award-winning journalists. Hosted on Acast. See acast.com/privacy for more information.",
       "episodes": [
+        {
+          "id": "6b197ee65d923ef52bd99fd9",
+          "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+          "description": "In this episode: 00:46 Ancient hominins butchered an elephant 2.6 million years ago Research article: Braun et al. 13:01 Research Highlights Nature: A rare runaway pulsar hurtles away from home Nature: ‘Ghost’ ships revealed by microphone-toting seabirds 15:11 How bubbles in the Milky Way may help matter take shape Nature: The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them Subscribe to Nature",
+          "publishedAt": "2026-12-09T16:16:37.000Z",
+          "duration": "23:52",
+          "audio": "https://sphinx.acast.com/p/acast/s/nature/e/6b197ee65d923ef52bd99fd9/media.mp3",
+          "link": "https://www.nature.com/articles/d41586-026-04029-4"
+        },
         {
           "id": "6b12f50eff179819d7cfdf30",
           "title": "What’s going on with AI and Internet encryption?",
@@ -3608,19 +3617,10 @@
           "duration": "24:01",
           "audio": "https://sphinx.acast.com/p/acast/s/nature/e/6b103929887354fcc36af32b/media.mp3",
           "link": "https://shows.acast.com/nature/episodes/cracked-researchers-solve-the-paradox-of-eggshells-strength"
-        },
-        {
-          "id": "6b09be371318d7444c9bb70c",
-          "title": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
-          "description": "In an effort to better understand how human neurons behave in situ , researchers are increasingly turning to samples of brain cells taken from people undergoing surgery. Neuroscientists around the world are working with surgeons to access the tissue and keep it alive in their labs, allowing them to investigate the intrinsic electrical properties of cells and how they communicate with each other during both health and",
-          "publishedAt": "2026-11-27T17:30:31.000Z",
-          "duration": "16:40",
-          "audio": "https://sphinx.acast.com/p/acast/s/nature/e/6b09be371318d7444c9bb70c/media.mp3",
-          "link": "https://www.nature.com/articles/d41586-026-03900-8"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.969Z"
+      "checkedAt": "2026-12-10T03:15:34.710Z"
     },
     {
       "id": "gastropod",
@@ -3662,7 +3662,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.842Z"
+      "checkedAt": "2026-12-10T03:15:34.626Z"
     },
     {
       "id": "happiness-lab",
@@ -3704,7 +3704,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.908Z"
+      "checkedAt": "2026-12-10T03:15:34.611Z"
     },
     {
       "id": "empire-history",
@@ -3714,9 +3714,18 @@
       "region": "英國",
       "category": "歷史知識",
       "feed": "https://feeds.megaphone.fm/empirepodcast",
-      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fd2a0636-1a33-11ed-ab72-cfc196c4f5e8/image/cd9a7c32c473dc52dedbccd10eed9ca8.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fd2a0636-1a33-11ed-ab72-cfc196c4f5e8/image/cd9a7c32c473dc52dedbccd10eed9ca8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "The rise and fall of empires and the events that shaped world history. William Dalrymple and Anita Anand explore the intricate stories of revolutions, imperial wars, and the people who built and lost empires. From the British Empire to the Ottomans to Ancient India, history is shaped by power struggles and territorial conquests. How does it continue to affect the world today? Empire Club: Become a member of the Empire Club to receive early access to miniseries, ad-free listening, early access to live show tickets, bonus episodes, book discounts, and access to our members’ chatroom on Discord! Head to empirepoduk.com to sign up. For more Goalhanger Podcasts, head to www.goalhanger.com.",
       "episodes": [
+        {
+          "id": "92af9e8c-f3f6-11f1-b758-c3932fe53d68",
+          "title": "421. Arctic Survival: Trapped In The Ice (Part 2)",
+          "description": "A storm has swallowed the Canadian Arctic Exploration’s ship, and their leader has abandoned them, presumed dead.&nbsp; What does it take to survive on the ice with no Arctic experience? Why did a group of scientists incite a mutiny against their captain? And how did rogue explorer Stefansson discover new islands whilst his own expedition fell apart? In Episode 2 of this series, William Dalrymple is joined by bestsel",
+          "publishedAt": "2026-12-10T00:05:00.000Z",
+          "duration": "2155",
+          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT2149184584.mp3",
+          "link": ""
+        },
         {
           "id": "d71d6b4c-efde-11f1-a53f-8b9a7cb3a745",
           "title": "420. Arctic Survival: The British Empire’s Final Frontier (Part 1)",
@@ -3734,19 +3743,10 @@
           "duration": "3203",
           "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT9918477445.mp3",
           "link": ""
-        },
-        {
-          "id": "871f3b96-eb53-11f1-b3cb-23b60619e99b",
-          "title": "418. Boer War: Inventing Concentration Camps (Part 3)",
-          "description": "The official war ends but guerrilla warfare takes its place. Lord Kitchener responds with a scorched earth policy and creates what he calls ‘refugee camps’. Poor sanitation and a lack of food kills many of those inside, and it is kept under wraps until one brave woman makes it her mission to reveal the atrocities… In Episode 3 of this series, Anita Anand and William Dalrymple are joined by South African historian, Bi",
-          "publishedAt": "2026-11-30T00:00:00.000Z",
-          "duration": "3331",
-          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4861398408.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.880Z"
+      "checkedAt": "2026-12-10T03:15:34.662Z"
     },
     {
       "id": "fall-civilizations",
@@ -3788,7 +3788,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:04.804Z"
+      "checkedAt": "2026-12-10T03:15:34.515Z"
     },
     {
       "id": "tides-history",
@@ -3830,7 +3830,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.002Z"
+      "checkedAt": "2026-12-10T03:15:35.632Z"
     },
     {
       "id": "cautionary-tales",
@@ -3872,7 +3872,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.262Z"
+      "checkedAt": "2026-12-10T03:15:35.125Z"
     },
     {
       "id": "ezra-klein",
@@ -3914,7 +3914,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.244Z"
+      "checkedAt": "2026-12-10T03:15:34.966Z"
     },
     {
       "id": "throughline",
@@ -3956,7 +3956,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.211Z"
+      "checkedAt": "2026-12-10T03:15:34.994Z"
     },
     {
       "id": "on-being",
@@ -3998,7 +3998,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.334Z"
+      "checkedAt": "2026-12-10T03:15:35.114Z"
     },
     {
       "id": "no-such-thing-fish",
@@ -4040,7 +4040,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:05.392Z"
+      "checkedAt": "2026-12-10T03:15:35.079Z"
     },
     {
       "id": "pivot",
@@ -4082,7 +4082,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.057Z"
+      "checkedAt": "2026-12-10T03:15:35.700Z"
     },
     {
       "id": "darknet-diaries",
@@ -4124,7 +4124,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.115Z"
+      "checkedAt": "2026-12-10T03:15:35.776Z"
     },
     {
       "id": "snap-judgment",
@@ -4166,7 +4166,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.516Z"
+      "checkedAt": "2026-12-10T03:15:36.160Z"
     },
     {
       "id": "ear-hustle",
@@ -4208,7 +4208,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.160Z"
+      "checkedAt": "2026-12-10T03:15:35.908Z"
     },
     {
       "id": "loveq",
@@ -4250,7 +4250,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.719Z"
+      "checkedAt": "2026-12-10T03:15:36.324Z"
     },
     {
       "id": "tiny-room",
@@ -4292,7 +4292,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:06.361Z"
+      "checkedAt": "2026-12-10T03:15:36.235Z"
     },
     {
       "id": "waterc",
@@ -4334,7 +4334,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:07.343Z"
+      "checkedAt": "2026-12-10T03:15:36.914Z"
     },
     {
       "id": "exitfm",
@@ -4376,7 +4376,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-09T11:37:07.285Z"
+      "checkedAt": "2026-12-10T03:15:37.301Z"
     }
   ]
 }

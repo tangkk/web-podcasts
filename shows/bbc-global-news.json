@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0psbqfn",
+      "title": "An impromptu public holiday takes place in Iran",
+      "description": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities. Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition d",
+      "publishedAt": "2026-12-09T16:08:00.000Z",
+      "duration": "1627",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0psbqfn"
+    },
+    {
       "id": "urn:bbc:podcast:p0ps76x2",
       "title": "Chinese executive accused of smuggling Nvidia chips to China",
       "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scand",
@@ -4331,5 +4340,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-09T11:36:25.621Z"
+  "checkedAt": "2026-12-10T03:14:55.755Z"
 }
