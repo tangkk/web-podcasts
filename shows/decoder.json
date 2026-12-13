@@ -10,6 +10,15 @@
   "description": "Decoder is a show from The Verge about big ideas — and other problems. Verge editor-in-chief Nilay Patel talks to a diverse cast of innovators and policymakers at the frontiers of business and technology to reveal how they’re navigating an ever-changing landscape, what keeps them up at night, and what it all means for our shared future.",
   "episodes": [
     {
+      "id": "d59a5672-b924-11f1-96d6-7b7f93c13859",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "description": "My guest today is Sean O'Kane, a former Verge reporter who just joined The Wall Street Journal to cover Tesla. He'd barely started at the Journal when Tesla and SpaceX called off their merger talks, right as a lot of people thought a deal was about to be announced. We talked about why it fell apart, which mostly comes down to how much Tesla is worth, and then the bigger question of what Tesla does now. We also talked",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "duration": "2605",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4432531841.mp3",
+      "link": ""
+    },
+    {
       "id": "f300b7bc-cfc6-11f0-83c5-03fb92c55a7c",
       "title": "Meet the man who designed Anthropic’s wild corporate structure",
       "description": "My guest today is Noah Feldman, a Harvard constitutional law professor who designed two of the most unusual corporate governance experiments in tech: Facebook's Oversight Board and Anthropic's Long-Term Benefit Trust. Now that Anthropic is public, and in the wake of the Jensen Huang saga, I wanted to stress-test that structure with the person who built it. We got into why OpenAI's board failed, what the founders' spe",
@@ -9029,5 +9038,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-12T09:42:27.311Z"
+  "checkedAt": "2026-12-13T04:36:27.859Z"
 }

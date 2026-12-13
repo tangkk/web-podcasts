@@ -10,12 +10,30 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0psrhnh",
+      "title": "The Happy Pod: Birthday wishes to our baby, from the world",
+      "description": "Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations of his family and the",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "duration": "1590",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrh3n.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0psrhnh"
+    },
+    {
       "id": "urn:bbc:podcast:p0psvfxb",
       "title": "Are planned festive ceasefires in Ukraine just a gesture?",
       "description": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out ",
       "publishedAt": "2026-12-12T04:38:00.000Z",
       "duration": "1653",
       "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psvfq4.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0psvfxb"
+    },
+    {
+      "id": "urn:bbc:podcast:p0psvfxb",
+      "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+      "description": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out ",
+      "publishedAt": "2026-12-12T04:38:00.000Z",
+      "duration": "1640",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psxjkv.mp3",
       "link": "http://www.bbc.co.uk/programmes/p0psvfxb"
     },
     {
@@ -4385,5 +4403,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-12T09:42:26.326Z"
+  "checkedAt": "2026-12-13T04:36:26.822Z"
 }
