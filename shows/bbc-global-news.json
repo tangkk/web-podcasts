@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pt39jq",
+      "title": "World leaders gathering in Florida ahead of G20 summit",
+      "description": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens",
+      "publishedAt": "2026-12-14T05:31:00.000Z",
+      "duration": "1724",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pt39jq"
+    },
+    {
       "id": "urn:bbc:podcast:p0psq520",
       "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
       "description": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK ",
@@ -4421,5 +4430,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-13T21:51:16.667Z"
+  "checkedAt": "2026-12-14T14:23:39.777Z"
 }
