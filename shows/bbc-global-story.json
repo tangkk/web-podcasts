@@ -10,6 +10,15 @@
   "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:w3ct8mjn",
+      "title": "Why can’t the world agree on a UN leader?",
+      "description": "After months of voting, it is still unclear who will be the next leader of the United Nations – and there may not be an answer before the current secretary-general steps down at the end of the year. World leaders will be lobbying for their preferred candidate at the G20 this week. But without agreement from the five permanent members of the Security Council – the United States, the United Kingdom, China, Russia and F",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "duration": "1605",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt9yz2.mp3",
+      "link": "http://www.bbc.co.uk/programmes/w3ct8mjn"
+    },
+    {
       "id": "urn:bbc:podcast:w3ct8md4",
       "title": "AI told the BBC how to build a bomb",
       "description": "Could artificial intelligence help plan a terror attack? As part of a BBC investigation, correspondent Wyre Davies set out to test how easily AI could be manipulated by bad actors to help create an explosive. Using publicly available techniques, the BBC bypassed safety guardrails on versions of two major AI platforms, and were able to obtain bomb-making instructions. The BBC then arranged to visit a controlled site w",
@@ -6428,5 +6437,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-14T14:24:19.184Z"
+  "checkedAt": "2026-12-15T14:04:04.241Z"
 }

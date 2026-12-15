@@ -7,8 +7,17 @@
   "category": "新聞時事",
   "feed": "https://podcasts.files.bbci.co.uk/p02nq0lx.rss",
   "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0p8d4hv.jpg",
-  "description": "The best documentaries from the BBC World Service. Hear the voices at the heart of global stories. Where curious minds can uncover hidden truths and make sense of the world. From the Chinese export boom, to Malawi's food security, to the fading influence of Russia's oligarchs, we go beyond the headlines. Each week, all year round, we bring you the stories shaping our world. From the personal voices behind the headlines to perspectives on faith and spirituality and how work and money impact our lives. Discover how people find solutions to global problems and look at the world through the lens of its media. Powered by the BBC World Service's global network, The Documentary Podcast is about the people living the story - helping you see the world with greater clarity.",
+  "description": "The best documentaries from the BBC World Service. Hear the voices at the heart of global stories. Where curious minds can uncover hidden truths and make sense of the world. From a Ukrainian daughter's grief, to Gaza's bird watchers, to why an imaginary friend is good for you, we go beyond the headlines. Each week, all year round, we bring you the stories shaping our world. From the personal voices behind the headlines to perspectives on faith and spirituality and how work and money impact our lives. Discover how people find solutions to global problems and look at the world through the lens of its media. Powered by the BBC World Service's global network, The Documentary Podcast is about the people living the story - helping you see the world with greater clarity.",
   "episodes": [
+    {
+      "id": "urn:bbc:podcast:p0pst7jm",
+      "title": "Beyond Fentanyl: The new face of America’s drug crisis",
+      "description": "From the alleyways of Columbus, Ohio, to the corridors of Chicago's Cook County Jail, home-made synthetics are rewriting the rules of the drug trade. These synthetic opioids, drugs created from fentanyl and often laced with animal tranquillisers, are producing ever more lethal cocktails. Washington continues its policy of securing the southern border and targeting South American cartels, while those on the front line",
+      "publishedAt": "2026-12-15T01:30:00.000Z",
+      "duration": "1607",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pssrf5.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pst7jm"
+    },
     {
       "id": "urn:bbc:podcast:p0pssqbp",
       "title": "Can China win the AI race without advanced chips?",
@@ -18488,5 +18497,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-14T14:24:19.293Z"
+  "checkedAt": "2026-12-15T14:04:04.665Z"
 }

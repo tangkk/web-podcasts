@@ -10,6 +10,24 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pt9dlf",
+      "title": "G20 summit overshadowed by Putin video call",
+      "description": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invaded Ukraine almost five years ago, drawing sharp pushback and confrontation from European leaders. Also: South Korea launches a free homegrown AI service rivalling those of foreign co",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "duration": "1581",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pt9dlf"
+    },
+    {
+      "id": "urn:bbc:podcast:p0pt6rqt",
+      "title": "Woman drugged and raped by husband speaks to BBC",
+      "description": "The woman at the centre of a landmark rape trial in the UK has told the BBC she believes what happened to her could happen to anyone. Over a 13-year period, Joanne Young’s husband, Philip Young, drugged her, raped her and arranged for strangers to come into their home to sexually abuse her without her knowledge or consent. Also: Israel’s new government unanimously approves the establishment of the highest level of in",
+      "publishedAt": "2026-12-14T16:41:00.000Z",
+      "duration": "1581",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pt6rqt"
+    },
+    {
       "id": "urn:bbc:podcast:p0pt39jq",
       "title": "World leaders gathering in Florida ahead of G20 summit",
       "description": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens",
@@ -4430,5 +4448,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-14T14:23:39.777Z"
+  "checkedAt": "2026-12-15T14:03:39.697Z"
 }
