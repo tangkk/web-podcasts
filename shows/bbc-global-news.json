@@ -10,6 +10,24 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pth197",
+      "title": "G20 wraps but AI and Ukraine divisions remain",
+      "description": "The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation. Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaugh",
+      "publishedAt": "2026-12-16T05:44:00.000Z",
+      "duration": "1779",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pth197"
+    },
+    {
+      "id": "urn:bbc:podcast:p0ptdf2t",
+      "title": "Russia and Ukraine begin largest prisoner exchange",
+      "description": "Russia and Ukraine are conducting the largest prisoner-of-war exchange so far, involving more than 3,000 people over two days. The deal was agreed as part of negotiations overseen by the United States. Also: EU foreign policy chief, Kaja Kallas, visits Israel as the country's new government seeks to reset relations with the West; Australian retail giant Woolworths reels from a major cyber-attack; an Oklahoma town’s e",
+      "publishedAt": "2026-12-15T15:58:00.000Z",
+      "duration": "1866",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ptdf2t"
+    },
+    {
       "id": "urn:bbc:podcast:p0pt9dlf",
       "title": "G20 summit overshadowed by Putin video call",
       "description": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invaded Ukraine almost five years ago, drawing sharp pushback and confrontation from European leaders. Also: South Korea launches a free homegrown AI service rivalling those of foreign co",
@@ -4448,5 +4466,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-15T14:03:39.697Z"
+  "checkedAt": "2026-12-16T08:40:09.232Z"
 }
