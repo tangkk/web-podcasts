@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0ptlgym",
+      "title": "Hopes fade for Indian miners missing after blast",
+      "description": "Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multiple bodies are recovered. Also: more Ukrainian and Russian prisoners-of-war are swapped by the warring sides on day two of an exchange on the Ukraine-Belarus border, witnessed by the",
+      "publishedAt": "2026-12-16T16:11:00.000Z",
+      "duration": "1749",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ptlgym"
+    },
+    {
       "id": "urn:bbc:podcast:p0pth197",
       "title": "G20 wraps but AI and Ukraine divisions remain",
       "description": "The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation. Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaugh",
@@ -4466,5 +4475,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-16T08:40:09.232Z"
+  "checkedAt": "2026-12-16T21:10:38.258Z"
 }
