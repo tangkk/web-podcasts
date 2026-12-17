@@ -10,6 +10,15 @@
   "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:w3ct8mgd",
+      "title": "Why the US is betting on a controversial cancer test",
+      "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "duration": "1607",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptq4v4.mp3",
+      "link": "http://www.bbc.co.uk/programmes/w3ct8mgd"
+    },
+    {
       "id": "urn:bbc:podcast:w3ct8mlx",
       "title": "Canada’s new spy network: Is the US a target?",
       "description": "For decades, Canada has been the only G7 country without a dedicated foreign human-intelligence agency. Instead it has relied on its 'Five Eyes' allies – particularly the American CIA and British MI6 – for its foreign spying needs. Now, Prime Minister Mark Carney has announced that the country has been quietly building and operating a foreign intelligence network dedicated to human intelligence abroad. He says it’s a",
@@ -6446,5 +6455,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-17T06:01:58.105Z"
+  "checkedAt": "2026-12-17T13:20:55.558Z"
 }
