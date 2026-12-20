@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pv76lx",
+      "title": "Violent anti-government protests in Israel",
+      "description": "Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six people died in Banglade",
+      "publishedAt": "2026-12-20T04:30:00.000Z",
+      "duration": "1715",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pv76lx"
+    },
+    {
       "id": "urn:bbc:podcast:p0pv1dyr",
       "title": "The Happy Pod: The gingerbread man that ran away",
       "description": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are taking part in a co",
@@ -4529,5 +4538,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-19T21:26:33.414Z"
+  "checkedAt": "2026-12-20T05:13:38.275Z"
 }
