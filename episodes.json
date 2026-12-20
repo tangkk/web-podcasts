@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:31:59.165Z",
+  "generatedAt": "2026-12-20T21:43:38.498Z",
   "showCount": 104,
-  "episodeCount": 76387,
+  "episodeCount": 76398,
   "shows": [
     {
       "id": "left-right",
@@ -43,7 +43,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:24.699Z",
+      "checkedAt": "2026-12-20T21:42:56.085Z",
       "error": "No playable episodes"
     },
     {
@@ -86,7 +86,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:23.742Z"
+      "checkedAt": "2026-12-20T21:42:55.387Z"
     },
     {
       "id": "story-fm",
@@ -128,7 +128,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:25.993Z"
+      "checkedAt": "2026-12-20T21:42:57.590Z"
     },
     {
       "id": "stovol",
@@ -170,7 +170,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:24.010Z"
+      "checkedAt": "2026-12-20T21:42:55.554Z"
     },
     {
       "id": "the-weirdo",
@@ -212,7 +212,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:24.700Z",
+      "checkedAt": "2026-12-20T21:42:56.085Z",
       "error": "No playable episodes"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:24.320Z"
+      "checkedAt": "2026-12-20T21:42:55.789Z"
     },
     {
       "id": "sv101",
@@ -297,7 +297,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:26.098Z"
+      "checkedAt": "2026-12-20T21:42:57.681Z"
     },
     {
       "id": "business-as-usual",
@@ -339,7 +339,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:28.064Z"
+      "checkedAt": "2026-12-20T21:43:09.070Z"
     },
     {
       "id": "invest-talk",
@@ -381,7 +381,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:26.052Z",
+      "checkedAt": "2026-12-20T21:42:57.646Z",
       "error": "No playable episodes"
     },
     {
@@ -424,7 +424,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:29.256Z"
+      "checkedAt": "2026-12-20T21:42:59.794Z"
     },
     {
       "id": "ritan-park",
@@ -437,6 +437,15 @@
       "artwork": "https://fdfs.xmcdn.com/group53/M08/04/7F/wKgLfFxFi1DyK_sOAAIVVH_yP2g776.jpg",
       "description": "我们的所思所想所好奇，我们眼中的世界。",
       "episodes": [
+        {
+          "id": "xmly_track_1042681493",
+          "title": "在战争夹缝中游走伊朗，在南太平洋遇见“裸族”",
+          "description": "嘉宾｜张湛 主播｜李大钢、冯大门 一个人走过世界，究竟会带回多少答案？哈佛大博士张湛带回来的，似乎是一堆更奇怪的问题。 为了几粒肉豆蔻，值得包下一架十人小飞机吗？为什么张湛说，印度菜里并没有一种统一的 “咖喱”，他却一路吃成了 “印吹”？伊拉克那些不起眼的 “土堆”，怎么会叠着几千年的城市？传说中的巴比伦空中花园，为什么连位置和真实面貌都仍存争议？在壹岐岛和男根石像合影，怎么反被它压得动弹不得？ 当然，旅程并不会按照一张 “世界史课程表” 循序渐进，宏大历史与狼狈日常总是同时出现。土耳其东南部一万多年前的哥贝克力石阵，为什么动摇了 “先有农业、后有宗教” 的线性想象？在雅兹迪教圣地拉利什，为什么进门前先要脱鞋，厚袜子反而成了实用装备？巴布亚新几内亚的航班，为什么打出了行李票，却不给登机牌？科科达小径只走了 1.5 公里，陆大鹏怎么就被当地人架上了山坡？在维卢战争博物馆里，亲手折叠野猫战斗机的机翼，又会是怎样的体验？ 而当笑声渐渐",
+          "publishedAt": "2026-12-20T20:00:00.000Z",
+          "duration": "1:50:29",
+          "audio": "https://jt.ximalaya.com//GKwRIaIO_YaQAzLcGgUQpk5R.m4a?channel=rss&album_id=5574153&track_id=1042681493&uid=59126029&jt=https://podcast.xmcdn.com/storages/e7e7-audiofreehighqps/51/B3/GKwRIaIO_YaQAzLcGgUQpk5R.m4a",
+          "link": "https://www.ximalaya.com/sound/1042681493"
+        },
         {
           "id": "xmly_track_1041699291",
           "title": "民谣的野草已经长高，我们在大理小隐于野",
@@ -454,19 +463,10 @@
           "duration": "1:16:37",
           "audio": "https://jt.ximalaya.com//GKwRIDoO8yb0AjfdzQUMQ3rf.m4a?channel=rss&album_id=5574153&track_id=1040621682&uid=59126029&jt=https://podcast.xmcdn.com/storages/3338-audiofreehighqps/AF/A4/GKwRIDoO8yb0AjfdzQUMQ3rf.m4a",
           "link": "https://www.ximalaya.com/sound/1040621682"
-        },
-        {
-          "id": "xmly_track_1039952029",
-          "title": "日日好物｜冬日限定好吃好喝好用推荐",
-          "description": "主播｜乐乐 嘉宾｜刘所 &nbsp;阔别几年， 「日日好物」 https://xima.tv/1_FppTiQ?_sonic=0温暖重启！回归首期，乐乐请来重磅嘉宾刘所，揭秘他从早到晚、从穿到吃的冬日好物清单。 &nbsp;带着“魔法”的牙膏，早上挤出来就先消了起床气。出门套上一件双面冲锋衣，暖和不臃肿。毛茸茸的包包不仅能背，还能靠。晚上睡不踏实，在鹅梨香的温热中放松入眠。餐桌上是松松软软的意大利圣诞传统面包，混合着果香、麦香与酒香，一口就幸福。北方冬天的限定美味是冻梨和冻柿子，刘所教你怎么吃才最过瘾！还有能随身泡的老白茶，暖暖地过完这个冬天。 &nbsp;窗外雪花漫天飘，屋内围炉煮热茶。祝大家这个冬天不冷、快乐，也欢迎在留言区与我们分享你的冬日好物。 / Timeline / 00:30 日日好物重启，刘所先来做客 01:25 魔法牙膏：冬季早晨的小确幸 05:17 双面冲锋衣：没模特身材，但有模特的胆量 09:31 毛绒包包",
-          "publishedAt": "2026-12-10T20:00:00.000Z",
-          "duration": "43:29",
-          "audio": "https://jt.ximalaya.com//GKwRIMAO8BBVAUJYZgUKsalA.m4a?channel=rss&album_id=5574153&track_id=1039952029&uid=59126029&jt=https://podcast.xmcdn.com/storages/2234-audiofreehighqps/92/51/GKwRIMAO8BBVAUJYZgUKsalA.m4a",
-          "link": "https://www.ximalaya.com/sound/1039952029"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:27.085Z"
+      "checkedAt": "2026-12-20T21:42:59.621Z"
     },
     {
       "id": "tiaodao",
@@ -508,7 +508,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:26.328Z",
+      "checkedAt": "2026-12-20T21:42:57.944Z",
       "error": "HTTP 402"
     },
     {
@@ -551,7 +551,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:30.911Z"
+      "checkedAt": "2026-12-20T21:43:10.675Z"
     },
     {
       "id": "cw-podcast",
@@ -564,6 +564,15 @@
       "artwork": "https://files.soundon.fm/1587543129627-b3088460-1b46-43f5-af62-384872149b63.jpg",
       "description": "【聽天下】天下雜誌精闢觀點、深度解析，不只用看的也可以用聽的！ 提供聚焦財經、國際、趨勢的優質新聞、訪談與評論，天天更新。最新節目表看這邊：https://bit.ly/3Esp2Fl 【天下零時差】早上8點聽天下，掌握國際、財經趨勢零時差。 【決策者・聽天下】天下總編輯對話產官學界關鍵領袖人物，導讀天下封面故事。 【經濟學人＠天下】每週導讀最新一期《經濟學人》，掌握世界政經趨勢。 【阿榕伯胡說科技】科技輕鬆聊，天下總主筆陳良榕暢談半導體產業趨勢與科技時事。 【永續會】投資新準則，企業好公民，永續會不會，收聽掌握ESG大機會。 【未來城市】科技、經濟和永續的總和，城市的未來，充滿無限想像。 【管理同學會】天下雜誌出版總編輯為你解析管理實務與應用。 【Off學】星期天用聽的美好時尚生活提案。 【微笑台灣】以深度旅遊和人情故事，體驗台灣鄉鎮魅力。（完整節目表：https://bit.ly/3HSN7T2 ） 【聰明慢老】陪你從日常養成保持活力不顯老的習慣。 【獨立評論】擁抱多元觀點，獨立評論帶你聽見看不見的台灣 【服務一點訣】掌握一點訣，與廣大服務業好朋友一起打拚！ 【換日線關鍵字】從台灣出發，串連全球新世代作者分享觀點與故事。（完整節目表：https://bit.ly/3RUaots ） 【天下經濟論壇】CWEF天下經濟論壇，搭建產官學菁英對話平台。 ＊姊妹頻道「天下學習」，歡迎搜尋收聽：https://pse.is/7c7lp8 ＊訂閱天下全閱讀：https://reurl.cc/g7g0EN ＊意見信箱：bill@cw.com.tw ＊「聽天下」清楚分類更好聽，下載天下雜誌App：https://topic.cw.com.tw/cwapp/applink/cwapp.html -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "a433a92a-ffd3-4b16-9563-f4528701f1d2",
+          "title": "【天下零時差12.21.26】美國收緊AI晶片出口與算力管制，對台廠影響多大？何時開始？",
+          "description": "週一天下零時差關注以下財經大事： 一、AI助攻台灣今年外銷訂單破兆美元，明年AI需求還在嗎？ 二、美國11月通膨數據本週出爐，2027年1月聯準會會再升息嗎？ 三、美國AI晶片出口與算力管制12月底陸續到位，對台廠影響有多大？ 文：蔡娪嫣 製作團隊：錢玉紘、鄭子鴻 ＊2027天下經濟論壇，高成本時代下，台灣的下一步： https://bit.ly/4jC9vob ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-20T21:00:00.000Z",
+          "duration": "477",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/a433a92a-ffd3-4b16-9563-f4528701f1d2/rssFileVip.mp3?timestamp=1797800960407",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/a433a92a-ffd3-4b16-9563-f4528701f1d2"
+        },
         {
           "id": "cb293d47-2a91-40bb-a273-c1a9c3460867",
           "title": "【Off學Ep.163】世界第一到害怕看高爾夫球，曾雅妮如何走過11年低潮？ft.高爾夫運動員曾雅妮、紀錄片導演陳惟揚",
@@ -581,19 +590,10 @@
           "duration": "1952",
           "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/cb293d47-2a91-40bb-a273-c1a9c3460867/rssFileVip.mp3?timestamp=1797759180860",
           "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/cb293d47-2a91-40bb-a273-c1a9c3460867"
-        },
-        {
-          "id": "1b39a9e0-5fca-4657-abef-53a41df817e4",
-          "title": "【AI天下 Ep.1】AI讓員工每天省下2小時，主管該怎麼管？從組織設計到績效考核",
-          "description": "當AI讓員工每天省下2小時，企業該如何運用這些時間？如果員工有餘力參與其他部門的專案，原有的績效制度還適用嗎？當初階員工靠AI拉近與資深員工的能力差距，中階主管又該如何發揮價值？ 本集AI天下Podcast邀請勤業眾信資深執行副總經理溫紹群，從雙模組織、內部人力銀行到Token資本，解析人機協作時代的組織變革，分享企業如何重新配置人才、調整KPI，將AI帶來的效率紅利轉化為商業價值。 【聽完這集你會知道】 01:40｜AI如何讓企業的工作結構從金字塔變成鑽石？ 04:57｜企業如何透過雙模組織與內部人力銀行，重新配置人才？ 12:41｜為什麼AI時代最辛苦的可能是中階主管？ 16:32｜當員工跨部門工作、產出大幅增加，績效該怎麼算？ 21:45｜從人力資本到Token資本，企業如何重新衡量人機協作的價值？ 【本集金句】 「人才是公司的資產，而不是帶人主管的資產。」 主持人：AI天下頻道總監 陳芳毓 來賓：勤業眾信資深執行副總經理",
-          "publishedAt": "2026-12-19T07:00:00.000Z",
-          "duration": "1998",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/1b39a9e0-5fca-4657-abef-53a41df817e4/rssFileVip.mp3?timestamp=1797673074399",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/1b39a9e0-5fca-4657-abef-53a41df817e4"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:29.796Z"
+      "checkedAt": "2026-12-20T21:43:09.609Z"
     },
     {
       "id": "mindi",
@@ -635,7 +635,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:29.350Z"
+      "checkedAt": "2026-12-20T21:43:09.171Z"
     },
     {
       "id": "udn-global",
@@ -677,7 +677,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:29.509Z"
+      "checkedAt": "2026-12-20T21:43:09.314Z"
     },
     {
       "id": "reporter-real-story",
@@ -719,7 +719,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:29.408Z"
+      "checkedAt": "2026-12-20T21:43:09.221Z"
     },
     {
       "id": "bailingguo",
@@ -732,6 +732,15 @@
       "artwork": "https://storage.buzzsprout.com/jc0r975c0bg1lcvo88hwm7hg5bxp?.jpg",
       "description": "Kylie跟Ken 用雙語的對話包裝知識，用輕鬆的口吻胡說八道。我們閒聊也談正經事，讓生硬的國際大事變得鬆軟好入口；歡迎你加入這外表看似嘴砲，內容卻異於常人的有料聊天 Bailingguo News。 Powered by Firstory Hosting",
       "episodes": [
+        {
+          "id": "cmxvp4ntb06ft01rw0v7wdxbn",
+          "title": "百靈果NEWS｜中國畢業生超難找工作，走投無路掉入詐騙陷阱！紐約廚師遇害後募款破四億",
+          "description": "VANA北歐香氛 聖誕香氛禮物 $590起 結帳輸入專屬折扣碼 【ibelieve】整筆再享88折 新&舊會員加碼$100折價券可以使用! 專屬購買連結: https://lihi1.me/q7UpB 使用時間: 即日起~12/31 12:00 AM *加購商品不適用 加入會員，支持節目： https://cmjaz594i0000hdvpdpnd4fw8.firstory.cc/join 留言告訴我你對這一集的想法： https://open.firstory.fm/user/cmjaz594i0000hdvpdpnd4fw8/comments 《正常新聞 Square News》 - 讓新聞更好懂，讓觀點更多元，讓每個人都能自由思考 ➤ https://square.news ➤現場活動百靈果News Live 購票連結： https://comedyclub.kktix.cc/events/bailingguo ➤ 歡迎來",
+          "publishedAt": "2026-12-20T13:02:14.000Z",
+          "duration": "2818",
+          "audio": "https://m.cdn.firstory.me/track/cmjaz594i0000hdvpdpnd4fw8/cmxvp4ntb06ft01rw0v7wdxbn/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmjaz594i0000hdvpdpnd4fw8%2Fcmxvp4ntb06fu01rwb83n3nao.mp3?v=1797762158577",
+          "link": "https://open.firstory.fm/story/cmxvp4ntb06ft01rw0v7wdxbn"
+        },
         {
           "id": "cmxivl2w103re01w15vwy3k7g",
           "title": "The KK Show 391 - 王妃天崩開局穿越整頓霸凌者佀廣洋",
@@ -749,19 +758,10 @@
           "duration": "2685",
           "audio": "https://m.cdn.firstory.me/track/cmjaz594i0000hdvpdpnd4fw8/cmxlov01o010b01x7gbda7yqb/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmjaz594i0000hdvpdpnd4fw8%2Fcmxlov01o010c01x762p23cy5.mp3?v=1797157047344",
           "link": "https://open.firstory.fm/story/cmxlov01o010b01x7gbda7yqb"
-        },
-        {
-          "id": "cmxdinm7u00x701wm26qd46cp",
-          "title": "The KK Show 390 -「我有邊緣性人格，所以我都在家玩貓」KIRE",
-          "description": "KIRE把他的生命活得像遊戲裡面的主角一樣，整個人散發著自由的味道。從小到美國跟妹妹一起相依為命，從在學校被霸凌到現在滿滿自信的舞臺上表演，他是怎麼走過來的。 ➤是不是忘了臉部肌肉 其實更需要重訓？ EMFACE 菲斯波 強化臉部的肌肉結構和筋膜 一邊練肌肉、一邊讓皮膚變光滑 連最難搞的雙下巴都能精準收緊 教徒幽會⬇️⬇️ 美肌顧問： https://lin.ee/TVvlaah 美學專線： 0800-000-593 ➤VANA 北歐香氛 聖誕香氛禮物 $590起 結帳輸入專屬折扣碼 【ibelieve】整筆再享88折 新&舊會員加碼$100折價券可以使用! 專屬購買連結: https://lihi1.me/q7UpB 使用時間: 即日起~12/31 12:00 AM *加購商品不適用 《正常新聞 Square News》 - 讓新聞更好懂，讓觀點更多元，讓每個人都能自由思考 ➤ https://square.news ➤現場活",
-          "publishedAt": "2026-12-08T13:01:19.000Z",
-          "duration": "4212",
-          "audio": "https://m.cdn.firstory.me/track/cmjaz594i0000hdvpdpnd4fw8/cmxdinm7u00x701wm26qd46cp/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmjaz594i0000hdvpdpnd4fw8%2Fcmxdinm7u00x801wm21az188e.mp3?v=1796663153174",
-          "link": "https://open.firstory.fm/story/cmxdinm7u00x701wm26qd46cp"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:31.747Z"
+      "checkedAt": "2026-12-20T21:43:11.488Z"
     },
     {
       "id": "gooaye",
@@ -803,7 +803,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:31.813Z"
+      "checkedAt": "2026-12-20T21:43:11.629Z"
     },
     {
       "id": "commute-brand",
@@ -845,7 +845,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:31.839Z"
+      "checkedAt": "2026-12-20T21:43:11.545Z"
     },
     {
       "id": "plain-law",
@@ -887,7 +887,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.864Z"
+      "checkedAt": "2026-12-20T21:43:13.590Z"
     },
     {
       "id": "daodu-tech",
@@ -929,7 +929,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:32.300Z"
+      "checkedAt": "2026-12-20T21:43:12.004Z"
     },
     {
       "id": "adult-small-talk",
@@ -942,6 +942,15 @@
       "artwork": "https://files.soundon.fm/1604463249059-a5bd228d-f64c-469c-8923-ed014e7bb20d.jpeg",
       "description": "職涯發展｜人際溝通｜個人成長｜商業管理｜兩性關係 姚詩豪(Bryan)與張國洋(Joe)兩位管理顧問，和你分享「成為成熟大人」的必備學問。 － 有什麼問題想問Joe跟Bryan嗎？ 提問&合作信箱：podcast@ftpm.com.tw **若需匿名，請自行提供暱稱** － ➡ 大人學網站 https://www.darencademy.com/ ➡大人學Facebook https://www.facebook.com/darencademy/ ➡大人學Instagram https://www.instagram.com/da.ren.cademy/ -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "38c4a59b-192b-4485-a655-eea502ae65d3",
+          "title": "EP734 老闆又在畫大餅，該潑冷水還是默默迎合？把「障礙清單」換成「條件清單」，從擋路的人變成帶路的人",
+          "description": "老闆提出一個聽起來天馬行空的點子，你認真研究完，把技術障礙、人力缺口和風險一條條列出來，心想這才是專業負責，結果老闆卻越聽越火大，甚至覺得你在唱反調。 很多職場溝通卡關，其實兩邊都沒有錯，只是站在不同的頻道上。員工在回答的是「這件事做不做得到」，老闆在問的卻是「你要不要跟我一起做」。當老闆還在做夢階段，你卻直接跳進施工階段交出一份風險報告，再正確的專業分析，聽在對方耳裡都像是在澆冷水。 這集節目，Bryan 想從這個常見的職場難題切入，聊聊面對老闆畫大餅時，如何在不委屈迎合、也不硬碰硬的前提下，換一個溝通介面。當員工把角色從「否決者」轉成「報價者」，同樣的專業判斷，反而有機會替自己爭取到資源，也把決策的責任留回給真正該做決定的人。 相關集數 【EP217 不卑不亢向老闆表達意見，是你職涯最重要的修練！】 https://youtu.be/DfTa2VkqJco 大人學課程 【307工程師的職場溝通力】 https://reurl",
+          "publishedAt": "2026-12-20T20:30:00.000Z",
+          "duration": "1992",
+          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/38c4a59b-192b-4485-a655-eea502ae65d3/rssFileVip.mp3?timestamp=1797801113950",
+          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/38c4a59b-192b-4485-a655-eea502ae65d3"
+        },
         {
           "id": "23371da7-6a27-407c-847b-81b9a4cf4248",
           "title": "EP733 「完美主義」根本不是高標準？你以為的高標準，很多時候只是怕丟臉",
@@ -959,19 +968,10 @@
           "duration": "1509",
           "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/23371da7-6a27-407c-847b-81b9a4cf4248/rssFileVip.mp3?timestamp=1797484324330",
           "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/23371da7-6a27-407c-847b-81b9a4cf4248"
-        },
-        {
-          "id": "528c98e4-73b1-48bc-b32a-723a20912913",
-          "title": "EP732 當人人都能用 AI 做出漂亮簡報，「會說」的人將加倍值錢｜台大教授/ PaGamO 創辦人 葉丙成 專訪",
-          "description": "本集節目 Bryan 邀請到台大電機系教授、PaGamO 創辦人葉丙成，從教育第一線聊 AI 如何改變新一代學生與職場新人。 當過去要靠經驗累積的技能逐漸被 AI 取代，新人最該具備的能力是什麼？ 葉丙成也分享他在台大開設十多年、堂堂爆滿的簡報課。他認為 AI 越強，真實的聲音與表達越無可取代。 不論你是職場新人、上班族或主管，都能從這集找到讓自己被看見的方法。 【本集節目由 SAT. Knowledge 知識衛星贊助播出】 ⧫ 葉丙成的簡報策略思維必修課｜AI 時代的頂尖說服力 ⧫ 表達力，是 AI 時代最不可取代的競爭力。 ✨ 全台最多學員的簡報線上課，17,000+ 學員、4.96 顆星好評！ 🎁 2027 年全新獨家加碼 2 場線上直播，與老師 0 距離學習 AI 時代的思辨與表達 🎤 台大開設 15+ 年、場場爆滿的簡報課，完整搬上線 🎤 SDD 簡報框架：策略 × 設計 × 傳遞，系統化練出表達力 🎤 AI ",
-          "publishedAt": "2026-12-13T20:30:00.000Z",
-          "duration": "3130",
-          "audio": "https://track.fstry.me/p/d85b4grj/rss.soundon.fm/rssf/6731d283-54f0-49ec-a040-e5a641c3125f/feedurl/528c98e4-73b1-48bc-b32a-723a20912913/rssFileVip.mp3?timestamp=1797194424798",
-          "link": "https://player.soundon.fm/p/6731d283-54f0-49ec-a040-e5a641c3125f/episodes/528c98e4-73b1-48bc-b32a-723a20912913"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:31.892Z"
+      "checkedAt": "2026-12-20T21:43:11.590Z"
     },
     {
       "id": "onyourpsy",
@@ -1013,7 +1013,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:32.897Z"
+      "checkedAt": "2026-12-20T21:43:12.724Z"
     },
     {
       "id": "initium-audio",
@@ -1055,7 +1055,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.985Z"
+      "checkedAt": "2026-12-20T21:43:13.675Z"
     },
     {
       "id": "corrupt-youth",
@@ -1097,7 +1097,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.887Z"
+      "checkedAt": "2026-12-20T21:43:13.605Z"
     },
     {
       "id": "hoi-show-la",
@@ -1139,7 +1139,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.890Z"
+      "checkedAt": "2026-12-20T21:43:13.623Z"
     },
     {
       "id": "mak-mak-radio",
@@ -1181,7 +1181,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.939Z"
+      "checkedAt": "2026-12-20T21:43:13.648Z"
     },
     {
       "id": "just-talk",
@@ -1223,7 +1223,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.014Z"
+      "checkedAt": "2026-12-20T21:43:13.777Z"
     },
     {
       "id": "mystery-talk",
@@ -1265,7 +1265,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:33.966Z"
+      "checkedAt": "2026-12-20T21:43:13.714Z"
     },
     {
       "id": "the-daily",
@@ -1307,7 +1307,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.095Z"
+      "checkedAt": "2026-12-20T21:43:13.849Z"
     },
     {
       "id": "up-first",
@@ -1349,7 +1349,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.154Z"
+      "checkedAt": "2026-12-20T21:43:14.231Z"
     },
     {
       "id": "bbc-global-news",
@@ -1362,6 +1362,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0pc2j9y.jpg",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:p0ptys9j",
+          "title": "The Global Story: Why the US is betting on a controversial cancer test",
+          "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people",
+          "publishedAt": "2026-12-20T20:00:00.000Z",
+          "duration": "1676",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0ptys9j"
+        },
         {
           "id": "urn:bbc:podcast:p0pv76lx",
           "title": "Violent anti-government protests in Israel",
@@ -1379,19 +1388,10 @@
           "duration": "1589",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0pv1dyr"
-        },
-        {
-          "id": "urn:bbc:podcast:p0pv3k5v",
-          "title": "Luigi Mangione sentenced to 35 years",
-          "description": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our correspondent at court in New York. Also: Germany's parliament considers banning the right wing AfD party. We find out why seven Chilean firefighters became arsonists. Venice offer",
-          "publishedAt": "2026-12-19T03:52:00.000Z",
-          "duration": "1632",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0pv3k5v"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.247Z"
+      "checkedAt": "2026-12-20T21:43:14.003Z"
     },
     {
       "id": "today-in-focus",
@@ -1433,7 +1433,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.221Z"
+      "checkedAt": "2026-12-20T21:43:13.937Z"
     },
     {
       "id": "economist-intelligence",
@@ -1475,7 +1475,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.427Z"
+      "checkedAt": "2026-12-20T21:43:14.198Z"
     },
     {
       "id": "planet-money",
@@ -1517,7 +1517,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.461Z"
+      "checkedAt": "2026-12-20T21:43:14.263Z"
     },
     {
       "id": "indicator",
@@ -1559,7 +1559,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.562Z"
+      "checkedAt": "2026-12-20T21:43:14.385Z"
     },
     {
       "id": "freakonomics",
@@ -1601,7 +1601,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.536Z"
+      "checkedAt": "2026-12-20T21:43:14.329Z"
     },
     {
       "id": "acquired",
@@ -1643,7 +1643,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.597Z"
+      "checkedAt": "2026-12-20T21:43:14.417Z"
     },
     {
       "id": "hard-fork",
@@ -1685,7 +1685,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.482Z"
+      "checkedAt": "2026-12-20T21:43:14.284Z"
     },
     {
       "id": "this-american-life",
@@ -1727,7 +1727,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.057Z"
+      "checkedAt": "2026-12-20T21:43:14.812Z"
     },
     {
       "id": "99pi",
@@ -1769,7 +1769,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:34.644Z"
+      "checkedAt": "2026-12-20T21:43:14.459Z"
     },
     {
       "id": "decoder",
@@ -1811,7 +1811,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.347Z"
+      "checkedAt": "2026-12-20T21:43:15.114Z"
     },
     {
       "id": "search-engine",
@@ -1853,7 +1853,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.269Z"
+      "checkedAt": "2026-12-20T21:43:15.123Z"
     },
     {
       "id": "the-moth",
@@ -1895,7 +1895,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.571Z"
+      "checkedAt": "2026-12-20T21:43:15.243Z"
     },
     {
       "id": "radiolab",
@@ -1937,7 +1937,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.209Z"
+      "checkedAt": "2026-12-20T21:43:14.946Z"
     },
     {
       "id": "science-vs",
@@ -1979,7 +1979,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.259Z"
+      "checkedAt": "2026-12-20T21:43:15.036Z"
     },
     {
       "id": "ologies",
@@ -2021,7 +2021,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.138Z"
+      "checkedAt": "2026-12-20T21:43:14.886Z"
     },
     {
       "id": "startalk",
@@ -2063,7 +2063,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.728Z"
+      "checkedAt": "2026-12-20T21:43:15.327Z"
     },
     {
       "id": "huberman",
@@ -2105,7 +2105,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.800Z"
+      "checkedAt": "2026-12-20T21:43:15.453Z"
     },
     {
       "id": "rest-is-history",
@@ -2147,7 +2147,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.655Z"
+      "checkedAt": "2026-12-20T21:43:15.383Z"
     },
     {
       "id": "in-our-time",
@@ -2189,7 +2189,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.872Z"
+      "checkedAt": "2026-12-20T21:43:15.545Z"
     },
     {
       "id": "youre-dead-to-me",
@@ -2231,7 +2231,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:35.751Z"
+      "checkedAt": "2026-12-20T21:43:15.562Z"
     },
     {
       "id": "sysk",
@@ -2273,7 +2273,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.039Z"
+      "checkedAt": "2026-12-20T21:43:15.799Z"
     },
     {
       "id": "revisionist-history",
@@ -2315,7 +2315,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.153Z"
+      "checkedAt": "2026-12-20T21:43:15.905Z"
     },
     {
       "id": "conan-friend",
@@ -2357,7 +2357,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.096Z"
+      "checkedAt": "2026-12-20T21:43:15.848Z"
     },
     {
       "id": "fresh-air",
@@ -2399,7 +2399,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.140Z"
+      "checkedAt": "2026-12-20T21:43:16.037Z"
     },
     {
       "id": "criminal",
@@ -2441,7 +2441,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.123Z"
+      "checkedAt": "2026-12-20T21:43:15.877Z"
     },
     {
       "id": "heavyweight",
@@ -2483,7 +2483,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.164Z"
+      "checkedAt": "2026-12-20T21:43:15.915Z"
     },
     {
       "id": "song-exploder",
@@ -2525,7 +2525,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:36.334Z"
+      "checkedAt": "2026-12-20T21:43:15.935Z"
     },
     {
       "id": "culture-limited",
@@ -2567,7 +2567,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:38.027Z"
+      "checkedAt": "2026-12-20T21:43:17.655Z"
     },
     {
       "id": "blackwater-park",
@@ -2609,7 +2609,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:37.174Z"
+      "checkedAt": "2026-12-20T21:43:16.889Z"
     },
     {
       "id": "story-hunting",
@@ -2651,7 +2651,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:38.147Z"
+      "checkedAt": "2026-12-20T21:43:17.755Z"
     },
     {
       "id": "dao-pub",
@@ -2693,7 +2693,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:39.304Z"
+      "checkedAt": "2026-12-20T21:43:18.423Z"
     },
     {
       "id": "dscience",
@@ -2735,7 +2735,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:43.670Z"
+      "checkedAt": "2026-12-20T21:43:23.234Z"
     },
     {
       "id": "expand-talk",
@@ -2777,7 +2777,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:38.171Z"
+      "checkedAt": "2026-12-20T21:43:17.584Z"
     },
     {
       "id": "vistopia-roundtable",
@@ -2819,7 +2819,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:45.740Z"
+      "checkedAt": "2026-12-20T21:43:25.523Z"
     },
     {
       "id": "mostly-harmless",
@@ -2861,7 +2861,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:43.937Z",
+      "checkedAt": "2026-12-20T21:43:23.765Z",
       "error": "No playable episodes"
     },
     {
@@ -2904,7 +2904,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-20T12:31:54.146Z",
+      "checkedAt": "2026-12-20T21:43:33.709Z",
       "error": "fetch failed"
     },
     {
@@ -2947,7 +2947,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:45.518Z"
+      "checkedAt": "2026-12-20T21:43:25.337Z"
     },
     {
       "id": "mario-drink",
@@ -2989,7 +2989,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:45.491Z"
+      "checkedAt": "2026-12-20T21:43:24.986Z"
     },
     {
       "id": "unlock-earth",
@@ -3031,7 +3031,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:45.132Z"
+      "checkedAt": "2026-12-20T21:43:24.677Z"
     },
     {
       "id": "pan-science-lab",
@@ -3073,7 +3073,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.549Z"
+      "checkedAt": "2026-12-20T21:43:34.812Z"
     },
     {
       "id": "next-book",
@@ -3115,7 +3115,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.523Z"
+      "checkedAt": "2026-12-20T21:43:35.037Z"
     },
     {
       "id": "baodao-bros",
@@ -3157,7 +3157,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:54.259Z"
+      "checkedAt": "2026-12-20T21:43:33.841Z"
     },
     {
       "id": "treehole-psychology",
@@ -3199,7 +3199,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:54.208Z"
+      "checkedAt": "2026-12-20T21:43:33.810Z"
     },
     {
       "id": "sbs-cantonese",
@@ -3212,6 +3212,15 @@
       "artwork": "https://sbs-rss.streamguys1.com/sbs-cantonese/20260907154857_445087-90.jpg",
       "description": "Independent news and stories from SBS Audio, connecting you to life in Australia and Cantonese-speaking Australians. - 獨立的新聞和故事，將你與澳洲生活和廣東話社群連繫一起。",
       "episodes": [
+        {
+          "id": "000001a2-811f-d035-a5e3-857f18ba0000",
+          "title": "南澳明年迎世界電單車錦標賽 周邊工程影響商戶聖誕生意",
+          "description": "南澳市中心東面近日因籌備明年舉行的 MotoGP 世界電單車錦標賽，展開大型工程，並實施大規模封路措施。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-20T21:30:00.000Z",
+          "duration": "00:07:44",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261221083019_275125-cantonese-e4eb2d6b-560a-4e7e-ace7-4115b0225b10.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-811f-d035-a5e3-857f18ba0000&dur_cat=2",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/construction-work-in-adelaide-for-the-motogp-world-championship-is-impacting-businesses-during-the-festive-season/ci6ckuip0"
+        },
         {
           "id": "000001a2-90f6-df79-a7bb-9ffe3dae0000",
           "title": "SBS 廣東話新聞 (2026 年 12 月 20 日)",
@@ -3229,19 +3238,10 @@
           "duration": "00:10:42",
           "audio": "https://sbs-podcast.streamguys1.com/culture-360/20261220100036_837851-cantonese-160a7eb2-0f9c-4b9d-a0e7-e800337c4ed7.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-68c0-ddca-a5ae-faceddb50000&dur_cat=3",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-3/899f5ua4t"
-        },
-        {
-          "id": "000001a2-784a-d73b-abea-f94ea1860000",
-          "title": "【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益",
-          "description": "聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-19T22:15:00.000Z",
-          "duration": "00:10:27",
-          "audio": "https://sbs-podcast.streamguys1.com/career-kickstarter/20261220091518_284109-cantonese-3b050f1e-a643-44ce-89b2-939becc9f130.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-784a-d73b-abea-f94ea1860000&dur_cat=3",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261220-career-kickstart-guide-dec-ep47/2lrm4kk7l"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:54.807Z"
+      "checkedAt": "2026-12-20T21:43:34.311Z"
     },
     {
       "id": "zaobao-global",
@@ -3283,7 +3283,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:54.318Z"
+      "checkedAt": "2026-12-20T21:43:33.876Z"
     },
     {
       "id": "bfm-current-affairs",
@@ -3325,7 +3325,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.648Z"
+      "checkedAt": "2026-12-20T21:43:35.140Z"
     },
     {
       "id": "bfm-business",
@@ -3367,7 +3367,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.657Z"
+      "checkedAt": "2026-12-20T21:43:35.169Z"
     },
     {
       "id": "wsj-whats-news",
@@ -3409,7 +3409,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.804Z"
+      "checkedAt": "2026-12-20T21:43:35.433Z"
     },
     {
       "id": "bbc-global-story",
@@ -3451,7 +3451,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.004Z"
+      "checkedAt": "2026-12-20T21:43:35.469Z"
     },
     {
       "id": "bbc-documentary",
@@ -3493,7 +3493,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.105Z"
+      "checkedAt": "2026-12-20T21:43:35.375Z"
     },
     {
       "id": "today-explained",
@@ -3506,6 +3506,15 @@
       "artwork": "https://megaphone-images.spotifycdn.com/podcasts/23d52a2a-1c5f-11ea-9a0e-b70170f2a827/image/uploads_2F1588357113366-jjsdfzx6x4m-c0339c10f9b113a5fcc93436e66e5ef4_2FTodayExplained+V2_Tile_3000x3000+_281_29.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "Today, Explained&nbsp;is Vox's daily news explainer podcast. Hosts&nbsp;Sean Rameswaram&nbsp;and&nbsp;Noel King&nbsp;will guide you through the most important stories of the day. Part of the Vox Media Podcast Network.",
       "episodes": [
+        {
+          "id": "65e361c6-d05d-11f0-9f07-b7bf755aebd1",
+          "title": "The newest AI panic",
+          "description": "AI encryption threats have got the digital doomsayers in a frenzy. Here’s how to protect your privacy in a world where anyone can crack the code. This episode was produced by Danielle Hewitt, edited by Avishay Artsy, fact-checked by Melissa Hirsch, engineered by David Tatasciore, and hosted by Jonquilyn Hill. Conceptual image of a glowing open padlock levitating above a digital grid pattern in a synthwave-inspired la",
+          "publishedAt": "2026-12-20T13:00:00.000Z",
+          "duration": "1830",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6654037356.mp3",
+          "link": ""
+        },
         {
           "id": "172070b2-7eca-11f1-8f31-234a46fd3751",
           "title": "Who inherits MAGA?",
@@ -3523,19 +3532,10 @@
           "duration": "1546",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2774545267.mp3",
           "link": ""
-        },
-        {
-          "id": "7e13b440-d05c-11f0-a63b-3759a19614dc",
-          "title": "Can surveillance end crime?",
-          "description": "Video of the beating of Liang “Jacky” Jiecai has drawn national attention. It was also used to catch the alleged attackers. Surveillance can help hold more perpetrators accountable, but it also raises privacy concerns. This episode was produced by Kelli Wessinger, edited by Amina Al-Sadi, fact-checked by Gabriel Dunatov, engineered by Patrick Boyd, and hosted by Noel King. A crowd of people gather in Boston on Dec. 1",
-          "publishedAt": "2026-12-17T19:30:00.000Z",
-          "duration": "1629",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7091408030.mp3",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:55.956Z"
+      "checkedAt": "2026-12-20T21:43:35.272Z"
     },
     {
       "id": "short-wave",
@@ -3577,7 +3577,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.355Z"
+      "checkedAt": "2026-12-20T21:43:35.735Z"
     },
     {
       "id": "nature-podcast",
@@ -3619,7 +3619,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.422Z"
+      "checkedAt": "2026-12-20T21:43:35.793Z"
     },
     {
       "id": "gastropod",
@@ -3661,7 +3661,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.133Z"
+      "checkedAt": "2026-12-20T21:43:35.510Z"
     },
     {
       "id": "happiness-lab",
@@ -3703,7 +3703,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.217Z"
+      "checkedAt": "2026-12-20T21:43:35.582Z"
     },
     {
       "id": "empire-history",
@@ -3745,7 +3745,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.247Z"
+      "checkedAt": "2026-12-20T21:43:35.623Z"
     },
     {
       "id": "fall-civilizations",
@@ -3787,7 +3787,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.112Z"
+      "checkedAt": "2026-12-20T21:43:35.480Z"
     },
     {
       "id": "tides-history",
@@ -3829,7 +3829,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.260Z"
+      "checkedAt": "2026-12-20T21:43:36.162Z"
     },
     {
       "id": "cautionary-tales",
@@ -3871,7 +3871,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.538Z"
+      "checkedAt": "2026-12-20T21:43:35.898Z"
     },
     {
       "id": "ezra-klein",
@@ -3913,7 +3913,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.481Z"
+      "checkedAt": "2026-12-20T21:43:35.815Z"
     },
     {
       "id": "throughline",
@@ -3955,7 +3955,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.505Z"
+      "checkedAt": "2026-12-20T21:43:35.844Z"
     },
     {
       "id": "on-being",
@@ -3997,7 +3997,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.600Z"
+      "checkedAt": "2026-12-20T21:43:35.988Z"
     },
     {
       "id": "no-such-thing-fish",
@@ -4039,7 +4039,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:56.798Z"
+      "checkedAt": "2026-12-20T21:43:35.919Z"
     },
     {
       "id": "pivot",
@@ -4081,7 +4081,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.318Z"
+      "checkedAt": "2026-12-20T21:43:36.215Z"
     },
     {
       "id": "darknet-diaries",
@@ -4123,7 +4123,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.406Z"
+      "checkedAt": "2026-12-20T21:43:36.335Z"
     },
     {
       "id": "snap-judgment",
@@ -4165,7 +4165,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.697Z"
+      "checkedAt": "2026-12-20T21:43:36.860Z"
     },
     {
       "id": "ear-hustle",
@@ -4207,7 +4207,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.510Z"
+      "checkedAt": "2026-12-20T21:43:36.464Z"
     },
     {
       "id": "loveq",
@@ -4249,7 +4249,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:58.020Z"
+      "checkedAt": "2026-12-20T21:43:37.045Z"
     },
     {
       "id": "tiny-room",
@@ -4291,7 +4291,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:57.757Z"
+      "checkedAt": "2026-12-20T21:43:36.727Z"
     },
     {
       "id": "waterc",
@@ -4333,7 +4333,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:58.643Z"
+      "checkedAt": "2026-12-20T21:43:37.659Z"
     },
     {
       "id": "exitfm",
@@ -4375,7 +4375,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-20T12:31:58.574Z"
+      "checkedAt": "2026-12-20T21:43:37.550Z"
     }
   ]
 }

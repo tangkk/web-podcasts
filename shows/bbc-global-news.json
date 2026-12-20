@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0ptys9j",
+      "title": "The Global Story: Why the US is betting on a controversial cancer test",
+      "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "duration": "1676",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0ptys9j"
+    },
+    {
       "id": "urn:bbc:podcast:p0pv76lx",
       "title": "Violent anti-government protests in Israel",
       "description": "Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six people died in Banglade",
@@ -4538,5 +4547,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-20T12:31:34.247Z"
+  "checkedAt": "2026-12-20T21:43:14.003Z"
 }
