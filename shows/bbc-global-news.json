@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pvphsm",
+      "title": "US Congress passes export controls on AI chips",
+      "description": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscriptio",
+      "publishedAt": "2026-12-22T17:29:00.000Z",
+      "duration": "1820",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pvphsm"
+    },
+    {
       "id": "urn:bbc:podcast:p0pvjqzw",
       "title": "Interim head chosen to lead United Nations",
       "description": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the government to strengthen the",
@@ -4574,5 +4583,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-22T14:15:27.919Z"
+  "checkedAt": "2026-12-22T23:14:56.038Z"
 }
