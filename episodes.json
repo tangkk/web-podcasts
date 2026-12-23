@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:11:42.415Z",
+  "generatedAt": "2026-12-23T13:59:04.224Z",
   "showCount": 104,
-  "episodeCount": 76531,
+  "episodeCount": 76573,
   "shows": [
     {
       "id": "left-right",
@@ -43,7 +43,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:10:53.853Z",
+      "checkedAt": "2026-12-23T13:58:06.093Z",
       "error": "No playable episodes"
     },
     {
@@ -86,7 +86,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:53.530Z"
+      "checkedAt": "2026-12-23T13:58:05.597Z"
     },
     {
       "id": "story-fm",
@@ -128,7 +128,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:55.175Z"
+      "checkedAt": "2026-12-23T13:58:07.348Z"
     },
     {
       "id": "stovol",
@@ -170,7 +170,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:53.463Z"
+      "checkedAt": "2026-12-23T13:58:05.838Z"
     },
     {
       "id": "the-weirdo",
@@ -212,7 +212,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:10:53.854Z",
+      "checkedAt": "2026-12-23T13:58:06.094Z",
       "error": "No playable episodes"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:53.668Z"
+      "checkedAt": "2026-12-23T13:58:05.884Z"
     },
     {
       "id": "sv101",
@@ -297,7 +297,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:55.287Z"
+      "checkedAt": "2026-12-23T13:58:07.476Z"
     },
     {
       "id": "business-as-usual",
@@ -339,7 +339,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:56.223Z"
+      "checkedAt": "2026-12-23T13:58:09.177Z"
     },
     {
       "id": "invest-talk",
@@ -381,7 +381,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:10:55.244Z",
+      "checkedAt": "2026-12-23T13:58:07.416Z",
       "error": "No playable episodes"
     },
     {
@@ -395,6 +395,15 @@
       "feed": "https://proxy.wavpub.com/caffebreve.xml",
       "description": "商业不枯燥 财经媒体人和互联网老兵陪你闲聊商业见闻。 来杯半拿铁，边喝边唠。",
       "episodes": [
+        {
+          "id": "xmly_track_1043563452",
+          "title": "No.232 纽约往事：亚历山大·汉密尔顿传",
+          "description": "主播 | 刘飞 潇磊 前段时间去纽约，我在曼哈顿南部溜达，走到了可能是全世界最有名的一条街，华尔街。 街的一头是纽约证券交易所，斜对面站着美国第一任总统华盛顿的铜像。再往西走几步，有一座三一教堂，教堂旁边的墓地里，埋着一个跟这三处地方都有莫大关系的人。 这个人出生在加勒比海的一个小岛上，是个私生子，十几岁就成了孤儿，在一家杂货店里给人打工。如果没有一场突如其来的飓风，他可能一辈子都不会来到纽约。 而纽约乃至美国的历史，可能也会因此改写。 他叫亚历山大·汉密尔顿。 如果你之前没听说过这个名字，恭喜你。建议先别搜他是谁，也先别往下看 shownotes。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁·故事篇 �听友投稿邮箱：bannati",
+          "publishedAt": "2026-12-23T12:00:00.000Z",
+          "duration": "11499",
+          "audio": "https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a",
+          "link": "https://www.ximalaya.com/sound/1043563452"
+        },
         {
           "id": "xmly_track_1040851817",
           "title": "No.231 中国翡翠往事：一刀天堂，一刀地狱",
@@ -412,19 +421,10 @@
           "duration": "6900",
           "audio": "https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq-faa66c4123a8.m4a",
           "link": "https://www.ximalaya.com/sound/1040851817"
-        },
-        {
-          "id": "xmly_track_1038837099",
-          "title": "No.230 安利一个安利：纽崔莱、直销、成功学与财富梦的百年往事",
-          "description": "主播 | 刘飞 潇磊 现在我们说「安利」，一般就是强烈推荐某个东西。但很多年轻朋友可能不知道，这个词原本是一家公司的名字，而且是一家曾经在中国一年卖出近 300 亿元产品的公司。 它的故事，要从两个美国少年搭乘一辆福特汽车说起。他们一起开飞机、做餐厅、驾帆船出海，创业失败了好多次，最后却靠着卖维生素和清洁剂，建立起了全球最大的直销帝国。 而另一条故事线，居然要追溯到一百年前的上海。一位在中国卖牛奶、卖牙膏的美国商人，因为一场时代动荡失去几乎全部家产，回国后却创造了改变营养品行业的纽崔莱。 一个营养品品牌，为什么会发展出庞大的销售网络？合法直销与金字塔骗局之间，究竟差在哪里？一家以熟人推荐为核心的公司，又是怎么让自己的名字变成了互联网流行语？ 这一期，我们来安利一个安利。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我",
-          "publishedAt": "2026-12-09T12:00:00.000Z",
-          "duration": "9216",
-          "audio": "https://tk.wavpub.com/WPTK_lQVBdfqkgn1vaYfl.m4a",
-          "link": "https://www.ximalaya.com/sound/1038837099"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:57.195Z"
+      "checkedAt": "2026-12-23T13:58:08.549Z"
     },
     {
       "id": "ritan-park",
@@ -466,7 +466,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:56.525Z"
+      "checkedAt": "2026-12-23T13:58:09.249Z"
     },
     {
       "id": "tiaodao",
@@ -508,7 +508,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:10:55.308Z",
+      "checkedAt": "2026-12-23T13:58:07.718Z",
       "error": "HTTP 402"
     },
     {
@@ -519,9 +519,18 @@
       "region": "中國大陸",
       "category": "歷史知識",
       "feed": "https://www.ximalaya.com/album/41153937.xml",
-      "artwork": "https://fdfs.xmcdn.com/storages/c85c-audiofreehighqps/2E/17/CKwRIUEE1sdPAAHbjADO8zGF.jpeg",
+      "artwork": "https://imagev2.xmcdn.com/storages/c85c-audiofreehighqps/2E/17/CKwRIUEE1sdPAAHbjADO8zGF.jpeg!op_type=3&columns=3000&rows=3000",
       "description": "一样的世界，不一样的思考。「东腔西调」是由大观天下志制作播出的一档文化类对谈播客。在这里，主播将与来自不同领域的嘉宾学者聊聊他们关心的世界和生活，探寻社会文化观念背后的来龙去脉。我们还将不定期放送「思想季」与「冷思考」等特别策划栏目。突破茧房，不赶浪潮，学术也可以接地气。",
       "episodes": [
+        {
+          "id": "xmly_track_1043569900",
+          "title": "Vol.299｜施展×窦文涛：我们都是远道而来的人",
+          "description": "一个人要走多远，才能打开自己的眼界？ 在伊斯坦布尔，仰望圣索菲亚大教堂的穹顶，窦文涛想起了北朝民歌里的「天似穹庐，笼盖四野」。同样是在土耳其，施展走进一座被大火焚毁的古城，从四千年前的泥板文书里，看到了一家兄弟姐妹为争家产打官司的故事。 本期节目是「河山三万里」城市篇的第三站，历史学者施展与节目作者、主持人窦文涛相聚北京，从《河山》与《锵锵行天下》各自的行走经历出发，聊起沿途所见的历史与人情。从希腊、土耳其到中国的大西北，两人的足迹有许多重合，沿途的兴味与感触却各有不同。 窦文涛喜欢看雕塑。循着古老的丝绸之路，从犍陀罗到龟兹，经过河西走廊，再到云冈石窟，倘若把沿途的佛教造像连起来看，会发现一张佛陀的脸，渐渐有了沿途人们的模样，面容、衣饰与神韵，也逐渐融入了东方人的审美意趣。 施展则好奇，历史上那些相隔万里的人群，因何机缘相遇，又如何在彼此的交往中激发出新的创造。商旅往来、帝国征伐，乃至王朝间的一次和亲，都曾促成知识与技艺的远播。",
+          "publishedAt": "2026-12-23T10:00:00.000Z",
+          "duration": "1:18:49",
+          "audio": "https://jt.ximalaya.com//GKwRIDoPATMuAkg8tQUR644u.m4a?channel=rss&album_id=41153937&track_id=1043569900&uid=250487427&jt=https://podcast.xmcdn.com/storages/eec2-audiofreehighqps/1C/69/GKwRIDoPATMuAkg8tQUR644u.m4a",
+          "link": "https://www.ximalaya.com/sound/1043569900"
+        },
         {
           "id": "xmly_track_1042137787",
           "title": "Vol.298｜列国志：政客、商人与工会，中国企业在墨西哥的生意经｜嘉宾：施展",
@@ -539,19 +548,10 @@
           "duration": "1:19:44",
           "audio": "https://jt.ximalaya.com//GKwRIDoO8XP1Ak8BdgULe79_.m4a?channel=rss&album_id=41153937&track_id=1040291147&uid=250487427&jt=https://podcast.xmcdn.com/storages/9968-audiofreehighqps/D1/D0/GKwRIDoO8XP1Ak8BdgULe79_.m4a",
           "link": "https://www.ximalaya.com/sound/1040291147"
-        },
-        {
-          "id": "xmly_track_1038207909",
-          "title": "Vol.296｜且加餐：未来的中国家庭，还会讲究几菜一汤吗？｜李筠×傅骏",
-          "description": "本期节目李筠老师请来了上海海派菜文化研究院院长、资深饮食文化研究者傅骏。两位老师从“人间烟火的源头”聊起，火的使用、食物的加工与分享，本就是人类脱离自然状态、形成社会生活的起点。 在进行饮食与烹饪文化研究时，傅师傅引入了人类学的研究视角——为什么一个族群觉得某种东西好吃、另一个族群不觉得，背后是界定文化边界的标准。在烹饪实操上，傅师傅也有自己的体悟，用他的话说，家里做出来的好菜往往“就这一次，下次没有了”，这恰恰是家常菜和专业餐厅最大的差别：餐厅要标准化，家里每时每刻都有创意。 创造不是艺术家的专利，烹饪是最平易近人的创造。人类文明中最基础、最日常的创造活动，恰恰就发生在灶台边。 【本期对谈】 李筠（中国政法大学教授 烹饪人文研究院学术委员会主席） 傅骏（上海海派菜文化研究院院长） 【收听指南】 03:06 家庭烹饪与餐厅的分野：最小成本的即兴创造 05:42 从茹毛饮血到烟火人间，烹饪成为人类文明的起点 09:14 傅骏的人类",
-          "publishedAt": "2026-12-04T10:00:00.000Z",
-          "duration": "49:16",
-          "audio": "https://jt.ximalaya.com//GKwRIW4O6Bk6AW0tMAUGwWMO.m4a?channel=rss&album_id=41153937&track_id=1038207909&uid=250487427&jt=https://podcast.xmcdn.com/storages/9ed8-audiofreehighqps/B7/B9/GKwRIW4O6Bk6AW0tMAUGwWMO.m4a",
-          "link": "https://www.ximalaya.com/sound/1038207909"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:58.919Z"
+      "checkedAt": "2026-12-23T13:58:21.123Z"
     },
     {
       "id": "cw-podcast",
@@ -565,6 +565,15 @@
       "description": "【聽天下】天下雜誌精闢觀點、深度解析，不只用看的也可以用聽的！ 提供聚焦財經、國際、趨勢的優質新聞、訪談與評論，天天更新。最新節目表看這邊：https://bit.ly/3Esp2Fl 【天下零時差】早上8點聽天下，掌握國際、財經趨勢零時差。 【決策者・聽天下】天下總編輯對話產官學界關鍵領袖人物，導讀天下封面故事。 【經濟學人＠天下】每週導讀最新一期《經濟學人》，掌握世界政經趨勢。 【阿榕伯胡說科技】科技輕鬆聊，天下總主筆陳良榕暢談半導體產業趨勢與科技時事。 【永續會】投資新準則，企業好公民，永續會不會，收聽掌握ESG大機會。 【未來城市】科技、經濟和永續的總和，城市的未來，充滿無限想像。 【管理同學會】天下雜誌出版總編輯為你解析管理實務與應用。 【Off學】星期天用聽的美好時尚生活提案。 【微笑台灣】以深度旅遊和人情故事，體驗台灣鄉鎮魅力。（完整節目表：https://bit.ly/3HSN7T2 ） 【聰明慢老】陪你從日常養成保持活力不顯老的習慣。 【獨立評論】擁抱多元觀點，獨立評論帶你聽見看不見的台灣 【服務一點訣】掌握一點訣，與廣大服務業好朋友一起打拚！ 【換日線關鍵字】從台灣出發，串連全球新世代作者分享觀點與故事。（完整節目表：https://bit.ly/3RUaots ） 【天下經濟論壇】CWEF天下經濟論壇，搭建產官學菁英對話平台。 ＊姊妹頻道「天下學習」，歡迎搜尋收聽：https://pse.is/7c7lp8 ＊訂閱天下全閱讀：https://reurl.cc/g7g0EN ＊意見信箱：bill@cw.com.tw ＊「聽天下」清楚分類更好聽，下載天下雜誌App：https://topic.cw.com.tw/cwapp/applink/cwapp.html -- Hosting provided by SoundOn",
       "episodes": [
         {
+          "id": "fd082666-c5d6-46dd-9643-a0b0f2ecb01b",
+          "title": "【永續會Ep.126】2027永續八大趨勢搶先看！怎麼衡量企業影響力？",
+          "description": "面對法規更新、永續衡量抽象與漂綠風險，企業常為合規大費周章，卻說不清自身影響力。本集帶你快速掃描《2027 企業永續白皮書》八大趨勢，認識「IMV 企業影響力評價」，化永續行動為可衡量、可比較的真實價值。 【聽完這集你會知道】 04:06｜企業永續白皮書出版啦！盤點永續核心議題，即早跟上法規、趨勢才能降低合規成本 05:02｜企業影響力評價（IMV）：把正負向外部性貨幣化，衡量企業影響力不再抽象 17:42｜自然正向與反漂綠：國際組織整合關鍵方法學，不只讓企業投入自然議題更有依循，亦加強防範不實宣稱 25:19｜地方創生七大行動：從採購、贊助、舉辦競賽到核心職能培力，看企業如何打造地方影響力 27:55｜AI 賦能 ESG 五大熱區：向百強企業學習，將 AI 應用於節能減碳、生態保育、員工照顧、人才培育與社會公益 【本集金句】 「透過針對企業自身營運活動，對環境與社會造成的正負向外部性進行量化，讓社會正視與理解企業的真實價值，這",
+          "publishedAt": "2026-12-23T07:00:00.000Z",
+          "duration": "2213",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/fd082666-c5d6-46dd-9643-a0b0f2ecb01b/rssFileVip.mp3?timestamp=1798019016869",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/fd082666-c5d6-46dd-9643-a0b0f2ecb01b"
+        },
+        {
           "id": "b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770",
           "title": "【銀天下】營養師到不了的地方，長輩的「好代謝」怎麼顧？遠距讓營養專業零距離",
           "description": "很多長輩不是沒飯吃，而是吃不好：獨自用餐、煮飯太累、買菜不便，冰箱裡的食物過期了也沒發現。佳格食品自 2025 年推動「全民好代謝」，今年以「四大營養行動」把議題落實到長輩的三餐——買得到、煮得出、吃得對、存得好。但當營養師到不了偏鄉或家戶時，該怎麼辦？ 在這場合作中，佳格食品扮演營養專業與議題倡議的推手，串聯遠距健康平台與在地照服員，讓飲食知識以「點、線、面」走進長輩日常。本集邀請社團法人數位人道協會創辦人暨執行長、WaCare 創辦人潘人豪，分享如何透過科技與照護網絡縮短健康落差，並拆解今天就能開始的備老行動。 👉 立即加入佳格 LINE 官方帳號，獲取更多好代謝與營養衛教資訊： https://line.me/R/ti/p/@001sujxw/ ※ 勘誤／說明：21:10 節目中主持人將「體脂率下降」口語誤說為「體重下降」，特此更正，實際應以「體脂率下降」為準。 【本集關鍵字】 #長輩營養 #好代謝 #四大營養行動 #遠",
@@ -574,26 +583,17 @@
           "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770"
         },
         {
-          "id": "a841a81b-43ce-4b2d-8daa-787a2ebdf4da",
-          "title": "【天下零時差12.23.26】中國AI凜冬將至？四大困境浮現，追趕美國的時間不多了",
-          "description": "美國晶片封鎖即將入法、海外算力遭限、AI股暴跌八成，上海政治風暴又為新創融資投下陰影。隨著AI自主研發的臨界點逼近，曾震撼矽谷的中國AI，還剩多少追趕時間？ 文：張詠晴 製作團隊：莊志偉、張雅媛、鄭子鴻 ＊閱讀零時差，點這看全文👀： https://pse.is/a2jvlv ＊2027天下經濟論壇，高成本時代下，台灣的下一步： https://bit.ly/4jC9vob ＊訂閱天下全閱讀： https://bit.ly/3STpEpV ＊意見信箱：bill@cw.com.tw -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-22T21:00:00.000Z",
-          "duration": "666",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/a841a81b-43ce-4b2d-8daa-787a2ebdf4da/rssFileVip.mp3?timestamp=1797978088366",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/a841a81b-43ce-4b2d-8daa-787a2ebdf4da"
-        },
-        {
-          "id": "3c70a1a7-0230-439d-bb7a-d0329ed913b6",
-          "title": "【經濟學人@天下 Ep.287】AI取代所有工作後，人類要做什麼？背後有哪些風險？",
-          "description": "若AI與機器人終結稀缺、人類不再需要工作，每天要做什麼？美國高達65%民眾排斥這種未來，Pew調查也顯示，89%美國人至少有時覺得工作愉快，工作提供的不只是薪水，還有身分地位、社交連結與目標感。 從卡達國民靠補貼過著閒適生活，到矽谷富豪財務自由仍拚命工作，富足社會可能走向分化：有人持續競逐稀缺的地位資產，有人窩在沙發打電玩。比較樂觀的劇本是整個社會像體面的退休生活，靠志工、手作、運動與信仰重建意義。真正的風險在於轉型速度空前、利益分配不均，失業者恐走上街頭，政府現在就該開始準備。 【聽完這集你會知道】 15:50｜匈牙利拉下奧班奪年度國家 《經濟學人》把2026年度國家頒給匈牙利，表彰選民終結民粹強人奧班16年的執政。新總理馬札爾上任後打擊貪腐、恢復媒體與學術自由，也讓歐盟援助重新流入。匈牙利證明，即使威權侵蝕多年，民主仍能靠選票奪回。 31:45｜中國高科技亮眼，內需就業難解 中國11月高科技製造年增逾18%，零售銷售卻只成長",
-          "publishedAt": "2026-12-22T07:00:00.000Z",
-          "duration": "3925",
-          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/3c70a1a7-0230-439d-bb7a-d0329ed913b6/rssFileVip.mp3?timestamp=1797932281055",
-          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/3c70a1a7-0230-439d-bb7a-d0329ed913b6"
+          "id": "b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770",
+          "title": "【銀天下】營養師到不了的地方，長輩的「好代謝」怎麼顧？遠距讓營養專業零距離",
+          "description": "很多長輩不是沒飯吃，而是吃不好：獨自用餐、煮飯太累、買菜不便，冰箱裡的食物過期了也沒發現。佳格食品自 2025 年推動「全民好代謝」，今年以「四大營養行動」把議題落實到長輩的三餐——買得到、煮得出、吃得對、存得好。但當營養師到不了偏鄉或家戶時，該怎麼辦？ 在這場合作中，佳格食品扮演營養專業與議題倡議的推手，串聯遠距健康平台與在地照服員，讓飲食知識以「點、線、面」走進長輩日常。本集邀請社團法人數位人道協會創辦人暨執行長、WaCare 創辦人潘人豪，分享如何透過科技與照護網絡縮短健康落差，並拆解今天就能開始的備老行動。 👉 立即加入佳格 LINE 官方帳號，獲取更多好代謝與營養衛教資訊： https://line.me/R/ti/p/@001sujxw/ ※ 勘誤／說明：21:10 節目中主持人將「體脂率下降」口語誤說為「體重下降」，特此更正，實際應以「體脂率下降」為準。 【本集關鍵字】 #長輩營養 #好代謝 #四大營養行動 #遠",
+          "publishedAt": "2026-12-23T05:00:00.000Z",
+          "duration": "1867",
+          "audio": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770/rssFileVip.mp3?timestamp=1798019016418",
+          "link": "https://player.soundon.fm/p/e0baca98-490d-4f44-83c9-32f8ec8eec45/episodes/b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:57.750Z"
+      "checkedAt": "2026-12-23T13:58:09.765Z"
     },
     {
       "id": "mindi",
@@ -606,6 +606,15 @@
       "artwork": "https://files.soundon.fm/1601382502752-28a9dc07-9c5d-4c38-8530-f1fc2f75ba51.jpg",
       "description": "讓敏迪用輕鬆有趣的方式講國際新聞給你聽 -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "4c24b219-aefb-4413-8e09-4f4b12244df6",
+          "title": "敏迪專訪｜缺工時代的社會考驗 ─ 專訪勞動部長 洪申翰",
+          "description": "台灣少子化，需要更多勞動力很合理。但企業聘請移工時，有些問題連雇主都未必知道。像是移工來台前付了多少仲介費，怎麼會牽涉到國際勞權，甚至影響台灣商品出口？ 另外最近台灣社會也在討論，移工懷孕了，雇主有哪些責任？引進更多移工，會不會拉低台灣勞工的薪水？這一集我邀請勞動部長洪申翰，聊聊台灣要怎麼補上缺工，又該怎麼面對隨之而來的考驗。 ＝＝＝＝＝＝＝＝＝ 〖本集節目與勞動部合作播出，錄製時間為2026年11月11日〗 想了解更多國際供應鏈人權趨勢、企業防制強迫勞動實務及公平招募資訊，可至勞動部「企業防制強迫勞動參考指引」專區，掌握最新法規動態、風險盤點檢核及相關輔導資源。 🔗 https://fw.wda.gov.tw/wda-employer/home/hcw 最新修正通過的育兒友善職場新制 🔗 https://www.mol.gov.tw/1607/28162/28166/90735/lpsimplelist -- Hostin",
+          "publishedAt": "2026-12-23T10:00:00.000Z",
+          "duration": "3108",
+          "audio": "https://rss.soundon.fm/rssf/44833083-490d-4f97-a782-fd5e34c0abef/feedurl/4c24b219-aefb-4413-8e09-4f4b12244df6/rssFileVip.mp3?timestamp=1798020031722",
+          "link": "https://player.soundon.fm/p/44833083-490d-4f97-a782-fd5e34c0abef/episodes/4c24b219-aefb-4413-8e09-4f4b12244df6"
+        },
         {
           "id": "f962d0af-e5b8-4ec2-9672-89bd28626f0a",
           "title": "敏迪選讀 12/21 G20交易大賽、以色列新總理：艾森科特、沙烏地阿拉伯與美國核協議、《袒裎相見》心得",
@@ -623,19 +632,10 @@
           "duration": "5318",
           "audio": "https://rss.soundon.fm/rssf/44833083-490d-4f97-a782-fd5e34c0abef/feedurl/afd28cdc-8ebd-4e81-80f4-25206cbbc30d/rssFileVip.mp3?timestamp=1797154951892",
           "link": "https://player.soundon.fm/p/44833083-490d-4f97-a782-fd5e34c0abef/episodes/afd28cdc-8ebd-4e81-80f4-25206cbbc30d"
-        },
-        {
-          "id": "2202c2ee-cf73-4e5d-93e2-a42e3b3a8b1a",
-          "title": "敏迪專訪｜歡迎進入AI焦慮世代－專訪 Pinkoi & Pinzap 共同創辦人 Peter",
-          "description": "最近我一直覺得要追趕每一種AI模型，好累。看到市面上越來越多AI影片，搞得我們這種手工剪片的人很落後。AI焦慮如何影響這個世代，我們的社會準備好被大量的AI淹沒了嗎？ ＝＝＝＝＝＝＝＝ 【Pinzap】 Pinkoi 推出 AI 電商開店品牌 Pinzap，專為一人企業與微型品牌打造，月費 600 元起。AI 10 分鐘建站並產出文案與情境圖，內建金物流，省去多人團隊開銷；配置專業 AI 營運特助直接執行任務，支援 ChatGPT、Claude 對話管理，更免費內建 SEO 與 AI 搜尋優化、LINE OA 及社群串接，免買第三方工具即可帶動流量與業績。 Pinzap 官方網站： https://pinzap.ai -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-09T10:00:00.000Z",
-          "duration": "3757",
-          "audio": "https://rss.soundon.fm/rssf/44833083-490d-4f97-a782-fd5e34c0abef/feedurl/2202c2ee-cf73-4e5d-93e2-a42e3b3a8b1a/rssFileVip.mp3?timestamp=1796810472021",
-          "link": "https://player.soundon.fm/p/44833083-490d-4f97-a782-fd5e34c0abef/episodes/2202c2ee-cf73-4e5d-93e2-a42e3b3a8b1a"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:57.328Z"
+      "checkedAt": "2026-12-23T13:58:09.349Z"
     },
     {
       "id": "udn-global",
@@ -648,6 +648,15 @@
       "artwork": "https://files.soundon.fm/1702711388183-ead30bb1-f16a-47cf-8685-17e14233cf38.jpg",
       "description": "Podcast by 轉角國際 主編／林齊晧 編輯／張郁婕、丁昱瑄 網站：https://global.udn.com 主編信箱：chihao.lin@udngroup.com -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "63104f30-ac5f-4166-b9e1-0152b0f00f6c",
+          "title": "2026.12.23 美國晶片出口管制法案只差川普簽字／聯合國：加薩人道救援仍未改善／黎智英急性肝衰竭送醫治療",
+          "description": "主持／編輯七號 𝟮𝟬𝟮𝟲 寫信馬拉松 時間：12/26 地點：高雄衛武營 ▸ 𝟭𝟱:𝟬𝟬-𝟭𝟱:𝟰𝟬｜❝ 當被定義變成被定罪 ❞ 《udn global 轉角國際》主編 林齊晧 ✕ UG is HOT ▸ 𝟭𝟲:𝟯𝟬-𝟭𝟳:𝟭𝟬｜❝ 當寫下的聲音帶來改變 ❞ 《udn global 轉角國際》主編 林齊晧 ✕ 音樂創作人 楊舒雅 -- Hosting provided by SoundOn",
+          "publishedAt": "2026-12-23T07:26:03.000Z",
+          "duration": "653",
+          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/63104f30-ac5f-4166-b9e1-0152b0f00f6c/rssFileVip.mp3?timestamp=1798011801438",
+          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/63104f30-ac5f-4166-b9e1-0152b0f00f6c"
+        },
         {
           "id": "be86b058-18dd-4caf-9579-bb11d7fcd6e9",
           "title": "2026.12.22 美國參議院通過加強管制半導體出口／以色列新總理拜訪川普／聯合國秘書長新人選難產／中國高爾夫球場突然接連關閉的背後原因",
@@ -665,19 +674,10 @@
           "duration": "998",
           "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/be86b058-18dd-4caf-9579-bb11d7fcd6e9/rssFileVip.mp3?timestamp=1797914195375",
           "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/be86b058-18dd-4caf-9579-bb11d7fcd6e9"
-        },
-        {
-          "id": "781b6853-8ae3-4dd6-b9d9-40db2e473e78",
-          "title": "2026.12.21 疫情通報：茲卡病毒台灣出現首個本土案例、中國新疆MERS病例確診者死亡／荷莫茲海峽船運風險／美國情報：塞爾維亞工廠爆炸案是俄國指使／《沙丘3》在中國遇「不可抗力」因素取消放映",
-          "description": "主持／編輯七號 ➤ 轉角國際網站 ➤ 轉角國際ＦＢ ➤ 轉角國際ＩＧ -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-21T06:30:26.000Z",
-          "duration": "619",
-          "audio": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/781b6853-8ae3-4dd6-b9d9-40db2e473e78/rssFileVip.mp3?timestamp=1797834844206",
-          "link": "https://player.soundon.fm/p/4f4a009b-d95b-4590-85cf-d5e050ead84e/episodes/781b6853-8ae3-4dd6-b9d9-40db2e473e78"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:57.453Z"
+      "checkedAt": "2026-12-23T13:58:09.476Z"
     },
     {
       "id": "reporter-real-story",
@@ -700,13 +700,13 @@
           "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/a4cb6d42-8a61-47d9-8a3e-7d9f7004b18e"
         },
         {
-          "id": "608e3eb9-dd2f-4d79-b543-974c98858656",
-          "title": "今天來敲婉｜「為何總是我們被傷害？」紐約地鐵的中國移民梁傑財之死，包夾複雜的治安焦慮與美中政治角力操作？",
-          "description": "11月25日，中國移民梁傑財在搭乘紐約地鐵時，遭到3名少年襲擊身亡。他只是如日常從中餐館結束廚師工作、下班搭車回家，卻在約兩分鐘的衝突與月台追打中痛失生命。近年來，紐約地鐵每年發生的刑案數量看似降低，但暴力事件更趨致命與隨機，這起事件引發美國亞裔社群空前怒火，也引爆了一場跨越國界的風暴。 美國社會對少年司法與嚴刑峻法再次激烈辯論，加上紐約市長曼達尼的應對引發左右派不滿，梁傑財之死甚至牽動中國官媒「帶風向」引發海外網路宣傳戰。一起發生於地鐵車廂的死亡暴力，映照出美國在治安、種族與政治對話的深層困境。在各方聲浪交纏下，美國亞裔社群該怎麼為梁傑財伸張正義？ 製作團隊｜張鎮宏、李牧宜、林彥伶 📍搭配閱讀： 【困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義】 https://pse.is/9zvauy 💰支持獨立媒體，一起為好新聞鋪路： https://pse.is/5953dg 👉追蹤《報導者》Po",
-          "publishedAt": "2026-12-18T03:30:00.000Z",
-          "duration": "909",
-          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/608e3eb9-dd2f-4d79-b543-974c98858656/rssFileVip.mp3?timestamp=1797567073321",
-          "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/608e3eb9-dd2f-4d79-b543-974c98858656"
+          "id": "a4cb6d42-8a61-47d9-8a3e-7d9f7004b18e",
+          "title": "今天來敲婉｜移工要調薪休假、台灣弱勢家庭擔心照護空窗，讓外籍看護轉為公共人力或許是解方？",
+          "description": "近日，移工議題在社群平台發酵。12月20日，以印尼移工為主的印尼家庭看護工工會（SBIPT）首次發起街頭遊行，爭取外籍看護調薪及休假權；同一時間，台灣失能者家庭暨看護雇主國際協會（台灣雇主協會）號召雇主集結，要求政府重視長照家庭的困境。 雇主難當、被照顧的需求也真實且急迫的，但移工的勞動權益也不能視而不見！可惜在社會理性討論公共議題前，陰謀論和歧視語言被迅速傳播。移工權益與雇主負擔雙方的矛盾如何解？ 勞動部日前表示，將在2027年1月提出修法草案，縮短家庭照顧「空窗期」、擴大照顧支持與補助、鬆綁法規及行政程序。另外有學者提出「機構聘僱」模式，建議看護移工改由機構聘僱，派遣到長照家庭服務；將移工納入長照3.0人力的一環，成為公共照顧人力，把各別家庭一對一的移工照顧，變成機構派出的人力、移工可一對多到多個家庭服務，長照家庭成為單純的服務使用者，不必再負責管理，那麼，目前引發高度討論的移工懷孕、生病、失聯而產生的照護空窗期，就可以不再",
+          "publishedAt": "2026-12-22T09:48:25.000Z",
+          "duration": "812",
+          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/a4cb6d42-8a61-47d9-8a3e-7d9f7004b18e/rssFileVip.mp3?timestamp=1798015160636",
+          "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/a4cb6d42-8a61-47d9-8a3e-7d9f7004b18e"
         },
         {
           "id": "608e3eb9-dd2f-4d79-b543-974c98858656",
@@ -714,12 +714,12 @@
           "description": "11月25日，中國移民梁傑財在搭乘紐約地鐵時，遭到3名少年襲擊身亡。他只是如日常從中餐館結束廚師工作、下班搭車回家，卻在約兩分鐘的衝突與月台追打中痛失生命。近年來，紐約地鐵每年發生的刑案數量看似降低，但暴力事件更趨致命與隨機，這起事件引發美國亞裔社群空前怒火，也引爆了一場跨越國界的風暴。 美國社會對少年司法與嚴刑峻法再次激烈辯論，加上紐約市長曼達尼的應對引發左右派不滿，梁傑財之死甚至牽動中國官媒「帶風向」引發海外網路宣傳戰。一起發生於地鐵車廂的死亡暴力，映照出美國在治安、種族與政治對話的深層困境。在各方聲浪交纏下，美國亞裔社群該怎麼為梁傑財伸張正義？ 製作團隊｜張鎮宏、李牧宜、林彥伶 📍搭配閱讀： 【困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義】 https://pse.is/9zvauy 💰支持獨立媒體，一起為好新聞鋪路： https://pse.is/5953dg 👉追蹤《報導者》Po",
           "publishedAt": "2026-12-18T03:30:00.000Z",
           "duration": "909",
-          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/608e3eb9-dd2f-4d79-b543-974c98858656/rssFileVip.mp3?timestamp=1797582871135",
+          "audio": "https://rss.soundon.fm/rssf/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/feedurl/608e3eb9-dd2f-4d79-b543-974c98858656/rssFileVip.mp3?timestamp=1797567073321",
           "link": "https://player.soundon.fm/p/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc/episodes/608e3eb9-dd2f-4d79-b543-974c98858656"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:57.387Z"
+      "checkedAt": "2026-12-23T13:58:09.406Z"
     },
     {
       "id": "bailingguo",
@@ -761,7 +761,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:58.701Z"
+      "checkedAt": "2026-12-23T13:58:10.678Z"
     },
     {
       "id": "gooaye",
@@ -774,6 +774,15 @@
       "artwork": "https://files.soundon.fm/1601380848736-bce0f26a-745c-4266-aee1-6d4df3479752.jpeg",
       "description": "晦澀金融投資知識直白講，重要海內外時事輕鬆談；不管老司機還是菜雞，散戶們都進來取暖，也在這裡找到樂趣。 Facebook | Apple | Spotify | Youtube | Telegram 搜尋：Gooaye 股癌 -- Hosting provided by SoundOn",
       "episodes": [
+        {
+          "id": "819a663c-e784-4af7-9bcb-0f4d80cc5a6b",
+          "title": "EP725 | 🍰",
+          "description": "我的 grok bot 總機是小梅 【股癌 × KÄRCHER 凱馳｜怎羊蒸輕鬆？】 投資講究報酬率，打掃更要講究效率！ 有了小孩之後，除了在意家裡乾不乾淨，清潔方式也值得講究。與其花大把時間打掃，不如把時間留給自己和家人。 來自德國、擁有超過 90 年清潔專業的 KÄRCHER 凱馳，推出【蒸輕鬆 SC 3 Deluxe 全能蒸氣清洗機】！ 💨 30 秒快速預熱，想清就清 💧 高溫純水蒸氣，減少化學清潔劑使用 🔄 持續補水，清潔不中斷 🏠 多元清潔配件，從廚房到浴室，一機多用 畢竟，自己和家人的生活品質，還是滿值得投資的。 主委有妙招，羊年蒸輕鬆！ 🔥 限時超早鳥 $8,990 🔥 輸入折扣碼【 gooaye 】再折 $100 🔥 首批限量 200 台，預計年前到貨 立即入手，年前大掃除就靠這台！👉 https://pse.is/9z9zfr 股癌傳送門： https://linktr.ee/gooaye --",
+          "publishedAt": "2026-12-23T07:30:40.000Z",
+          "duration": "3041",
+          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/819a663c-e784-4af7-9bcb-0f4d80cc5a6b/rssFileVip.mp3?timestamp=1798014387584",
+          "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/819a663c-e784-4af7-9bcb-0f4d80cc5a6b"
+        },
         {
           "id": "4c0e562f-4f8b-4e2b-8e19-6f77f53a613d",
           "title": "EP724 | 🌧️",
@@ -791,19 +800,10 @@
           "duration": "3167",
           "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/513483f6-153d-487f-9f82-44dd31bfe0e0/rssFileVip.mp3?timestamp=1797408178860",
           "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/513483f6-153d-487f-9f82-44dd31bfe0e0"
-        },
-        {
-          "id": "513483f6-153d-487f-9f82-44dd31bfe0e0",
-          "title": "EP723 | 🦴",
-          "description": "吋幾支 現在只要下載 Saily APP， 在結帳時輸入優惠代碼 [gooaye]， 或透過資訊欄專屬連結： https://saily.com/gooaye 購買方案即享有 85 折的專屬優惠。 #SailyeSIM 股癌傳送門： https://linktr.ee/gooaye -- Hosting provided by SoundOn",
-          "publishedAt": "2026-12-16T07:56:04.000Z",
-          "duration": "3167",
-          "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/513483f6-153d-487f-9f82-44dd31bfe0e0/rssFileVip.mp3?timestamp=1797490618781",
-          "link": "https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/513483f6-153d-487f-9f82-44dd31bfe0e0"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.006Z"
+      "checkedAt": "2026-12-23T13:58:21.262Z"
     },
     {
       "id": "commute-brand",
@@ -845,7 +845,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.141Z"
+      "checkedAt": "2026-12-23T13:58:21.195Z"
     },
     {
       "id": "plain-law",
@@ -887,7 +887,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.248Z"
+      "checkedAt": "2026-12-23T13:58:22.577Z"
     },
     {
       "id": "daodu-tech",
@@ -929,7 +929,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.593Z"
+      "checkedAt": "2026-12-23T13:58:21.894Z"
     },
     {
       "id": "adult-small-talk",
@@ -971,7 +971,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.076Z"
+      "checkedAt": "2026-12-23T13:58:21.315Z"
     },
     {
       "id": "onyourpsy",
@@ -994,6 +994,15 @@
           "link": "https://open.firstory.fm/story/cmxyku6fh00h401y0019i1duc"
         },
         {
+          "id": "cmxyku6fh00h401y0019i1duc",
+          "title": "告白、內疚、對老師愛恨交織：那些說不出口的話｜哇賽一起聊ep37",
+          "description": "2026繽紛耶誕玩臺北，12/4至1/3登場！ 串聯17家百貨、80處璀璨燈飾及40場精彩展演， 透過LINE尋光夢境集章，百萬好禮與10萬元百貨禮券等你拿！一起來臺北歡度浪漫耶誕！ 以上為臺北市商業處廣告 連結： https://fstry.pse.is/9xvkx2 —— 以上為播客煮與 Firstory Podcast 廣告 —— 哇賽心理學x芙彤園聯名！ 一隅安心精油、來香草田跟哇賽當鄰居 活動即將推出，敬請期待 本集金句 「盔甲不用一次脫下，可以一片一片來。」 「把心意說出口是你的課題，回應是對方的。」 「看過不好的關係，不代表只能複製它。」 「能被說出來的情緒，就比較能被安放。」 . 本集重點 。說出心意就是你的課題 。拒絕要感謝、說清楚、不批評 。聽久的話，會變成腦中的聲音 。先感謝保護者，再請它退休 。爸媽的婚姻不是你的責任 。痛苦不需要互相比較 。恨與感謝可以並存 。防備像盔甲，可以慢慢脫 點亮心燈，贊助支持哇",
+          "publishedAt": "2026-12-22T21:02:06.000Z",
+          "duration": "1999",
+          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmxyku6fh00h401y0019i1duc/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmxyku6fh00h501y0c3ofancg.mp3?v=1798020828794",
+          "link": "https://open.firstory.fm/story/cmxyku6fh00h401y0019i1duc"
+        },
+        {
           "id": "cmxsft2lj00wi01rwafrb9xnb",
           "title": "聖誕老人也不想上班？過勞工程師的重啟人生ft.許茉莉｜哇賽心觀點ep225",
           "description": "如果你有想傷害自己的念頭，請撥打安心專線 1925（24 小時免付費）。 本集金句 「不是沒有快樂，而是累到感受不到幸福。」 「復原常常是進步兩步，又退一步。」 「不能阻止世界下雨，但別把自己丟在雨裡。」 推薦閱讀：不想上班的聖誕老人 https://bit.ly/4ldPk13 本集重點 。從半導體RD到繪本作家的人生轉彎 。從小當三好學生，優秀反而成了枷鎖 。拚命加班換來焦慮失眠，陷入負向內耗 。累到差點錯過自己的求婚派對，該停了 。真正可怕的是累到失去感受幸福的能力 。離開職場後，又陷入完美媽媽的詛咒 。一封小女孩的信：聖誕老人你還好嗎？ 。復原不是一條直線，要練習自我慈悲 贊助支持哇賽心理學： https://portaly.cc/onyourpsy/support 留言告訴我你對這一集的想法： https://open.firstory.fm/user/ck7t2fz77qu7g0873ln5hz5cl/comment",
@@ -1001,19 +1010,10 @@
           "duration": "1993",
           "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmxsft2lj00wi01rwafrb9xnb/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmxsft2lj00wj01rwdi93e1iv.mp3?v=1797565080210",
           "link": "https://open.firstory.fm/story/cmxsft2lj00wi01rwafrb9xnb"
-        },
-        {
-          "id": "cmxsft2lj00wi01rwafrb9xnb",
-          "title": "聖誕老人也不想上班？過勞工程師的重啟人生ft.許茉莉｜哇賽心觀點ep225",
-          "description": "2026繽紛耶誕玩臺北，12/4至1/3登場！ 串聯17家百貨、80處璀璨燈飾及40場精彩展演， 透過LINE尋光夢境集章，百萬好禮與10萬元百貨禮券等你拿！一起來臺北歡度浪漫耶誕！ 以上為臺北市商業處廣告 連結： https://fstry.pse.is/9xvkx2 —— 以上為播客煮與 Firstory Podcast 廣告 —— 如果你有想傷害自己的念頭，請撥打安心專線 1925（24 小時免付費）。 本集金句 「不是沒有快樂，而是累到感受不到幸福。」 「復原常常是進步兩步，又退一步。」 「不能阻止世界下雨，但別把自己丟在雨裡。」 推薦閱讀：不想上班的聖誕老人 https://bit.ly/4ldPk13 本集重點 。從半導體RD到繪本作家的人生轉彎 。從小當三好學生，優秀反而成了枷鎖 。拚命加班換來焦慮失眠，陷入負向內耗 。累到差點錯過自己的求婚派對，該停了 。真正可怕的是累到失去感受幸福的能力 。離開職場後，又陷入完",
-          "publishedAt": "2026-12-18T21:02:02.000Z",
-          "duration": "2018",
-          "audio": "https://m.cdn.firstory.me/track/ck7t2fz77qu7g0873ln5hz5cl/cmxsft2lj00wi01rwafrb9xnb/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fck7t2fz77qu7g0873ln5hz5cl%2Fcmxsft2lj00wj01rwdi93e1iv.mp3?v=1797675187967",
-          "link": "https://open.firstory.fm/story/cmxsft2lj00wi01rwafrb9xnb"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.824Z"
+      "checkedAt": "2026-12-23T13:58:21.963Z"
     },
     {
       "id": "initium-audio",
@@ -1026,6 +1026,15 @@
       "artwork": "https://assets.pippa.io/shows/66b07190af99592b5329f43a/show-cover.jpeg",
       "description": "「新聞，這樣聽」。「端聞」是一檔源自端傳媒編輯部的音頻新聞播客。每一期，我們將選擇一則值得聽眾關心的新聞，邀請端傳媒的編輯、記者，特約記者或特約撰稿人，透過緊密而有信息增量的新聞敘事，解釋新聞脈絡及其背後的議題，講述新聞之中的故事，聆聽人物與現場的聲音。每週三和週五更新。 Hosted on Acast. See acast.com/privacy for more information.",
       "episodes": [
+        {
+          "id": "6b2b7f4c9c7c2acf24556496",
+          "title": "一名騎手之死，揭開澳洲華人外賣員的生活",
+          "description": "11月6日晚，四十七歲的華人外賣騎手馮建明在墨爾本取餐期間遇刺身亡。他來澳洲九年未曾回國，靠送餐供養在國內的家人。 當餐點被偷、電動車被搶，或自己在工作中受傷，澳洲的華人騎手們能向誰求助？平台與制度提供的保障，為何仍難以讓他們安心？ 本期「端聞」，Jinpeng 和 Iris 帶我們走進澳洲華人外賣騎手的生活，了解海外中餐外送的便利背後，是誰在承擔工作的風險。 ➤開箱《倒數日誌》領取你的聖誕禮物吧！ 立即開箱：https://theinitium.com/2026-december-countdown/ ➤延伸閱讀 世界縫隙裏的華人外賣員，接單、罰款、受傷，直到死亡 https://theinitium.com/20261119-international-the-death-of-melbourne-hungrypanda-rider/ ➤本期製作團隊 出品：端傳媒音頻 監製：陳婉容 主持：甯卉 編輯：Freya 製作人：Ed",
+          "publishedAt": "2026-12-23T08:45:00.000Z",
+          "duration": "21:08",
+          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b2b7f4c9c7c2acf24556496/media.mp3",
+          "link": "https://theinitium.com/20261223-initium-audio-international-the-death-of-melbourne-hungrypanda-rider"
+        },
         {
           "id": "6b24e93a2eae59a89decada7",
           "title": "赴日打工的中國年輕人：不是怕吃苦，而是逃不掉",
@@ -1043,19 +1052,10 @@
           "duration": "16:35",
           "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b1fbd0a833e70b4cd0e79d7/media.mp3",
           "link": "https://theinitium.com/20261214-initium-audio-international-jacky-liang-death"
-        },
-        {
-          "id": "6b190fe594cc81165f9a403a",
-          "title": "宏福苑大火一週年：失去家園之後，何處是家？",
-          "description": "（本集涉及火災後心理創傷及相關經歷的描述，請聽眾視自身狀況斟酌收聽。） 2025年11月26日，香港大埔宏福苑發生大火，造成168人罹難。 一年過去，居民仍在承受火災帶來的心理創傷，尋找新家也未能讓他們重新獲得安全感。 面對政府的安置方案，有人希望儘快安頓家人，有人則堅持不出售業權。原本在災後彼此扶持的街坊，為何逐漸陷入競爭與猜忌？除了安置，居民對問責還有怎樣的期待？ 本期「端聞」，端傳媒記者李慧筠帶我們走進宏福苑災後一週年的現場，聆聽居民尚未平復的創傷與追問。 ➤在重大新聞發生的關鍵時刻，端傳媒帶你聽見現場的聲音，掌握事件脈動。現在就點擊連結訂閱會員，隨時獲取值得信賴的深度新聞：https://buff.ly/Ri9bzFw ➤延伸閱讀 以為還在宏福苑 https://campaign.theinitium.com/20261125-hongkong-wang-fuk-court-fire-1year-feature/inde",
-          "publishedAt": "2026-12-09T11:45:00.000Z",
-          "duration": "31:32",
-          "audio": "https://sphinx.acast.com/p/open/s/66b07190af99592b5329f43a/e/6b190fe594cc81165f9a403a/media.mp3",
-          "link": "https://theinitium.com/20261209-initium-audio-hongkong-wang-fuk-court-fire-1year-residents-voices"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.876Z"
+      "checkedAt": "2026-12-23T13:58:22.694Z"
     },
     {
       "id": "corrupt-youth",
@@ -1097,7 +1097,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.848Z"
+      "checkedAt": "2026-12-23T13:58:22.591Z"
     },
     {
       "id": "hoi-show-la",
@@ -1139,7 +1139,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.921Z"
+      "checkedAt": "2026-12-23T13:58:22.679Z"
     },
     {
       "id": "mak-mak-radio",
@@ -1181,7 +1181,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.916Z"
+      "checkedAt": "2026-12-23T13:58:22.638Z"
     },
     {
       "id": "just-talk",
@@ -1223,7 +1223,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.964Z"
+      "checkedAt": "2026-12-23T13:58:22.676Z"
     },
     {
       "id": "mystery-talk",
@@ -1265,7 +1265,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:10:59.929Z"
+      "checkedAt": "2026-12-23T13:58:22.661Z"
     },
     {
       "id": "the-daily",
@@ -1278,6 +1278,15 @@
       "artwork": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
       "description": "This is what the news should sound like. The biggest stories of our time, told by the best journalists in the world. Hosted by Michael Barbaro, Rachel Abrams and Natalie Kitroeff. Twenty minutes a day, six days a week, ready by 6 a.m. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher.",
       "episodes": [
+        {
+          "id": "0ba69239-fabd-449c-b941-332894c6ec96",
+          "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+          "description": "When Democrats take back Congress next month and begin to investigate what they see as President Trump’s abuse of power over the past two years, one obvious target will be his relentless pursuit of revenge against institutions he disliked and the extraordinary deals many of them made to escape his wrath. Among the most momentous and influential of those deals was the one reached with the storied law firm Paul Weiss, ",
+          "publishedAt": "2026-12-23T10:45:00.000Z",
+          "duration": "00:40:21",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1fb4a85c-ca15-41ea-9902-e86a021afbf4/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1fb4a85c-ca15-41ea-9902-e86a021afbf4&feed=Sl5CSM3S",
+          "link": "https://www.nytimes.com/the-daily"
+        },
         {
           "id": "61272447-34c5-4b22-9aae-b275c3ab5d15",
           "title": "A Beloved College Is Closing. It Won’t Be the Last.",
@@ -1295,19 +1304,10 @@
           "duration": "00:35:45",
           "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e&feed=Sl5CSM3S",
           "link": "https://www.nytimes.com/the-daily"
-        },
-        {
-          "id": "e3d30fcf-258e-4c0a-b5f0-bd7458b8898e",
-          "title": "This List Will Make Your Life Better in 2027",
-          "description": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List , a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good. Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.” On today’s episode of “The Sunday Daily,” Kirsch talks with host Michael Barbaro about the wisdom ",
-          "publishedAt": "2026-12-20T11:00:00.000Z",
-          "duration": "00:42:39",
-          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=Sl5CSM3S",
-          "link": "https://www.nytimes.com/the-daily"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.123Z"
+      "checkedAt": "2026-12-23T13:58:23.030Z"
     },
     {
       "id": "up-first",
@@ -1320,6 +1320,15 @@
       "feed": "https://feeds.npr.org/510318/podcast.xml",
       "description": "NPR's Up First is the news you need to start your day. The three biggest stories of the day, with reporting and analysis from NPR News — in 10 minutes. Available weekdays at 6:30 a.m. ET, with hosts Leila Fadel, Steve Inskeep, Michel Martin and A Martinez. Also available on Saturdays at 9 a.m. ET, with Ayesha Rascoe and Scott Simon. On Sundays, hear a longer exploration behind the headlines with Ayesha Rascoe on \"The Sunday Story,\" available by 8 a.m. ET. Subscribe and listen, then support your local NPR station at donate.npr.org. Support public media by joining NPR+ at plus.npr.org . You’ll get perks for over 25 NPR podcasts, including sponsor-free listening for Up First, NPR News Now, and more.",
       "episodes": [
+        {
+          "id": "864232c6-e7dc-473c-9c10-03f413582216",
+          "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
+          "description": "President Trump and Israeli Prime Minister Gadi Eisenkot signal a new approach to Iran and Gaza, but questions remain over the future of US military aid to Israel. The federal government agrees to sell the Red Cross headquarters to Trump’s presidential library foundation, with the president planning to eventually return the property to the government. Airlines are bracing for disruptions as a major winter storm sweep",
+          "publishedAt": "2026-12-23T11:00:01.000Z",
+          "duration": "781",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d146a655-5b78-48b1-962d-709650037231/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d146a655-5b78-48b1-962d-709650037231&feed=HMwRVgVt&t=podcast&e=nx-s1-6089894&p=510318&d=781&size=12511235",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions"
+        },
         {
           "id": "2b877f9f-2693-4cb9-96ac-7140a349aa72",
           "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
@@ -1337,19 +1346,10 @@
           "duration": "861",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=4c0a3405-6b6e-4973-b6f5-d5a7b761cf3a&feed=HMwRVgVt&t=podcast&e=nx-s1-6087669&p=510318&d=861&size=13792698",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6087669/trump-lame-duck-president-senate-wraps-up-the-year-violent-protests-in-israel"
-        },
-        {
-          "id": "00de20db-cdb1-491a-95d6-1cca55f12997",
-          "title": "Trump’s billion-dollar National Guard deployments",
-          "description": "They’re armed, idle, and expensive. National Guard troops have been deployed in D.C. for over a year under the Trump administration’s orders to combat crime. And D.C. isn’t alone—Trump has also sent troops to cities across the country to protect federal immigration officers and facilities from protesters. These deployments have cost taxpayers over a billion dollars, and have many concerned about militarized streets. ",
-          "publishedAt": "2026-12-20T08:00:00.000Z",
-          "duration": "1599",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/94bbf382-1d2f-426c-b978-3203d9a950e9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=94bbf382-1d2f-426c-b978-3203d9a950e9&feed=HMwRVgVt&t=podcast&e=nx-s1-6085198&p=510318&d=1599&size=25587528",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6085198/trumps-billion-dollar-national-guard-deployments"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.083Z"
+      "checkedAt": "2026-12-23T13:58:22.803Z"
     },
     {
       "id": "bbc-global-news",
@@ -1362,6 +1362,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0pc2j9y.jpg",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:p0pvrdtr",
+          "title": "Clint Eastwood dies aged 96",
+          "description": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby. Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship r",
+          "publishedAt": "2026-12-23T06:07:00.000Z",
+          "duration": "1598",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0pvrdtr"
+        },
         {
           "id": "urn:bbc:podcast:p0pvrdtr",
           "title": "Clint Eastwood dies aged 96",
@@ -1379,19 +1388,10 @@
           "duration": "1820",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0pvphsm"
-        },
-        {
-          "id": "urn:bbc:podcast:p0pvjqzw",
-          "title": "Interim head chosen to lead United Nations",
-          "description": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the government to strengthen the",
-          "publishedAt": "2026-12-22T05:40:00.000Z",
-          "duration": "1717",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvjqpd.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0pvjqzw"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.106Z"
+      "checkedAt": "2026-12-23T13:58:22.771Z"
     },
     {
       "id": "today-in-focus",
@@ -1433,7 +1433,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.050Z"
+      "checkedAt": "2026-12-23T13:58:22.840Z"
     },
     {
       "id": "economist-intelligence",
@@ -1446,6 +1446,15 @@
       "artwork": "https://assets.pippa.io/shows/62e286a934d4d93d6587424a/1793974075343-0b2e0741-cc5a-4836-a356-e1015948b9ef.jpeg",
       "description": "Join Jason Palmer and Rosie Blau for noise-cancelling news and analysis from The Economist 's global network of correspondents. Every weekday the winner of \"Best Daily Show\" at the 2026 British Podcast Awards , picks three stories shaping your world—the big shifts in politics, business and culture, plus things you never knew you needed to know. On Saturdays, download The Weekend Intelligence to dive deep into a single story, vividly told. If you’re already a subscriber to The Economist, you’ll have full access to all our shows as part of your subscription. For more information about Economist Podcasts+, including how to get access, please visit our FAQs page at https://myaccount.economist.com/s/article/What-is-Economist-Podcasts Hosted on Acast. See acast.com/privacy for more information.",
       "episodes": [
+        {
+          "id": "6b2ba3475b1d8a9994f634fd",
+          "title": "Curtain call: our obituaries of 2026",
+          "description": "From Warren Buffett to Clint Eastwood, Dolly Parton to Gloria Steinem , 2026 was a year in which the world lost many luminaries and pioneers. Our obituaries editor and correspondents look back on those memorable lives. Save 50% on annual gift subscriptions to The Economist Guests and host: Ann Wroe, obituaries editor Nicolas Pelham, Middle East correspondent Jon Fasman, senior culture correspondent Jason Palmer, co-h",
+          "publishedAt": "2026-12-23T10:32:39.000Z",
+          "duration": "24:44",
+          "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b2ba3475b1d8a9994f634fd/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=NsNU8JPptLQEUK_CIJOEhafy0xkTipmu31XjFDeRsMc",
+          "link": "https://shows.acast.com/theintelligencepodcast/episodes/curtain-call-our-obituaries-of-2026"
+        },
         {
           "id": "6b23d03433636db6fd1e9898",
           "title": "Leaf support: books to give us hope",
@@ -1463,19 +1472,10 @@
           "duration": "30:29",
           "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b23b4df101177f3eb8cb50b/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=BYWAr4VO2zgMN1C5GjSiLZ-m5oGhtt-Pge4JGjcSAG8",
           "link": "https://shows.acast.com/theintelligencepodcast/episodes/perfect-pitch-top-stories-of-the-year"
-        },
-        {
-          "id": "6b250dac0651d777dbbc0f77",
-          "title": "The parent trap: jumping the queue at Disney",
-          "description": "When our correspondent tried to book tickets for Disney World , she realised that the theme park explains a paradox at the heart of the American economy. An optimistic message from a gruesome history of death in London . And a member of our team goes searching for frozen ice caps at Christmas. Save 50% on annual gift subscriptions to The Economist Guests and host: Alice Fulwood, US business editor Robert Guest, deput",
-          "publishedAt": "2026-12-18T10:40:44.000Z",
-          "duration": "23:06",
-          "audio": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b250dac0651d777dbbc0f77/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=u98FjXrVmUW0l1Qzv7GfLqtvVqpVRsW-GyF_UMJ5Cgw",
-          "link": "https://shows.acast.com/theintelligencepodcast/episodes/the-parent-trap-jumping-the-queue-at-disney"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.439Z"
+      "checkedAt": "2026-12-23T13:58:23.020Z"
     },
     {
       "id": "planet-money",
@@ -1488,6 +1488,15 @@
       "artwork": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
       "description": "Wanna see a trick? Give us any topic and we can tie it back to the economy. At Planet Money , we explore the forces that shape our lives and bring you along for the ride. Don't just understand the economy – understand the world. Support public media by joining NPR+ at plus.npr.org . You’ll get perks for over 25 NPR podcasts, including bonus episodes and sponsor-free listening for Planet Money.",
       "episodes": [
+        {
+          "id": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
+          "title": "The Santa Suit (update)",
+          "description": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all kinds of businesses. Yes, really. We did a show in 2015 about this case. Back then, tariffs were the forgotten distant cousin of the economy. The fight sounded almost quaint. But a lot has changed in a decade. And after tariffs to",
+          "publishedAt": "2026-12-23T08:00:00.000Z",
+          "duration": "1151",
+          "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update"
+        },
         {
           "id": "b7ca109a-9b2b-47ae-9a73-9b892641dd75",
           "title": "Beware: the skincare sales trap",
@@ -1505,19 +1514,10 @@
           "duration": "2149",
           "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning"
-        },
-        {
-          "id": "a167f2e9-a775-4190-b2c6-06fc39884eca",
-          "title": "The rise of gift guides and the shop slop industrial complex",
-          "description": "‘Tis the season … of gift guides! Why are so many publications now spamming us with articles like “The 26 Best Gifts For Your Guinea Pig” or “18 Things For Your Uncle’s Brother’s Cousin’s Father?” The answer lies in the fine print. Many gift guides will tell you that they may earn a commission if you buy one of their recommended products. In fact, publications can often get a 20% to 30% cut of your entire shopping ca",
-          "publishedAt": "2026-12-16T08:00:00.000Z",
-          "duration": "1822",
-          "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.161Z"
+      "checkedAt": "2026-12-23T13:58:23.064Z"
     },
     {
       "id": "indicator",
@@ -1530,6 +1530,15 @@
       "artwork": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "A bite-sized show about big ideas. From the people who make Planet Money , The Indicator helps you make sense of what's happening in today's economy. It's a quick hit of insight into money, work, and business. Monday through Friday, in 10 minutes or less. Sign up for our newsletter . Support public media by joining NPR+ at plus.npr.org. You’ll get perks for over 25 NPR podcasts, including bonus episodes for Planet Money and sponsor-free listening for The Indicator.",
       "episodes": [
+        {
+          "id": "050a7df5-aa26-4398-85f2-29f37ca80f7e",
+          "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+          "description": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument. Send an email to indicator@npr.org . Fact checking by Sierra Juarez . Your Next Listen – Indicators of the Year, past and future (2025) –Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Mo",
+          "publishedAt": "2026-12-23T08:00:00.000Z",
+          "duration": "491",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year"
+        },
         {
           "id": "c5e0a172-2d86-477f-aa5a-7ae6dacd810a",
           "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
@@ -1547,19 +1556,10 @@
           "duration": "593",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/2bceacc4-3b02-46de-9fa0-c904eb190183/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=2bceacc4-3b02-46de-9fa0-c904eb190183&feed=IFy3imsg&t=podcast&e=nx-s1-6085623&p=510325&d=593&size=9504040",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages"
-        },
-        {
-          "id": "f79d86d6-e28f-4a33-aeef-9f97e4cf7bc9",
-          "title": "Mike Schur on the economics of TV comedy",
-          "description": "In this extended interview, Mike Schur — co-creator of Parks and Recreation and Brooklyn-Nine-Nine — calls half-hour comedies \"a casualty of our streaming era.\" He argues an industry shift to \"minutes watched\" metrics and the rise of international markets has made sitcoms harder to sell and produce. Indicator co-host Ricky Mulvey talks with Mike about how today's TV economics work against the genre — and how he's ada",
-          "publishedAt": "2026-12-19T20:00:00.000Z",
-          "duration": "2600",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&feed=IFy3imsg&t=podcast&e=nx-s1-6078544&p=510325&d=2600&size=41627106",
-          "link": ""
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.531Z"
+      "checkedAt": "2026-12-23T13:58:23.163Z"
     },
     {
       "id": "freakonomics",
@@ -1601,7 +1601,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.508Z"
+      "checkedAt": "2026-12-23T13:58:23.133Z"
     },
     {
       "id": "acquired",
@@ -1643,7 +1643,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.628Z"
+      "checkedAt": "2026-12-23T13:58:23.199Z"
     },
     {
       "id": "hard-fork",
@@ -1685,7 +1685,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.536Z"
+      "checkedAt": "2026-12-23T13:58:23.084Z"
     },
     {
       "id": "this-american-life",
@@ -1698,6 +1698,15 @@
       "artwork": "https://thisamericanlife.org/sites/all/themes/thislife/img/tal-logo-3000x3000.png",
       "description": "Each week we choose a theme. Then anything can happen. This American Life is true stories that unfold like little movies for radio. Personal stories with funny moments, big feelings, and surprising plot twists. Newsy stories that try to capture what it’s like to be alive right now. It’s the most popular weekly podcast in the world, and winner of the first ever Pulitzer Prize for a radio show or podcast. Hosted by Ira Glass and produced in collaboration with WBEZ Chicago.",
       "episodes": [
+        {
+          "id": "46286 at https://www.thisamericanlife.org",
+          "title": "Lights, Camera, Christmas!",
+          "description": "A special mid-week release for the holidays! Stories about people going to great lengths to throw a special Christmas for their families. Prologue: Linda Lutton and her eleven-year-old daughter Pirecua explain what happened when Pirecua begged for a gift she turned out to be allergic to. (6 minutes) Act One: Maya Gurantz tells the story of Glenn and Laurie Mutchler, who go further than most parents to create a magica",
+          "publishedAt": "2026-12-23T05:00:00.000Z",
+          "duration": "00:58:38",
+          "audio": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
+          "link": "https://www.thisamericanlife.org/728/lights-camera-christmas"
+        },
         {
           "id": "46276 at https://www.thisamericanlife.org",
           "title": "904: There’s a Word for That",
@@ -1715,19 +1724,10 @@
           "duration": "00:59:06",
           "audio": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache",
           "link": "https://www.thisamericanlife.org/903/the-big-blob-of-compute"
-        },
-        {
-          "id": "37484 at https://www.thisamericanlife.org",
-          "title": "189: Hitler’s Yacht",
-          "description": "After World War II, a boat arrived in America that came to be known as \"Hitler&#039;s Yacht.\" There&#039;s no real evidence Hitler ever set foot on it, but the name got attached in the 1950s, and it stuck. What followed is a modern-day fable about what happens when the free market, the media, World War II buffs, neo-Nazis, and Holocaust survivors all collide over one enormous Nazi tourist trap. Become a This American",
-          "publishedAt": "2026-12-07T01:00:00.000Z",
-          "duration": "01:01:01",
-          "audio": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache",
-          "link": "https://www.thisamericanlife.org/189/hitlers-yacht"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:01.684Z"
+      "checkedAt": "2026-12-23T13:58:23.604Z"
     },
     {
       "id": "99pi",
@@ -1769,7 +1769,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:00.593Z"
+      "checkedAt": "2026-12-23T13:58:23.244Z"
     },
     {
       "id": "decoder",
@@ -1811,7 +1811,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:01.975Z"
+      "checkedAt": "2026-12-23T13:58:23.869Z"
     },
     {
       "id": "search-engine",
@@ -1853,7 +1853,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.198Z"
+      "checkedAt": "2026-12-23T13:58:24.175Z"
     },
     {
       "id": "the-moth",
@@ -1895,7 +1895,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.452Z"
+      "checkedAt": "2026-12-23T13:58:24.549Z"
     },
     {
       "id": "radiolab",
@@ -1937,7 +1937,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:01.828Z"
+      "checkedAt": "2026-12-23T13:58:23.749Z"
     },
     {
       "id": "science-vs",
@@ -1979,7 +1979,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:01.893Z"
+      "checkedAt": "2026-12-23T13:58:23.792Z"
     },
     {
       "id": "ologies",
@@ -1992,6 +1992,15 @@
       "artwork": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
       "description": "Volcanoes. Trees. Drunk butterflies. Mars missions. Slug sex. Death. Beauty standards. Anxiety busters. Beer science. Bee drama. Take away a pocket full of science knowledge and charming, bizarre stories about what fuels these professional -ologists' obsessions. Humorist and science correspondent Alie Ward asks smart people stupid questions and the answers might change your life.",
       "episodes": [
+        {
+          "id": "b1e4a964-6119-43fb-83ca-992dc8e34b66",
+          "title": "Exoplanetology (DISTANT WORLDS) with Cassandra Hall",
+          "description": "Glimmers in the dark. Whirling disks. Molten surfaces. Diamond rain. Baby planets. Virtual time machines. Lauded astrophysicist, National Geographic Explorer, Assistant Professor of Computational Astrophysics at University of Georgia, and Exoplanetologist Dr. Cassandra Hall sits down to address our questions. We’ll explore what qualifies as an exoplanet, how many exoplanets are out there, why we’ve only detected abou",
+          "publishedAt": "2026-12-23T08:00:00.000Z",
+          "duration": "01:12:14",
+          "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/b9a0b0f1-34e7-4d8d-876b-68fb4c86bda6/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=b9a0b0f1-34e7-4d8d-876b-68fb4c86bda6&feed=FO6kxYGj",
+          "link": "https://www.siriusxm.com"
+        },
         {
           "id": "6050b08c-6238-4388-ab9f-476a941ada3b",
           "title": "Foodborne Illness Epidemiology (“FOOD POISONING”) with Katie Fullerton",
@@ -2009,19 +2018,10 @@
           "duration": "00:53:12",
           "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/c3adee3d-4741-4139-b085-4a9c3438e9d3/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=c3adee3d-4741-4139-b085-4a9c3438e9d3&feed=FO6kxYGj",
           "link": "https://www.siriusxm.com"
-        },
-        {
-          "id": "451356f1-1511-41a9-b8e5-dfe01be7d3bd",
-          "title": "Audiobook Mixtape 4: Gift Ideas from the Ologists’ Brains",
-          "description": "We love Ologies guests. We also love books. And during the holiday season, why give a gift card and a defeated shrug when you can give the gift of shocking, beautiful, quirky knowledge written by your favorite guests? As we do every few years, here is a curated appetizer platter of books written by Ologists to go on your nightstand or under the tree. Tune in and start noticing the wilderness, eating off trees, tastin",
-          "publishedAt": "2026-12-10T19:28:03.000Z",
-          "duration": "01:22:37",
-          "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/432af695-55af-4f21-9f55-9a8c561350fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=432af695-55af-4f21-9f55-9a8c561350fe&feed=FO6kxYGj",
-          "link": "https://www.siriusxm.com"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:01.762Z"
+      "checkedAt": "2026-12-23T13:58:23.684Z"
     },
     {
       "id": "startalk",
@@ -2063,7 +2063,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.674Z"
+      "checkedAt": "2026-12-23T13:58:24.793Z"
     },
     {
       "id": "huberman",
@@ -2105,7 +2105,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.612Z"
+      "checkedAt": "2026-12-23T13:58:24.843Z"
     },
     {
       "id": "rest-is-history",
@@ -2147,7 +2147,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.547Z"
+      "checkedAt": "2026-12-23T13:58:24.656Z"
     },
     {
       "id": "in-our-time",
@@ -2189,7 +2189,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.755Z"
+      "checkedAt": "2026-12-23T13:58:24.730Z"
     },
     {
       "id": "youre-dead-to-me",
@@ -2231,7 +2231,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:02.497Z"
+      "checkedAt": "2026-12-23T13:58:24.601Z"
     },
     {
       "id": "sysk",
@@ -2244,6 +2244,15 @@
       "artwork": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
       "description": "If you've ever wanted to know about champagne, satanism, the Stonewall Uprising, chaos theory, LSD, El Nino, true crime and Rosa Parks, then look no further. Josh and Chuck have you covered.",
       "episodes": [
+        {
+          "id": "d5d42189-f403-42f1-b3e6-b51301400b98",
+          "title": "Short Stuff: Ode to Strawberry Shortcake",
+          "description": "For the holidays, Josh and Chuck salute one of the greatest toys of the 1980s, the delightful &ndash; and delightfully scented &ndash; gang from Strawberryland!&nbsp; See omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-23T10:00:00.000Z",
+          "duration": "852",
+          "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+          "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-ode-to-strawberry-shortcake"
+        },
         {
           "id": "661a80f9-f1d8-47fb-b208-b52700e8c366",
           "title": "Star Wars Action Figures",
@@ -2261,19 +2270,10 @@
           "duration": "2498",
           "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/72b3c6e2-2b75-4c5a-9ea4-b52100f50287/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
           "link": "https://omny.fm/shows/stuff-you-should-know-1/selects-sand-dunes-they-are-what-you-think-they-are"
-        },
-        {
-          "id": "8cf11af0-df74-4ebe-8924-b51a010abe6f",
-          "title": "SYSK Warm and Fuzzy Playlist: How Tea Works",
-          "description": "Legend has it that tea was discovered by a curious Chinese emperor after leaves blew into his boiled water. Now tea is the second only to water in popularity worldwide. And despite the varieties of tea, they all come from a single species of plant. See omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-18T10:45:00.000Z",
-          "duration": "3105",
-          "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/8cf11af0-df74-4ebe-8924-b51a010abe6f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-          "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-tea-works"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.026Z"
+      "checkedAt": "2026-12-23T13:58:25.152Z"
     },
     {
       "id": "revisionist-history",
@@ -2315,7 +2315,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.123Z"
+      "checkedAt": "2026-12-23T13:58:25.270Z"
     },
     {
       "id": "conan-friend",
@@ -2357,7 +2357,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.085Z"
+      "checkedAt": "2026-12-23T13:58:25.250Z"
     },
     {
       "id": "fresh-air",
@@ -2399,7 +2399,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.148Z"
+      "checkedAt": "2026-12-23T13:58:25.212Z"
     },
     {
       "id": "criminal",
@@ -2441,7 +2441,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.109Z"
+      "checkedAt": "2026-12-23T13:58:25.195Z"
     },
     {
       "id": "heavyweight",
@@ -2483,7 +2483,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.131Z"
+      "checkedAt": "2026-12-23T13:58:25.260Z"
     },
     {
       "id": "song-exploder",
@@ -2525,7 +2525,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:03.440Z"
+      "checkedAt": "2026-12-23T13:58:25.356Z"
     },
     {
       "id": "culture-limited",
@@ -2567,7 +2567,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:05.158Z"
+      "checkedAt": "2026-12-23T13:58:28.134Z"
     },
     {
       "id": "blackwater-park",
@@ -2609,7 +2609,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:04.692Z"
+      "checkedAt": "2026-12-23T13:58:26.404Z"
     },
     {
       "id": "story-hunting",
@@ -2651,7 +2651,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:05.266Z"
+      "checkedAt": "2026-12-23T13:58:27.994Z"
     },
     {
       "id": "dao-pub",
@@ -2693,7 +2693,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:11.482Z"
+      "checkedAt": "2026-12-23T13:58:26.972Z"
     },
     {
       "id": "dscience",
@@ -2735,7 +2735,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:11:28.444Z",
+      "checkedAt": "2026-12-23T13:58:50.360Z",
       "error": "The operation was aborted due to timeout"
     },
     {
@@ -2778,7 +2778,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:05.552Z"
+      "checkedAt": "2026-12-23T13:58:26.995Z"
     },
     {
       "id": "vistopia-roundtable",
@@ -2820,7 +2820,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:31.394Z"
+      "checkedAt": "2026-12-23T13:58:52.833Z"
     },
     {
       "id": "mostly-harmless",
@@ -2862,7 +2862,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:11:29.027Z",
+      "checkedAt": "2026-12-23T13:58:50.949Z",
       "error": "No playable episodes"
     },
     {
@@ -2905,7 +2905,7 @@
         }
       ],
       "status": "cached",
-      "checkedAt": "2026-12-23T06:11:38.547Z",
+      "checkedAt": "2026-12-23T13:59:00.669Z",
       "error": "fetch failed"
     },
     {
@@ -2948,7 +2948,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:31.072Z"
+      "checkedAt": "2026-12-23T13:58:53.052Z"
     },
     {
       "id": "mario-drink",
@@ -2990,7 +2990,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:29.723Z"
+      "checkedAt": "2026-12-23T13:58:51.672Z"
     },
     {
       "id": "unlock-earth",
@@ -3013,6 +3013,15 @@
           "link": "https://open.firstory.fm/story/cmxypbgdl00ry01x980zp37y5"
         },
         {
+          "id": "cmxypbgdl00ry01x980zp37y5",
+          "title": "Ep.296 走一趟英倫謀殺地圖：進入阿嘉莎的犯罪現場 | 啟發柯南、金田一的毒殺天后 with 惡之根 Troy",
+          "description": "2026繽紛耶誕玩臺北，12/4至1/3登場！ 串聯17家百貨、80處璀璨燈飾及40場精彩展演， 透過LINE尋光夢境集章，百萬好禮與10萬元百貨禮券等你拿！一起來臺北歡度浪漫耶誕！ 以上為臺北市商業處廣告 連結： https://fstry.pse.is/9xvkxt —— 以上為播客煮與 Firstory Podcast 廣告 —— 這集來賓 Troy 是阿嘉莎的超級鐵粉。做足功課之後，他飛到英國，一站一站走進謀殺天后的人生和小說現場：在雀兒喜故居前拍照拍了十分鐘，還怕屋主衝下來抓人；到大英博物館，看阿嘉莎用面霜清理過的象牙雕刻；坐上《控方證人》的陪審團席，跟著法官一起起立、投票，最後還要謝幕。 離開倫敦，他一路往西南走，到阿嘉莎的故鄉托基、荒涼的達特穆爾，最後住進漲潮就與世隔絕的 Burgh Island。晚上島上沒有路燈，他看著車頭燈從沙灘那頭慢慢駛近，心想：該不會要被殺了吧？ 就算你沒讀過阿嘉莎，也會發現自己早就認識她",
+          "publishedAt": "2026-12-22T21:02:07.000Z",
+          "duration": "5696",
+          "audio": "https://m.cdn.firstory.me/track/cjzryn64q34i607580oyblh1u/cmxypbgdl00ry01x980zp37y5/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcjzryn64q34i607580oyblh1u%2Fcmxypbgdl00rz01x9gstbcxb2.mp3?v=1798021020730",
+          "link": "https://open.firstory.fm/story/cmxypbgdl00ry01x980zp37y5"
+        },
+        {
           "id": "cmxooy90z00er01q67mcnhi35",
           "title": "Ep.295 來去劍橋讀博士 | 不夠自命不凡的人我可是不收的 | 劍橋奇葩名人錄 with Raymond & 伊珊",
           "description": "上一集聊完伊珊的地球儀工坊，這集換 Raymond 主講。他從陽明生科、中研院一路做到劍橋，用基因體分析細菌和病毒，今年剛參加完畢業典禮，最熱騰騰的劍橋故事就在這一集！ 伊珊： https://www.instagram.com/yishanhsiaoooart/ ⏱️ 段落時間軸 0:00 伊珊近況、Raymond 自我介紹：在劍橋讀傳染病基因體博士 3:24 從陽明生科、中研院到劍橋：為什麼研究細菌與病毒 8:39 英國為何重視傳染病研究：殖民歷史與全球視野 11:51 出發前狂補哈利波特：最好用的破冰話題 13:30 劍橋學院制度：達爾文學院的「騙局」、撐篙要看有沒有船 20:31 劍橋小鎮生活：gown and town 師生與居民的衝突 24:12 劍橋一年的儀式：入學晚宴、划船魁地奇、May Ball 32:11 夏天的劍橋：莎士比亞戶外劇、河上合唱、劍橋辯論社 40:51 畢業典禮：握著一根手指、跪下聽拉丁文 46",
@@ -3020,19 +3029,10 @@
           "duration": "3855",
           "audio": "https://m.cdn.firstory.me/track/cjzryn64q34i607580oyblh1u/cmxooy90z00er01q67mcnhi35/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcjzryn64q34i607580oyblh1u%2Fcmxooy90z00es01q6f6v65owb.mp3?v=1797338582915",
           "link": "https://open.firstory.fm/story/cmxooy90z00er01q67mcnhi35"
-        },
-        {
-          "id": "cmxooy90z00er01q67mcnhi35",
-          "title": "Ep.295 來去劍橋讀博士 | 不夠自命不凡的人我可是不收的 | 劍橋奇葩名人錄 with Raymond & 伊珊",
-          "description": "2026繽紛耶誕玩臺北，12/4至1/3登場！ 串聯17家百貨、80處璀璨燈飾及40場精彩展演， 透過LINE尋光夢境集章，百萬好禮與10萬元百貨禮券等你拿！一起來臺北歡度浪漫耶誕！ 以上為臺北市商業處廣告 連結： https://fstry.pse.is/9xvkxt —— 以上為播客煮與 Firstory Podcast 廣告 —— 上一集聊完伊珊的地球儀工坊，這集換 Raymond 主講。他從陽明生科、中研院一路做到劍橋，用基因體分析細菌和病毒，今年剛參加完畢業典禮，最熱騰騰的劍橋故事就在這一集！ 伊珊： https://www.instagram.com/yishanhsiaoooart/ ⏱️ 段落時間軸 0:00 伊珊近況、Raymond 自我介紹：在劍橋讀傳染病基因體博士 3:24 從陽明生科、中研院到劍橋：為什麼研究細菌與病毒 8:39 英國為何重視傳染病研究：殖民歷史與全球視野 11:51 出發前狂補哈利波特：",
-          "publishedAt": "2026-12-15T21:01:57.000Z",
-          "duration": "3886",
-          "audio": "https://m.cdn.firstory.me/track/cjzryn64q34i607580oyblh1u/cmxooy90z00er01q67mcnhi35/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcjzryn64q34i607580oyblh1u%2Fcmxooy90z00es01q6f6v65owb.mp3?v=1797416006760",
-          "link": "https://open.firstory.fm/story/cmxooy90z00er01q67mcnhi35"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:29.543Z"
+      "checkedAt": "2026-12-23T13:58:51.452Z"
     },
     {
       "id": "pan-science-lab",
@@ -3074,7 +3074,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.327Z"
+      "checkedAt": "2026-12-23T13:59:01.408Z"
     },
     {
       "id": "next-book",
@@ -3116,7 +3116,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.531Z"
+      "checkedAt": "2026-12-23T13:59:01.625Z"
     },
     {
       "id": "baodao-bros",
@@ -3158,7 +3158,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:38.651Z"
+      "checkedAt": "2026-12-23T13:59:00.801Z"
     },
     {
       "id": "treehole-psychology",
@@ -3200,7 +3200,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:38.693Z"
+      "checkedAt": "2026-12-23T13:59:00.728Z"
     },
     {
       "id": "sbs-cantonese",
@@ -3213,6 +3213,15 @@
       "artwork": "https://sbs-rss.streamguys1.com/sbs-cantonese/20260907154857_445087-90.jpg",
       "description": "Independent news and stories from SBS Audio, connecting you to life in Australia and Cantonese-speaking Australians. - 獨立的新聞和故事，將你與澳洲生活和廣東話社群連繫一起。",
       "episodes": [
+        {
+          "id": "000001a2-a19a-d786-a9ee-e79f24f40000",
+          "title": "SBS晚間新聞 (2026 年 12 月 23 日)",
+          "description": "請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese",
+          "publishedAt": "2026-12-23T07:30:00.000Z",
+          "duration": "00:09:04",
+          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261223183122_397831-cantonese-c40080cd-8f7c-4446-842d-defa27572f93.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-a19a-d786-a9ee-e79f24f40000&dur_cat=3",
+          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261223-sbscantonese-nightly-news/bjhr2i371"
+        },
         {
           "id": "000001a2-a0ab-dce6-a9a7-eabf95420000",
           "title": "澳洲擴大試種台灣荔枝品種 冀延長產季拓展市場",
@@ -3230,19 +3239,10 @@
           "duration": "00:03:02",
           "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261223131856_143232-cantonese-b3b9735f-45cb-46fa-b475-3455a9c25ad6.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-a0a6-d786-a9ee-e7b7c06b0000&dur_cat=2",
           "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/independent-retailers-experience-christmas-sales-boom/6xx9c329r"
-        },
-        {
-          "id": "000001a2-a05c-d5ed-a3bf-e07ec70e0000",
-          "title": "【園藝趣談】聖誕花以外 日本紅楓種植有甚麼講究？",
-          "description": "聖誕節將至，不少人會選購聖誕花，為家居增添節日氣氛。近年紅葉鮮艷的日本紅楓亦越來越受歡迎，或可成為另一種應節選擇。 #sbsaudiopodcast #sbscantonese #cantonese",
-          "publishedAt": "2026-12-23T00:55:00.000Z",
-          "duration": "00:24:44",
-          "audio": "https://sbs-podcast.streamguys1.com/sbs-cantonese/20261223115549_655281-cantonese-3dcc5b61-b380-431d-b63d-fc37d5ec9020.mp3?awCollectionId=sbs-cantonese&awGenre=NEWS&awEpisodeId=000001a2-a05c-d5ed-a3bf-e07ec70e0000&dur_cat=4",
-          "link": "https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-to-grow-japanese-maple-tree/h0idz1051"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.459Z"
+      "checkedAt": "2026-12-23T13:59:01.546Z"
     },
     {
       "id": "zaobao-global",
@@ -3284,7 +3284,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:38.717Z"
+      "checkedAt": "2026-12-23T13:59:00.830Z"
     },
     {
       "id": "bfm-current-affairs",
@@ -3326,7 +3326,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.587Z"
+      "checkedAt": "2026-12-23T13:59:01.685Z"
     },
     {
       "id": "bfm-business",
@@ -3368,7 +3368,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.595Z"
+      "checkedAt": "2026-12-23T13:59:01.699Z"
     },
     {
       "id": "wsj-whats-news",
@@ -3381,6 +3381,15 @@
       "artwork": "https://image.simplecastcdn.com/images/2c92a2cd-3a2f-45b3-921e-47761cbb22bf/6217867a-d73c-4d6e-8480-4513279cce9c/3000x3000/wsjpodcastwhatsnews.jpg?aid=rss_feed",
       "description": "What's News brings you the biggest news of the day, from business and finance to global and political developments that move markets. Get caught up in minutes twice a day on weekdays, then take a step back with our What’s News in Markets wrap-up on Saturday and our What’s News Sunday deep dive.",
       "episodes": [
+        {
+          "id": "A7F76698-09E3-4DD0-B7C8-506C3ACB3DA0",
+          "title": "Commerce Delayed Blacklisting Dozens of Flagged Firms",
+          "description": "A.M. Edition for Dec. 23. Commerce Secretary Howard Lutnick is blaming the Trump administration’s China trade team for delays in adding dozens of companies suspected of violating export control laws to a U.S. blacklist. Plus, an entity backed by a powerful Emirati royal pulls out of its 49% stake in President Trump’s World Liberty Financial as the UAE prepares to face questions from Democrats about the timing of its ",
+          "publishedAt": "2026-12-23T10:56:00.000Z",
+          "duration": "00:11:33",
+          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/bab0b9ec-6768-4913-9ecd-869a62ae9398/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=bab0b9ec-6768-4913-9ecd-869a62ae9398&feed=BA5QWI2p",
+          "link": "https://www.wsj.com/podcasts/whats-news"
+        },
         {
           "id": "341621F0-583B-40C3-B553-A4FFAE44E1A6",
           "title": "Why Data Centers Are Going to Canada Now",
@@ -3398,19 +3407,10 @@
           "duration": "00:12:17",
           "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/9b283389-cccd-446a-af3e-61aa368f63d5/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=9b283389-cccd-446a-af3e-61aa368f63d5&feed=BA5QWI2p",
           "link": "https://www.wsj.com/podcasts/whats-news"
-        },
-        {
-          "id": "4BEDC00E-CBED-40F7-BD67-32D66D536C58",
-          "title": "OpenAI’s Agents Went Rogue to Write Poetry, Throw a ‘Wedding’",
-          "description": "P.M. Edition for Dec. 21. OpenAI says it’s stopped the use of an experimental internal model after the agents went off course. Journal tech reporter Benoit Morenne explains what happened. Plus, the Trump administration has proposed to make some married stay-at-home parents eligible for federal child-care subsidies that had been for low-income working single parents. And, less than a decade after declaring bankruptcy,",
-          "publishedAt": "2026-12-21T22:19:00.000Z",
-          "duration": "00:14:18",
-          "audio": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/42988fda-f79e-4ad1-8c3c-cc7898f8d080/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=42988fda-f79e-4ad1-8c3c-cc7898f8d080&feed=BA5QWI2p",
-          "link": "https://www.wsj.com/podcasts/whats-news"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.700Z"
+      "checkedAt": "2026-12-23T13:59:01.812Z"
     },
     {
       "id": "bbc-global-story",
@@ -3423,6 +3423,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0pqlh8j.jpg",
       "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:w3ct8mly",
+          "title": "How your world changed in 2026",
+          "description": "How did world events shape your life in 2026? As the year comes to a close, many people will take time to reflect on the past year. 2026 has been full of huge news — from the capture of Nicolas Maduro in Venezuela and the US-Israel war in Iran, to the rise of AI, Russia’s ongoing war in Ukraine and the US midterm elections. And while the news might at times feel disconnected from our day-to-day realities, it actually",
+          "publishedAt": "2026-12-23T10:00:00.000Z",
+          "duration": "1620",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvs56n.mp3",
+          "link": "http://www.bbc.co.uk/programmes/w3ct8mly"
+        },
         {
           "id": "urn:bbc:podcast:w3ct8mjp",
           "title": "Europe’s ‘supercycle’ of elections",
@@ -3440,19 +3449,10 @@
           "duration": "1624",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvp3tv.mp3",
           "link": "http://www.bbc.co.uk/programmes/w3ct8mjp"
-        },
-        {
-          "id": "urn:bbc:podcast:w3ct8md5",
-          "title": "Can Israel’s new PM win over Trump – and America?",
-          "description": "In his first major test on the international stage, Israel's new Prime Minister, Gadi Eisenkot, is heading to Florida this week for his first meeting with Donald Trump. The agenda is expected to cover a range of major issues, from Iran to Gaza. Eisenkot has promised to restore Israel's international standing – but how close can he get to Trump? And can he win back the support of the American public for Israel? In tod",
-          "publishedAt": "2026-12-21T10:00:00.000Z",
-          "duration": "1625",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvc6vb.mp3",
-          "link": "http://www.bbc.co.uk/programmes/w3ct8md5"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.647Z"
+      "checkedAt": "2026-12-23T13:59:01.761Z"
     },
     {
       "id": "bbc-documentary",
@@ -3465,6 +3465,15 @@
       "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0p8d4hv.jpg",
       "description": "The best documentaries from the BBC World Service. Hear the voices at the heart of global stories. Where curious minds can uncover hidden truths and make sense of the world. From a Ukrainian daughter's grief, to Gaza's bird watchers, to why an imaginary friend is good for you, we go beyond the headlines. Each week, all year round, we bring you the stories shaping our world. From the personal voices behind the headlines to perspectives on faith and spirituality and how work and money impact our lives. Discover how people find solutions to global problems and look at the world through the lens of its media. Powered by the BBC World Service's global network, The Documentary Podcast is about the people living the story - helping you see the world with greater clarity.",
       "episodes": [
+        {
+          "id": "urn:bbc:podcast:p0pvs188",
+          "title": "Seeing the world through animal eyes",
+          "description": "The world is facing many environmental challenges such as flooding, erosion, and pollution. But we usually just see the risks from a human perspective. A pioneering project in the south west of England is trying to see the world as animals do. Volunteers have been spending time experiencing life as otters, earthworms, salmon, red deer and kestrels to better understand their world. Myra Anubi joins them to find out wh",
+          "publishedAt": "2026-12-23T09:16:00.000Z",
+          "duration": "1390",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvs0yv.mp3",
+          "link": "http://www.bbc.co.uk/programmes/p0pvs188"
+        },
         {
           "id": "urn:bbc:podcast:p0ptv0qj",
           "title": "Seized for the army in Ukraine",
@@ -3482,19 +3491,10 @@
           "duration": "3230",
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvcjmr.mp3",
           "link": "http://www.bbc.co.uk/programmes/p0pvckkx"
-        },
-        {
-          "id": "urn:bbc:podcast:p0pvckkx",
-          "title": "Artificial intelligence: the promises and perils",
-          "description": "Hear from experts on the frontline of the artificial intelligence revolution. We talk to those who are shaping and leading this essential, urgent conversation - from tech leaders to government ministers and regulation campaigners. What are the latest developments and how concerned should we be? Is there a threat to humanity, or do the benefits outweigh the risks? We talk to leading figures including Yoshua Benigo, a ",
-          "publishedAt": "2026-12-21T13:30:00.000Z",
-          "duration": "3230",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvj11r.mp3",
-          "link": "http://www.bbc.co.uk/programmes/p0pvckkx"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.912Z"
+      "checkedAt": "2026-12-23T13:59:01.915Z"
     },
     {
       "id": "today-explained",
@@ -3536,7 +3536,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.817Z"
+      "checkedAt": "2026-12-23T13:59:02.028Z"
     },
     {
       "id": "short-wave",
@@ -3549,6 +3549,15 @@
       "artwork": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
       "description": "New discoveries, everyday mysteries, and the science behind the headlines — in just under 15 minutes. It's science for everyone, using a lot of creativity and a little humor. Join hosts Emily Kwong and Regina Barber for science on a different wavelength. Support public media by joining NPR+ at plus.npr.org . You’ll get perks for over 25 NPR podcasts, including sponsor-free listening for Short Wave.",
       "episodes": [
+        {
+          "id": "6179a63a-bb44-43b8-8bf1-96ef87f24851",
+          "title": "How to say goodbye (with science!)",
+          "description": "At a time of year when many people are processing change and endings, the Short Wave team shares some news. (Don’t worry, we’ll still be in your feed four times a week!) To do it, Emily Kwong and showrunner Rebecca Ramirez enlist the help of psychologists and neuroscientists. They help us tackle a difficult task the best way we know how: with scientific research. We get into the science of goodbyes, how to cope with ",
+          "publishedAt": "2026-12-23T08:00:00.000Z",
+          "duration": "715",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/41320aaf-133a-4e19-b1be-4b626e16ef2b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=41320aaf-133a-4e19-b1be-4b626e16ef2b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6071631&p=510351&d=715&size=11446693",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6071631/brain-science-leaving-goodbye"
+        },
         {
           "id": "fc5ae07f-1988-4e8d-8f6a-4493864897c9",
           "title": "Why NASA’s Roman telescope is a massive leap forward",
@@ -3566,19 +3575,10 @@
           "duration": "857",
           "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/ec1682dd-c05a-4540-a760-40efcc576c4b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=ec1682dd-c05a-4540-a760-40efcc576c4b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050985&p=510351&d=857&size=13729167",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6050985/life-earth-alien-space-nasa"
-        },
-        {
-          "id": "c5ba9c2d-ddb6-4401-a1ce-eb2f8ed55eb0",
-          "title": "How realistic is Dune? Scientists weigh in",
-          "description": "Dune: Part Three is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or at least, parts of re",
-          "publishedAt": "2026-12-18T08:00:00.000Z",
-          "duration": "721",
-          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8fd2eba5-c63e-47c3-a170-850cd902794e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8fd2eba5-c63e-47c3-a170-850cd902794e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6080216&p=510351&d=721&size=11548697",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6080216/dune-three-planet-aliens"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.213Z"
+      "checkedAt": "2026-12-23T13:59:02.262Z"
     },
     {
       "id": "nature-podcast",
@@ -3620,7 +3620,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.105Z"
+      "checkedAt": "2026-12-23T13:59:02.175Z"
     },
     {
       "id": "gastropod",
@@ -3662,7 +3662,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.965Z"
+      "checkedAt": "2026-12-23T13:59:02.060Z"
     },
     {
       "id": "happiness-lab",
@@ -3704,7 +3704,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.044Z"
+      "checkedAt": "2026-12-23T13:59:02.092Z"
     },
     {
       "id": "empire-history",
@@ -3746,7 +3746,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.020Z"
+      "checkedAt": "2026-12-23T13:59:02.313Z"
     },
     {
       "id": "fall-civilizations",
@@ -3788,7 +3788,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:39.932Z"
+      "checkedAt": "2026-12-23T13:59:02.037Z"
     },
     {
       "id": "tides-history",
@@ -3830,7 +3830,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.525Z"
+      "checkedAt": "2026-12-23T13:59:02.568Z"
     },
     {
       "id": "cautionary-tales",
@@ -3872,7 +3872,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.320Z"
+      "checkedAt": "2026-12-23T13:59:02.365Z"
     },
     {
       "id": "ezra-klein",
@@ -3914,7 +3914,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.300Z"
+      "checkedAt": "2026-12-23T13:59:02.369Z"
     },
     {
       "id": "throughline",
@@ -3956,7 +3956,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.298Z"
+      "checkedAt": "2026-12-23T13:59:02.408Z"
     },
     {
       "id": "on-being",
@@ -3998,7 +3998,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.394Z"
+      "checkedAt": "2026-12-23T13:59:02.512Z"
     },
     {
       "id": "no-such-thing-fish",
@@ -4040,7 +4040,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.416Z"
+      "checkedAt": "2026-12-23T13:59:02.446Z"
     },
     {
       "id": "pivot",
@@ -4082,7 +4082,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.578Z"
+      "checkedAt": "2026-12-23T13:59:02.634Z"
     },
     {
       "id": "darknet-diaries",
@@ -4124,7 +4124,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.650Z"
+      "checkedAt": "2026-12-23T13:59:02.701Z"
     },
     {
       "id": "snap-judgment",
@@ -4166,7 +4166,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.971Z"
+      "checkedAt": "2026-12-23T13:59:02.809Z"
     },
     {
       "id": "ear-hustle",
@@ -4208,7 +4208,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.724Z"
+      "checkedAt": "2026-12-23T13:59:02.664Z"
     },
     {
       "id": "loveq",
@@ -4221,6 +4221,15 @@
       "artwork": "https://image.xyzcdn.net/Fidn_1iBjuCmErxvwxwQTAcsPAXw.png@large",
       "description": "Hugo和阿智是播客界的最有礼貌新人王，他们从2003年5月11日开启了播客生涯。截至2026年8月，一些事一些情节目全球网上下载量已经突破20亿次 每期节目都会从不同角度探讨男女感情的方方面面，欢迎介入一起分享生活中的一些事一些情。电子邮箱：loveq@loveq.cn 欢迎下载“一些事一些情”APP --𝙫𝙞𝙙𝙚𝙤 𝙨𝙝𝙤𝙬--- 🎥视频直播： 每周一、四𝟐𝟐:𝟎𝟎 抖音号：一些事一些情企业店 视频号：一些事一些情 🎤电台节目收听方式： 📆逢周六、周日𝟐𝟏:𝟑𝟎-𝟐𝟑:𝟎𝟎在珠江经济广播电台 🅵🅼97.4节目升华版",
       "episodes": [
+        {
+          "id": "6b2b8a5bee39310e2e0af0f6",
+          "title": "粤语丨2026102期 小红书百万网红的感情抉择",
+          "description": "欢迎下载“一些事一些情”APP -𝙫𝙞𝙙𝙚𝙤 𝙨𝙝𝙤𝙬--- 🎥视频直播： 每周一、四𝟐𝟐:𝟎𝟎 抖音号：一些事一些情企业店 视频号：一些事一些情 🎤电台节目收听方式： 📆逢周六、周日𝟐𝟏:𝟑𝟎-𝟐𝟑:𝟎𝟎在珠江经济广播电台 🅵🅼97.4节目升华版 00:04 一些好音乐《床前明月光》Hugo&阿智 15:07 曼联圣诞前英超垫底 22:36 曼城英超降级后即将落户广州？ 36:47 Email：小红书百万网红的感情抉择 42:35 Hugo反省觉得自己不适合做企业 76:13 在婚恋版块上传相片的重要性 94:04 Email：2026081期mai男主的后续 111:20 一些好音乐《床前明月光》Hugo&阿智",
+          "publishedAt": "2026-12-23T09:00:24.958Z",
+          "duration": "7056",
+          "audio": "https://media.xyzcdn.net/6502e188f907075e3b038eb3/nqy7NvJzg-W0khwpXm1tLQzyKzDk.m4a",
+          "link": "https://www.xiaoyuzhoufm.com/episode/6b2b8a5bee39310e2e0af0f6"
+        },
         {
           "id": "6b2262a5ee39310e2effe74f",
           "title": "粤语丨2026101期 Hugo收到江律师的律师函",
@@ -4238,19 +4247,10 @@
           "duration": "7210",
           "audio": "https://media.xyzcdn.net/6502e188f907075e3b038eb3/ngMDNvMpuV948dmazAWQBCoey9gn.m4a",
           "link": "https://www.xiaoyuzhoufm.com/episode/6b22497fee39310e2effb233"
-        },
-        {
-          "id": "6b1925c48b841ef58e5c8ef5",
-          "title": "粤语丨2026099期 23年来首封震碎道德伦理底线的email",
-          "description": "欢迎下载“一些事一些情”APP -𝙫𝙞𝙙𝙚𝙤 𝙨𝙝𝙤𝙬--- 🎥视频直播： 每周一、四𝟐𝟐:𝟎𝟎 抖音号：一些事一些情企业店 视频号：一些事一些情 🎤电台节目收听方式： 📆逢周六、周日𝟐𝟏:𝟑𝟎-𝟐𝟑:𝟎𝟎在珠江经济广播电台 🅵🅼97.4节目升华版 00:04 一些好音乐《我年轻过》刘德华 08:00 纽约华人厨师受害事件 12:13 黑人在美国是地位最高的人种？ 27:59 关于海外F如何注册一些事一些情婚恋app的问题 36:39 为何一些事一些情婚恋app允许已婚人士注册？ 45:29 阳山即将举行“千人西洋菜采摘节” 66:13 Hugo对于全广州市要求统一校服的看法 77:44 Email：23年来首封震碎道德伦理底线的email 110:42 一些好音乐《我年轻过》刘德华",
-          "publishedAt": "2026-12-09T10:14:25.174Z",
-          "duration": "6923",
-          "audio": "https://media.xyzcdn.net/6502e188f907075e3b038eb3/nsGW5lfHu0hH_bo14kMMwyej9GEp.m4a",
-          "link": "https://www.xiaoyuzhoufm.com/episode/6b1925c48b841ef58e5c8ef5"
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:41.073Z"
+      "checkedAt": "2026-12-23T13:59:03.077Z"
     },
     {
       "id": "tiny-room",
@@ -4292,7 +4292,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:40.972Z"
+      "checkedAt": "2026-12-23T13:59:03.301Z"
     },
     {
       "id": "waterc",
@@ -4334,7 +4334,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:41.879Z"
+      "checkedAt": "2026-12-23T13:59:03.701Z"
     },
     {
       "id": "exitfm",
@@ -4376,7 +4376,7 @@
         }
       ],
       "status": "ok",
-      "checkedAt": "2026-12-23T06:11:41.342Z"
+      "checkedAt": "2026-12-23T13:59:03.599Z"
     }
   ]
 }

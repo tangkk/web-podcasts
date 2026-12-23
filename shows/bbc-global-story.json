@@ -10,6 +10,15 @@
   "description": "Where the world and America meet, with episodes each weekday. The world is changing. Decisions made in the US and by the second Trump administration are accelerating that change. But they are also a symptom of it. With Asma Khalid in DC, Tristan Redman in London, and the backing of the BBC’s international newsroom, The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption.",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:w3ct8mly",
+      "title": "How your world changed in 2026",
+      "description": "How did world events shape your life in 2026? As the year comes to a close, many people will take time to reflect on the past year. 2026 has been full of huge news — from the capture of Nicolas Maduro in Venezuela and the US-Israel war in Iran, to the rise of AI, Russia’s ongoing war in Ukraine and the US midterm elections. And while the news might at times feel disconnected from our day-to-day realities, it actually",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "duration": "1620",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvs56n.mp3",
+      "link": "http://www.bbc.co.uk/programmes/w3ct8mly"
+    },
+    {
       "id": "urn:bbc:podcast:w3ct8mjp",
       "title": "Europe’s ‘supercycle’ of elections",
       "description": "The European Union is entering a ‘supercycle’ of elections over the next year, with voters in France, Italy and Poland among those casting votes. The outcome could fundamentally tip the balance of power across the bloc towards the hard right, following gains for far-right parties in Spain and Germany in 2026. Parliamentary elections are also due in Estonia, Finland, Greece and Slovakia. The outcomes could radically c",
@@ -6491,5 +6500,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-23T06:11:39.647Z"
+  "checkedAt": "2026-12-23T13:59:01.761Z"
 }
