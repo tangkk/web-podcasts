@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pwf3sx",
+      "title": "US attack on Cuba",
+      "description": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tried to retaliate. Cuban Americans turned out in the early hours in Miami to welcome the US strikes. The Cuban president, Miguel Diaz-Canel, said Cuba had no offensive weapons intende",
+      "publishedAt": "2026-12-28T13:26:00.000Z",
+      "duration": "1101",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pwf3sx"
+    },
+    {
       "id": "urn:bbc:podcast:p0pwc9wf",
       "title": "Trump won't sign, or veto, China AI chip bill",
       "description": "President Trump says he won't sign the bill limiting AI chip exports because it would do \"serious damage\" to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days. Also: US politicians from across the political spectrum have urged President Trump not to take military action against Cuba. We speak to our correspondent in Beijing about what might happen nex",
@@ -4682,5 +4691,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2026-12-28T06:51:32.478Z"
+  "checkedAt": "2026-12-28T22:37:05.560Z"
 }
