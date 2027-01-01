@@ -10,6 +10,15 @@
   "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
   "episodes": [
     {
+      "id": "urn:bbc:podcast:p0pwysxp",
+      "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+      "description": "The Gaza civil defence service, which operates under the Hamas-led government, says at least 15 people have been killed in Israeli attacks today. In one incident, eight family members, including two children and two women, are reported to have been killed by Israeli artillery shelling of a house in Gaza City. The Israeli military said it carried out two strikes against \"terrorists\" but did not give any details. Also,",
+      "publishedAt": "2027-01-01T15:14:00.000Z",
+      "duration": "1614",
+      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwys3q.mp3",
+      "link": "http://www.bbc.co.uk/programmes/p0pwysxp"
+    },
+    {
       "id": "urn:bbc:podcast:p0pwwpjg",
       "title": "Putin and Zelensky thank troops as brief ceasefire holds",
       "description": "The Russian and Ukrainian leaders have marked the New Year with speeches praising the bravery of their militaries and the stoicism of their civilian populations. We ask what the future could hold for both sides. Also: what European countries can learn from Finland about preparing for the possibility of a war with Russia. Commemorations are held in a Swiss ski resort, a year after a blaze killed more than 40 young peo",
@@ -4754,5 +4763,5 @@
     }
   ],
   "status": "ok",
-  "checkedAt": "2027-01-01T07:07:41.960Z"
+  "checkedAt": "2027-01-01T19:57:47.328Z"
 }
